@@ -1,6 +1,6 @@
 # Fail loudly (GitHub emails the owner) if the daily trader has not published for 3+ days.
-# Catches a stopped scheduled task, a failing build, or a blocked push, any of which would
-# otherwise leave the public site quietly stale.
+# Catches a stopped scheduled task, a failing build, a blocked push, or a Pages deploy that did
+# not land, any of which would otherwise leave the public site quietly stale.
 name: Freshness check
 
 on:
@@ -27,6 +27,26 @@ jobs:
           echo "Last trader run or market-day check: $last ($age_days days ago)"
           if [ "$age_days" -ge 3 ]; then
             echo "::error::The daily trader has not published for $age_days days (last run $last)."
+            exit 1
+          fi
+      - name: Check the live site has the latest run
+        # The check above reads the committed dist/. A deploy that fails after the push leaves the
+        # live site on an older build while dist/ stays current, and that check still passes
+        # (issue #4: two failed deploys, two days stale, no alarm). Compare the live copy with it.
+        run: |
+          q='[.state.lastRunAt, .state.lastCheckedAt] | map(select(. != null)) | max // empty'
+          repo=$(jq -r "$q" dist/api/trader.json)
+          live_json=$(curl -fsS --retry 3 --retry-delay 10 --max-time 30 "https://conflict-trades.jakepercy.com/api/trader.json?t=$(date +%s)") \
+            || { echo "::error::The live site did not return api/trader.json."; exit 1; }
+          live=$(jq -r "$q" <<<"$live_json")
+          if [ -z "$live" ]; then echo "::error::The live api/trader.json has no run timestamp."; exit 1; fi
+          echo "Last run in the repo: $repo; on the live site: $live"
+          repo_s=$(date -u -d "$repo" +%s); live_s=$(date -u -d "$live" +%s)
+          # A run pushed in the last hour may still be deploying.
+          if [ $(( $(date -u +%s) - repo_s )) -lt 3600 ]; then echo "The latest run is under an hour old; skipping the comparison."; exit 0; fi
+          lag_h=$(( (repo_s - live_s) / 3600 ))
+          if [ "$lag_h" -ge 2 ]; then
+            echo "::error::The live site is $lag_h hours behind the repo (live $live, repo $repo). The Pages deploy did not land; re-run Deploy site."
             exit 1
           fi
       - name: Check the Conflict Monitor feed
