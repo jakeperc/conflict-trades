@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:47:24.019Z",
+  "generatedAt": "2026-11-29T14:47:29.711Z",
   "appVersion": "2026-05-current-automated",
   "disclaimer": "Scenario dashboard only. Not personalized investment advice. Use as a research workflow and validate every trade independently.",
   "methodology": "Upside and downside are scenario-based risk bands derived from conviction score, live headline heat, and sqrt-compressed trailing realized volatility from recent Stooq or Yahoo Finance price history. Vol is sqrt-scaled so high-vol tickers do not saturate the ceiling.",
@@ -79,11 +79,11 @@
         ]
       },
       "summary": "Updated for the May 2026 Hormuz blockage: crude sensitivity, trapped-vessel release attempts, tanker insurance stress, and defense restocking if Gulf transit risk stays elevated.",
-      "heat": 95,
+      "heat": 96,
       "ww3Tilt": 3,
       "ww3Signal": {
         "tilt": 3,
-        "score": 0.82,
+        "score": 0.81,
         "sources": [
           "iran-hormuz",
           "red-sea-shipping",
@@ -105,7 +105,7 @@
         },
         {
           "label": "Defense demand",
-          "value": 89
+          "value": 90
         }
       ],
       "indicators": [
@@ -144,8 +144,48 @@
         "Airline and consumer discretionary names can lag after oil peaks if fuel hedges reset higher."
       ],
       "topPairTrade": "Long XOM / Short UAL",
-      "refreshedAt": "2026-11-28T14:47:21.160Z",
+      "refreshedAt": "2026-11-29T14:47:26.683Z",
       "headlines": [
+        {
+          "title": "How the US Navy could enforce a blockade of Iran's ports in the Strait of Hormuz - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnhwRldOZDVBVkV6aENhR2tlSHlCcjRaZG4tcjJoVXhqU0NuTnRONF92dGdXNHJ3WEhkcG9WeUJiUEozeWRuWnZCSTA3WEVJdU8xOG82OTZLWjZnRjFPUXJIaXF1RHBjUFNmQnh5WkdzS1ZlLUs4c3NVTlY3SWJIWHdrU09kNF9DZ3ZrRS1COGt2b19sZ1VYemJZdGFjSVXSAaQBQVVfeXFMTXBJQWpjeFNwQXkybFpBOTJpMndERnB6NGtsXzV4cTRZd2FCQXdTall6aXlvdVpWZjZod05rZkZxVlpwR0c1dUdDZTBvUjhRXzcxbHh4QmxNR1dXcjJtUU4tTUR1V3ZNbUxIcDd1TXJaVEFlWnNQc0N5cXdwcEt1WGhhbDVtck8xQWZSaXY5VURIMW9JZG82TVN3REs4Q0ZXbkNYZ2M?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnhwRldOZDVBVkV6aENhR2tlSHlCcjRaZG4tcjJoVXhqU0NuTnRONF92dGdXNHJ3WEhkcG9WeUJiUEozeWRuWnZCSTA3WEVJdU8xOG82OTZLWjZnRjFPUXJIaXF1RHBjUFNmQnh5WkdzS1ZlLUs4c3NVTlY3SWJIWHdrU09kNF9DZ3ZrRS1COGt2b19sZ1VYemJZdGFjSVXSAaQBQVVfeXFMTXBJQWpjeFNwQXkybFpBOTJpMndERnB6NGtsXzV4cTRZd2FCQXdTall6aXlvdVpWZjZod05rZkZxVlpwR0c1dUdDZTBvUjhRXzcxbHh4QmxNR1dXcjJtUU4tTUR1V3ZNbUxIcDd1TXJaVEFlWnNQc0N5cXdwcEt1WGhhbDVtck8xQWZSaXY5VURIMW9JZG82TVN3REs4Q0ZXbkNYZ2M?oc=5\" target=\"_blank\">How the US Navy could enforce a blockade of Iran's ports in the Strait of Hormuz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "sourceUrl": "https://abcnews.com",
+          "publishedAt": "Sun, 29 Nov 2026 11:42:02 GMT",
+          "publishedMs": 1795952522000,
+          "relevance": 4
+        },
+        {
+          "title": "US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices - Beinsure",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXJtdXVuUWVLSzhFWklHcXdKZERSOF94a3hZRm1odVhSMF9iNUNqLUJmNnpqV2xOcF9CQUhobnZMa2w1STNxaEpNV0JKSERhYjNRaXVFUzRIU3hzdWluT0k2Tld2NVRJVDJxd01hcEhuc2xPLUlfa3BoOFFuTDQzM2FMYWtWb0pxWmxGR0RUNGZSdVJYcWNXMDRRR0ZYY0Nic2c?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXJtdXVuUWVLSzhFWklHcXdKZERSOF94a3hZRm1odVhSMF9iNUNqLUJmNnpqV2xOcF9CQUhobnZMa2w1STNxaEpNV0JKSERhYjNRaXVFUzRIU3hzdWluT0k2Tld2NVRJVDJxd01hcEhuc2xPLUlfa3BoOFFuTDQzM2FMYWtWb0pxWmxGR0RUNGZSdVJYcWNXMDRRR0ZYY0Nic2c?oc=5\" target=\"_blank\">US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Beinsure</font>",
+          "source": "Beinsure",
+          "sourceUrl": "https://beinsure.com",
+          "publishedAt": "Sat, 28 Nov 2026 20:59:31 GMT",
+          "publishedMs": 1795899571000,
+          "relevance": 4
+        },
+        {
+          "title": "WHAT IT MEANS FOR OIL – What Does a US Naval Blockade of Iran Mean for Oil Flows? - EnergyNow.com",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUdFQkdXMTdDdUxvR1NYYnVKWHAwdkZscG1ZSFJpVm5HM1FKT1dnMk5YbmxMTGhHeGxIamZhTTJ5Qmd5UkU1S2FWbVlSQnVESW1FVGxQVGZQRTNHOFR1MDdzZWdTZTN5dEtwZGZYQ2ZPUmZRUEV3dk5pWXZSOWU4aTlFTC1aS2NWTWtKTURDZXhsajdCVjU2aU41d2FWQUl4SW5qSGJwNWk5cDdjSnc?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUdFQkdXMTdDdUxvR1NYYnVKWHAwdkZscG1ZSFJpVm5HM1FKT1dnMk5YbmxMTGhHeGxIamZhTTJ5Qmd5UkU1S2FWbVlSQnVESW1FVGxQVGZQRTNHOFR1MDdzZWdTZTN5dEtwZGZYQ2ZPUmZRUEV3dk5pWXZSOWU4aTlFTC1aS2NWTWtKTURDZXhsajdCVjU2aU41d2FWQUl4SW5qSGJwNWk5cDdjSnc?oc=5\" target=\"_blank\">WHAT IT MEANS FOR OIL – What Does a US Naval Blockade of Iran Mean for Oil Flows?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EnergyNow.com</font>",
+          "source": "EnergyNow.com",
+          "sourceUrl": "https://energynow.com",
+          "publishedAt": "Sat, 28 Nov 2026 12:52:32 GMT",
+          "publishedMs": 1795870352000,
+          "relevance": 1
+        },
+        {
+          "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says - EnergyNow.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5\" target=\"_blank\">Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EnergyNow.com</font>",
+          "source": "EnergyNow.com",
+          "sourceUrl": "https://energynow.com",
+          "publishedAt": "Sat, 28 Nov 2026 12:38:47 GMT",
+          "publishedMs": 1795869527000,
+          "relevance": 3
+        },
         {
           "title": "Hormuz Hide-And-Seek: US And Iran Both Say They Hold The Strait - Outlook India",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOXzVDVmhURlFqY19oU0pjcjZwdWUySnVmY2pVdzlWNlNHelZHeEZSRG1jWHI0aGYyb2RVZXFvTFA3WkVYSTBaQ3VIX2NnTkRlb3VqRHNnTWtSZTEyTURGMHFOeHlMbjdfdktvbHdtaUt5enFfRnNoUk5SS25sTi04cXZ0VzFrcktyTnB1NEwtS0Z6dE41OXFLbEppUnc4aWpDOTJ4NWwxSjZ4QUF0akpiQV9CajdLQWJxLVpKOGZEaXRjZEhDSFpzcGFLaWJVcEYyVE9UcldxV1RwaG4waDYtaEdBN0RaZVB1M0pV0gH4AUFVX3lxTE81VU1JQnlwaEJDXzBZTDFPUk1oTW40RlU1a2JNZ1dQU1llRTJIellnRnJQbzAwemZ2bnZHYUdLdnJfQjBpZHN6dDJWNS1QTVJxOVBpNUpHbmozZUZIdW1FWFVFRG90YV9LUzFzczI0U2RPUGN2cHMtR1VUQ1ROcm14QUM5WnMzT1d4MHdUM3dhd0g0ZG44Tlk4OE9DSjlvR2paYTdvMUh5S2tQc1NOZUkxY1NfMkZvc2lpVko4R1Q4dzg0ekhKY1U5aHlKYTc5eXRxUGlGY251LTFOZXp1SC1tbUlmdVFEdktOYk5xUVd1ZTNSUzZycXpO?oc=5",
@@ -167,6 +207,26 @@
           "relevance": 1
         },
         {
+          "title": "US Disables 6th Ship Running Iran Blockade as 158 Others Comply - https://houseofsaud.com/",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vOVlIb0oxRmMzRHNNOVM0WHFRc1RMdi1LbGY3Qm43M2l1cEdUSWNBaERPOG5VQklEc1JEZExQMHNOSjJpYW1mMWRJMXpBMTJzRTNaNVZnZzZSRlNETzZTRXBmMFp6R1FmR2VwM3k3QQ?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1vOVlIb0oxRmMzRHNNOVM0WHFRc1RMdi1LbGY3Qm43M2l1cEdUSWNBaERPOG5VQklEc1JEZExQMHNOSjJpYW1mMWRJMXpBMTJzRTNaNVZnZzZSRlNETzZTRXBmMFp6R1FmR2VwM3k3QQ?oc=5\" target=\"_blank\">US Disables 6th Ship Running Iran Blockade as 158 Others Comply</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
+          "source": "https://houseofsaud.com/",
+          "sourceUrl": "https://houseofsaud.com",
+          "publishedAt": "Sat, 28 Nov 2026 01:23:29 GMT",
+          "publishedMs": 1795829009000,
+          "relevance": 1
+        },
+        {
+          "title": "Oil Gains as US-Iran Talks stall, Hormuz Shipping Still Disrupted - EnergyNow",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZkdmLU5MR2QzUmt3V1NseUd4Ykc2Q1BRUWpIVXdRTlhQQnBhUkZJWmFhcl80akJGZnc0b3A5YVg2ZWtYTjhKNUtyUWt5NUxVWHA3QlJFRXcxdGhrbXBrSzVvb05kOEtFTDZLN2t6OHRVU3FYYzMxVzBfSE9xUVIyT2stVkMtc3FPZFdIYUQ2S0lneVN3bGw5a2dR?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOZkdmLU5MR2QzUmt3V1NseUd4Ykc2Q1BRUWpIVXdRTlhQQnBhUkZJWmFhcl80akJGZnc0b3A5YVg2ZWtYTjhKNUtyUWt5NUxVWHA3QlJFRXcxdGhrbXBrSzVvb05kOEtFTDZLN2t6OHRVU3FYYzMxVzBfSE9xUVIyT2stVkMtc3FPZFdIYUQ2S0lneVN3bGw5a2dR?oc=5\" target=\"_blank\">Oil Gains as US-Iran Talks stall, Hormuz Shipping Still Disrupted</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EnergyNow</font>",
+          "source": "EnergyNow",
+          "sourceUrl": "https://energynow.ca",
+          "publishedAt": "Fri, 27 Nov 2026 23:01:16 GMT",
+          "publishedMs": 1795820476000,
+          "relevance": 4
+        },
+        {
           "title": "Senior IRGC officials vow to break US blockade on Strait of Hormuz, claim Iran's ports are 'open' - The Jerusalem Post",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxLU1CUTdXdndZZllNbjFmYUJIbjI5dTkxYnVUeTZpSVEwQ0JQVkNDQ3FJdzh4N0JtbnJ1aWI0Q3RFcDdDTkUtN05wclJSNFBVZlRnSmZGNHh1TTVFa3MwOEEyMURzdkdHY1E?oc=5",
           "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFAxLU1CUTdXdndZZllNbjFmYUJIbjI5dTkxYnVUeTZpSVEwQ0JQVkNDQ3FJdzh4N0JtbnJ1aWI0Q3RFcDdDTkUtN05wclJSNFBVZlRnSmZGNHh1TTVFa3MwOEEyMURzdkdHY1E?oc=5\" target=\"_blank\">Senior IRGC officials vow to break US blockade on Strait of Hormuz, claim Iran's ports are 'open'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
@@ -185,66 +245,6 @@
           "publishedAt": "Fri, 27 Nov 2026 22:24:28 GMT",
           "publishedMs": 1795818268000,
           "relevance": 1
-        },
-        {
-          "title": "U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports - PBS",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR1B2RFZaTUhIUVFpQm5Vb3pOS2l5cW1XcU5STXJma1VfQWpYcno2bGNWN1dWakY4Ym9HbTFZQkVPNGk2R011SFppOXNnMFhlM0NhTVY5NUJGRDlCM3dtUkI1T0Q0bzZObGdpYjB4ODdKc3QxTW0wR29mcDZHY3JwTFZKTTlaZ2l2R2VJMklsb2h0M2ExTkFBQjNTbGJnR2hUMDdNdHloeHk4ZjFTUkI2ZFVaUkNqVUdrcmtFTzlvY3ZybUpVS0NXbFhn0gHPAUFVX3lxTE9UUEY1bWZtMVVXSXY5d2pRdHBYcnR1amgxZ3Jkc1I4R0owMThFbzltRzU0NWlMS0JBNUtlRlg4YmNrRml3cjZUaFoxQjJUdktYSkt3RWctVFdCWC1EanVLc2Q0REZSS20zMFRodV9OQkstNmItZl9YajA0OE9KeGM4NlF5QUhPbE5IMnh6ampFY01sQm1rYkFQcjh4anZzdkhjZkVJTl9OcjBaRjZ0VjNtZUJUaGtIbEQ0bVdOWFNDOHA4MXd0cjZvS0pEY1hySQ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQR1B2RFZaTUhIUVFpQm5Vb3pOS2l5cW1XcU5STXJma1VfQWpYcno2bGNWN1dWakY4Ym9HbTFZQkVPNGk2R011SFppOXNnMFhlM0NhTVY5NUJGRDlCM3dtUkI1T0Q0bzZObGdpYjB4ODdKc3QxTW0wR29mcDZHY3JwTFZKTTlaZ2l2R2VJMklsb2h0M2ExTkFBQjNTbGJnR2hUMDdNdHloeHk4ZjFTUkI2ZFVaUkNqVUdrcmtFTzlvY3ZybUpVS0NXbFhn0gHPAUFVX3lxTE9UUEY1bWZtMVVXSXY5d2pRdHBYcnR1amgxZ3Jkc1I4R0owMThFbzltRzU0NWlMS0JBNUtlRlg4YmNrRml3cjZUaFoxQjJUdktYSkt3RWctVFdCWC1EanVLc2Q0REZSS20zMFRodV9OQkstNmItZl9YajA0OE9KeGM4NlF5QUhPbE5IMnh6ampFY01sQm1rYkFQcjh4anZzdkhjZkVJTl9OcjBaRjZ0VjNtZUJUaGtIbEQ0bVdOWFNDOHA4MXd0cjZvS0pEY1hySQ?oc=5\" target=\"_blank\">U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
-          "source": "PBS",
-          "sourceUrl": "https://www.pbs.org",
-          "publishedAt": "Fri, 27 Nov 2026 19:39:21 GMT",
-          "publishedMs": 1795808361000,
-          "relevance": 1
-        },
-        {
-          "title": "US CENTCOM says vessel from Iran port attempted to breach naval blockade - Business Upturn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVm5zbkNGU1JFV2M1cmY1UzFyZGwwMXQ2TVZSSC1uaGNqbzhFcXBzSkNIcklDbWg3M19pWTFfSXBWeUY4OWY2cUctMHozT3BMMWU1ZkFKUDgwaV9tN240TWZ6b1Y2dGZFajJiWUhzNWlmWWFrRUdvWlRFcXhSRENtaGxZd1FFemV4cmM4UmtleFA3aVhtMDdyRktMUUhhbEtzRUM1N0d4cEI3ZTlMZUE?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOVm5zbkNGU1JFV2M1cmY1UzFyZGwwMXQ2TVZSSC1uaGNqbzhFcXBzSkNIcklDbWg3M19pWTFfSXBWeUY4OWY2cUctMHozT3BMMWU1ZkFKUDgwaV9tN240TWZ6b1Y2dGZFajJiWUhzNWlmWWFrRUdvWlRFcXhSRENtaGxZd1FFemV4cmM4UmtleFA3aVhtMDdyRktMUUhhbEtzRUM1N0d4cEI3ZTlMZUE?oc=5\" target=\"_blank\">US CENTCOM says vessel from Iran port attempted to breach naval blockade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Upturn</font>",
-          "source": "Business Upturn",
-          "sourceUrl": "https://businessupturn.com",
-          "publishedAt": "Fri, 27 Nov 2026 16:52:00 GMT",
-          "publishedMs": 1795798320000,
-          "relevance": 1
-        },
-        {
-          "title": "Khamenei’s advisor vows Hormuz to stay close and US blockade to end - Roya News English",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObWR2MFoyZndDVldGOEc0ajhFVVBGVzJjYmN2THhpcFExN2tJS0YtN3dHakc3em1wWWhEYmtUWHJWQUZ0M0JJM2ptN1V6czI1TnpBZFpSbklnWm5NaDk2X21jWEhKekp2aUQzTWVrVUxObUpLalNjbEtoc0V6OUVQSFVpamM2Mld3OTJyY0VnYkxtN1U1SkQ0UENVNF9jci1vZ0M1N18xUVFSSmVYMnc?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxObWR2MFoyZndDVldGOEc0ajhFVVBGVzJjYmN2THhpcFExN2tJS0YtN3dHakc3em1wWWhEYmtUWHJWQUZ0M0JJM2ptN1V6czI1TnpBZFpSbklnWm5NaDk2X21jWEhKekp2aUQzTWVrVUxObUpLalNjbEtoc0V6OUVQSFVpamM2Mld3OTJyY0VnYkxtN1U1SkQ0UENVNF9jci1vZ0M1N18xUVFSSmVYMnc?oc=5\" target=\"_blank\">Khamenei’s advisor vows Hormuz to stay close and US blockade to end</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roya News English</font>",
-          "source": "Roya News English",
-          "sourceUrl": "https://en.royanews.tv",
-          "publishedAt": "Fri, 27 Nov 2026 16:29:04 GMT",
-          "publishedMs": 1795796944000,
-          "relevance": 3
-        },
-        {
-          "title": "Oil tanker hits naval mine while attempting to transit Strait of Hormuz, IRGC says - report - The Jerusalem Post",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lS203UndXM2Rmd3YtM0NoSjMwQTljUWJwc3JDcmNKRGRSRVJCNnNoaldHcTNRZ1dteC0tY3ZJNXd1ZVMtSjNURnZHUjBMdkt6cnhfMUhwbk1kd1o3MmVGWmF1UEZUWTNGOGc?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5lS203UndXM2Rmd3YtM0NoSjMwQTljUWJwc3JDcmNKRGRSRVJCNnNoaldHcTNRZ1dteC0tY3ZJNXd1ZVMtSjNURnZHUjBMdkt6cnhfMUhwbk1kd1o3MmVGWmF1UEZUWTNGOGc?oc=5\" target=\"_blank\">Oil tanker hits naval mine while attempting to transit Strait of Hormuz, IRGC says - report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-          "source": "The Jerusalem Post",
-          "sourceUrl": "https://www.jpost.com",
-          "publishedAt": "Fri, 27 Nov 2026 13:30:44 GMT",
-          "publishedMs": 1795786244000,
-          "relevance": 4
-        },
-        {
-          "title": "Iran accused of deadly drone attack in Kuwait that sparks EU call to step up pressure on Tehran - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05bmJOWEtxU1hnYmlGcXV2cHM2SzlfUnBhVUk3QklXMzFEd3Eyd1BhRmhORDBNM21BZmhfMnZObENxQTB4QWFDWnJwX0xhdnFUQmVkT1FSYnlBWUNsc0dtc1hVZTk5eDBMbEJDV2hNcl9qN2tEX2Q0RUl6N3pFdw?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE05bmJOWEtxU1hnYmlGcXV2cHM2SzlfUnBhVUk3QklXMzFEd3Eyd1BhRmhORDBNM21BZmhfMnZObENxQTB4QWFDWnJwX0xhdnFUQmVkT1FSYnlBWUNsc0dtc1hVZTk5eDBMbEJDV2hNcl9qN2tEX2Q0RUl6N3pFdw?oc=5\" target=\"_blank\">Iran accused of deadly drone attack in Kuwait that sparks EU call to step up pressure on Tehran</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
-          "source": "CBS News",
-          "sourceUrl": "https://www.cbsnews.com",
-          "publishedAt": "Fri, 27 Nov 2026 10:07:00 GMT",
-          "publishedMs": 1795774020000,
-          "relevance": 1
-        },
-        {
-          "title": "US Blockade Tightens Iran Oil Exports - Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWhhcGxhWVpuaHE0VDhjUjZFdDlKV0c1ZHpiNnlkb2drU3czeXpySTl4OE1EalN1UTF0Ul8yVHc3eTBMengwTmVYMkVRZEdFQ1U5UFlVamRuV1d5ZTJ2S1FjWEZvb3prYjZRdTZnaE5EdGJ4bklPa3VXcGxUaGZ3cExwYWNPb2lN?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWhhcGxhWVpuaHE0VDhjUjZFdDlKV0c1ZHpiNnlkb2drU3czeXpySTl4OE1EalN1UTF0Ul8yVHc3eTBMengwTmVYMkVRZEdFQ1U5UFlVamRuV1d5ZTJ2S1FjWEZvb3prYjZRdTZnaE5EdGJ4bklPa3VXcGxUaGZ3cExwYWNPb2lN?oc=5\" target=\"_blank\">US Blockade Tightens Iran Oil Exports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wisevoter</font>",
-          "source": "Wisevoter",
-          "sourceUrl": "https://wisevoter.com",
-          "publishedAt": "Fri, 27 Nov 2026 05:53:48 GMT",
-          "publishedMs": 1795758828000,
-          "relevance": 1
         }
       ],
       "trades": [
@@ -261,9 +261,9 @@
           "thesis": "Integrated major with direct upside to higher crude and LNG pricing.",
           "price": 160.17999267578125,
           "annualizedVol": 0.2685031492907269,
-          "upsidePct": 0.3092712995911246,
+          "upsidePct": 0.3101803905002155,
           "downsidePct": 0.1323624763723342,
-          "targetPrice": 209.71906717911693,
+          "targetPrice": 209.86468535427676,
           "stopPrice": 138.9781721799125,
           "rewardToRisk": 2.34,
           "lastQuoteDate": "2026-11-27",
@@ -330,11 +330,11 @@
           "thesis": "Large upstream torque and strong cash returns in an oil squeeze.",
           "price": 212.4499969482422,
           "annualizedVol": 0.2468003858190069,
-          "upsidePct": 0.2838500495231605,
+          "upsidePct": 0.2847591404322514,
           "downsidePct": 0.12058271069211338,
-          "targetPrice": 272.753939103196,
+          "targetPrice": 272.94707546405806,
           "stopPrice": 186.83220042969194,
-          "rewardToRisk": 2.35,
+          "rewardToRisk": 2.36,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": -0.017171496045883392,
           "pctVsMa50": -0.012256495319216845,
@@ -399,11 +399,11 @@
           "thesis": "Upstream-heavy exposure gives cleaner oil beta than integrated peers.",
           "price": 136.8000030517578,
           "annualizedVol": 0.313827331360792,
-          "upsidePct": 0.2939961063889362,
+          "upsidePct": 0.2949051972980271,
           "downsidePct": 0.12882638189555612,
-          "targetPrice": 177.0186713029692,
+          "targetPrice": 177.14303494210716,
           "stopPrice": 119.17655361529881,
-          "rewardToRisk": 2.28,
+          "rewardToRisk": 2.29,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": -0.018859290246662292,
           "pctVsMa50": -0.003611156804598963,
@@ -468,11 +468,11 @@
           "thesis": "LNG export leverage rises if shipping routes and gas balances tighten.",
           "price": 305.0400085449219,
           "annualizedVol": 0.34597719320147563,
-          "upsidePct": 0.29847535798192243,
+          "upsidePct": 0.29938444889101334,
           "downsidePct": 0.13246577381485744,
-          "targetPrice": 396.0869342941761,
+          "targetPrice": 396.3642433928533,
           "stopPrice": 264.63264776852805,
-          "rewardToRisk": 2.25,
+          "rewardToRisk": 2.26,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": 0.014807307880405808,
           "pctVsMa50": 0.05679623784108241,
@@ -537,9 +537,9 @@
           "thesis": "Tanker day rates can spike when voyages reroute around risk zones.",
           "price": 47.65999984741211,
           "annualizedVol": 0.4841924045933402,
-          "upsidePct": 0.315697932775791,
+          "upsidePct": 0.3166070236848819,
           "downsidePct": 0.14645911583487564,
-          "targetPrice": 62.706163275334625,
+          "targetPrice": 62.74949054792318,
           "stopPrice": 40.67975840906983,
           "rewardToRisk": 2.16,
           "lastQuoteDate": "2026-11-27",
@@ -606,11 +606,11 @@
           "thesis": "Product tanker pricing improves with insurance and routing friction.",
           "price": 88.45999908447266,
           "annualizedVol": 0.4297250976359044,
-          "upsidePct": 0.28724910961650946,
+          "upsidePct": 0.28815820052560037,
           "downsidePct": 0.13221944701795937,
-          "targetPrice": 113.87005505816467,
+          "targetPrice": 113.95047323915054,
           "stopPrice": 76.76386692231449,
-          "rewardToRisk": 2.17,
+          "rewardToRisk": 2.18,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": -0.012988605668592158,
           "pctVsMa50": -0.06928493825333557,
@@ -675,9 +675,9 @@
           "thesis": "Missile and air-defense replenishment benefits from a sustained Gulf scare.",
           "price": 605.8800048828125,
           "annualizedVol": 0.32827548080732155,
-          "upsidePct": 0.27403616392051916,
+          "upsidePct": 0.2749452548296101,
           "downsidePct": 0.12148392863996726,
-          "targetPrice": 771.9130372170438,
+          "targetPrice": 772.4638372214828,
           "stopPrice": 532.2753216052458,
           "rewardToRisk": 2.26,
           "lastQuoteDate": "2026-11-27",
@@ -744,11 +744,11 @@
           "thesis": "Naval, space, and missile defense exposure fits prolonged regional escalation.",
           "price": 561.469970703125,
           "annualizedVol": 0.27267656632607956,
-          "upsidePct": 0.2659131432320054,
+          "upsidePct": 0.2668222341410963,
           "downsidePct": 0.11488397433054981,
-          "targetPrice": 710.772215443175,
+          "targetPrice": 711.2826426892686,
           "stopPrice": 496.9660690014926,
-          "rewardToRisk": 2.31,
+          "rewardToRisk": 2.32,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": 0.027575345734092427,
           "pctVsMa50": 0.06920552836500057,
@@ -813,11 +813,11 @@
           "thesis": "Oilfield services typically follow through if crude stays bid long enough.",
           "price": 32.38999938964844,
           "annualizedVol": 0.3263946638526327,
-          "upsidePct": 0.2737731730358425,
+          "upsidePct": 0.2746822639449334,
           "downsidePct": 0.12127024854616748,
-          "targetPrice": 41.257512297181485,
+          "targetPrice": 41.28695775117208,
           "stopPrice": 28.462056113255557,
-          "rewardToRisk": 2.26,
+          "rewardToRisk": 2.27,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": -0.010470489079663543,
           "pctVsMa50": -0.01534589867669096,
@@ -882,11 +882,11 @@
           "thesis": "Jet fuel inflation and route disruptions pressure airline margins.",
           "price": 108.08999633789062,
           "annualizedVol": 0.46157591432552625,
-          "upsidePct": 0.2910666418728378,
+          "upsidePct": 0.2919757327819287,
           "downsidePct": 0.13532119197622616,
-          "targetPrice": 76.62860408377347,
+          "targetPrice": 76.53034045073902,
           "stopPrice": 122.71686348303992,
-          "rewardToRisk": 2.15,
+          "rewardToRisk": 2.16,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": -0.01271690251716935,
           "pctVsMa50": 0.002026457454875148,
@@ -951,11 +951,11 @@
           "thesis": "Cleanest direct-oil expression of Hormuz disruption without single-stock idiosyncratic risk.",
           "price": 137.77000427246094,
           "annualizedVol": 0.43135945577044116,
-          "upsidePct": 0.3094483739220625,
+          "upsidePct": 0.3103574648311534,
           "downsidePct": 0.1413813492662212,
-          "targetPrice": 180.40270806980956,
+          "targetPrice": 180.52795352823907,
           "stopPrice": 118.29189518000734,
-          "rewardToRisk": 2.19,
+          "rewardToRisk": 2.2,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": -0.05825801849489779,
           "pctVsMa50": -0.08151738949301415,
@@ -1020,11 +1020,11 @@
           "thesis": "Two-times geared WTI exposure for short-duration views with crisp invalidation.",
           "price": 47.65999984741211,
           "annualizedVol": 0.5823885399443611,
-          "upsidePct": 0.30446665279884016,
+          "upsidePct": 0.3053757437079311,
           "downsidePct": 0.14620870085360307,
-          "targetPrice": 62.17088047334691,
+          "targetPrice": 62.21420774593546,
           "stopPrice": 40.691693187039064,
-          "rewardToRisk": 2.08,
+          "rewardToRisk": 2.09,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": -0.10749823475964126,
           "pctVsMa50": -0.14518570923549975,
@@ -1089,9 +1089,9 @@
           "thesis": "Brent benchmark moves before WTI on shipping/insurance stress in the Gulf.",
           "price": 58.93000030517578,
           "annualizedVol": 0.4368915733840863,
-          "upsidePct": 0.31012007483729437,
+          "upsidePct": 0.3110291657463853,
           "downsidePct": 0.1419271062598471,
-          "targetPrice": 77.20537640997867,
+          "targetPrice": 77.25894913752883,
           "stopPrice": 50.56623588997028,
           "rewardToRisk": 2.19,
           "lastQuoteDate": "2026-11-27",
@@ -1152,8 +1152,8 @@
           "heat": 96
         },
         {
-          "t": "2026-11-28T14:47",
-          "heat": 95
+          "t": "2026-11-29T14:47",
+          "heat": 96
         }
       ]
     },
@@ -1226,7 +1226,7 @@
         },
         {
           "label": "Semiconductor disruption",
-          "value": 69
+          "value": 77
         },
         {
           "label": "Shipping disruption",
@@ -1240,30 +1240,30 @@
       "indicators": [
         {
           "label": "Semiconductor stress",
-          "value": 101.9,
+          "value": 102.1,
           "unit": "%",
-          "delta": 1.9,
+          "delta": 2.1,
           "tone": "up"
         },
         {
           "label": "Defense bid",
-          "value": 101,
+          "value": 101.1,
           "unit": "%",
-          "delta": 1,
+          "delta": 1.1,
           "tone": "up"
         },
         {
           "label": "Asia shipping risk",
-          "value": 39.6,
+          "value": 39.8,
           "unit": "pts",
-          "delta": 1.6,
+          "delta": 1.8,
           "tone": "up"
         },
         {
           "label": "Consumer hardware drawdown",
-          "value": 10,
+          "value": 10.1,
           "unit": "%",
-          "delta": 1,
+          "delta": 1.1,
           "tone": "up"
         }
       ],
@@ -1273,16 +1273,16 @@
         "Alternative foundry, packaging, and U.S.-based fab capacity can rerate on resilience demand before orders shift."
       ],
       "topPairTrade": "Long LMT / Short AAPL",
-      "refreshedAt": "2026-11-28T14:47:24.018Z",
+      "refreshedAt": "2026-11-29T14:47:29.709Z",
       "headlines": [
         {
           "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI? - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWxYV1RjLTllUWh2RUdOanBUQ3N3SDN2SWU1eDI2OWltYTJEOWtLV25KQ3V2YjhBSU9JSTREYWhlbnVobE1jZnFDVVRqMFY5SDlfTEVGcmZBUEkxSV9CdnQ1Y0JRSHFmdGFkWDJqUFQxNVZTc3RTX25uS0M0T1JuMk5ZdldWamVaWXdLWS1aOWlBVWZvTEJQcmxydFJpdVc4Q01HUW01SFFhaHZ0bk15WXd0NGjSAboBQVVfeXFMTzRCN3VrSWFXeTI2S1ZxTlUzUElkbGdSSGUyMHdnWGpYSkVVUm9US0lnZzRfRlhDazQ3X01YZUVGZk90WWRudVNvZnFpTnBpd0pzR05hbG5KNTFoV196ejdSZ2pkbEtjTjRuQm1HMTlMc1dEeERwM0YxUGxDSlJOTUp1QlJad0o4N3kzbVY1ZmZhVDhCajMtQXQyZTJjN1BsRHpid0pIMkt3R1NQdWZ5SFJPaGg3czY1a3F3?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWxYV1RjLTllUWh2RUdOanBUQ3N3SDN2SWU1eDI2OWltYTJEOWtLV25KQ3V2YjhBSU9JSTREYWhlbnVobE1jZnFDVVRqMFY5SDlfTEVGcmZBUEkxSV9CdnQ1Y0JRSHFmdGFkWDJqUFQxNVZTc3RTX25uS0M0T1JuMk5ZdldWamVaWXdLWS1aOWlBVWZvTEJQcmxydFJpdVc4Q01HUW01SFFhaHZ0bk15WXd0NGjSAboBQVVfeXFMTzRCN3VrSWFXeTI2S1ZxTlUzUElkbGdSSGUyMHdnWGpYSkVVUm9US0lnZzRfRlhDazQ3X01YZUVGZk90WWRudVNvZnFpTnBpd0pzR05hbG5KNTFoV196ejdSZ2pkbEtjTjRuQm1HMTlMc1dEeERwM0YxUGxDSlJOTUp1QlJad0o4N3kzbVY1ZmZhVDhCajMtQXQyZTJjN1BsRHpid0pIMkt3R1NQdWZ5SFJPaGg3czY1a3F3?oc=5\" target=\"_blank\">Will Taiwan vote to revive nuclear power – and why does that matter for AI?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNEI3dWtJYVd5MjZLVnFOVTNQSWRsZ1JIZTIwd2dYalhKRVVSb1RLSWdnNF9GWENrNDdfTVhlRUZmT3RZZG51U29mcWlOcGl3SnNHTmFsbko1MWhXX3p6N1JnamRsS2NONG5CbUcxOUxzV0R4RHAzRjFQbENKUk5NSnVCUlp3Sjg3eTNtVjVmZmFUOEJqMy1BdDJlMmM3UGxEemJ3SkgyS3dHU1B1ZnlIUk9oaDdzNjVrcXfSAboBQVVfeXFMTzRCN3VrSWFXeTI2S1ZxTlUzUElkbGdSSGUyMHdnWGpYSkVVUm9US0lnZzRfRlhDazQ3X01YZUVGZk90WWRudVNvZnFpTnBpd0pzR05hbG5KNTFoV196ejdSZ2pkbEtjTjRuQm1HMTlMc1dEeERwM0YxUGxDSlJOTUp1QlJad0o4N3kzbVY1ZmZhVDhCajMtQXQyZTJjN1BsRHpid0pIMkt3R1NQdWZ5SFJPaGg3czY1a3F3?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPNEI3dWtJYVd5MjZLVnFOVTNQSWRsZ1JIZTIwd2dYalhKRVVSb1RLSWdnNF9GWENrNDdfTVhlRUZmT3RZZG51U29mcWlOcGl3SnNHTmFsbko1MWhXX3p6N1JnamRsS2NONG5CbUcxOUxzV0R4RHAzRjFQbENKUk5NSnVCUlp3Sjg3eTNtVjVmZmFUOEJqMy1BdDJlMmM3UGxEemJ3SkgyS3dHU1B1ZnlIUk9oaDdzNjVrcXfSAboBQVVfeXFMTzRCN3VrSWFXeTI2S1ZxTlUzUElkbGdSSGUyMHdnWGpYSkVVUm9US0lnZzRfRlhDazQ3X01YZUVGZk90WWRudVNvZnFpTnBpd0pzR05hbG5KNTFoV196ejdSZ2pkbEtjTjRuQm1HMTlMc1dEeERwM0YxUGxDSlJOTUp1QlJad0o4N3kzbVY1ZmZhVDhCajMtQXQyZTJjN1BsRHpid0pIMkt3R1NQdWZ5SFJPaGg3czY1a3F3?oc=5\" target=\"_blank\">Will Taiwan vote to revive nuclear power – and why does that matter for AI?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
           "source": "Al Jazeera",
           "sourceUrl": "https://www.aljazeera.com",
-          "publishedAt": "Fri, 27 Nov 2026 23:22:33 GMT",
-          "publishedMs": 1795821753000,
+          "publishedAt": "Fri, 27 Nov 2026 23:10:05 GMT",
+          "publishedMs": 1795821005000,
           "relevance": 3
         },
         {
@@ -1356,16 +1356,6 @@
           "relevance": 3
         },
         {
-          "title": "TSMC gains $158 billion in value in one day as Jensen Huang returns as Nvidia CEO - Fortune",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDJKT0N0SGk5NTdyMW1wSWRScEtaRHlSenZuZUl2UTV1bklXMlkyUkhXRi1PbExqV0R1RDNWT21zZkk5WVk4OWk5ZW1MTXVRTTduMkFFOXd5WGhMY2lLNGctTlJUNlRFVGctc3laREtOQi05X05Lb3VCTlRINnkzc081RFRIUGRQSDhnNkVzbk9vMGVLNzQtakJxVUc2MjFYMEtQMzFoZVd5UTFNUWFkMFVR?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDJKT0N0SGk5NTdyMW1wSWRScEtaRHlSenZuZUl2UTV1bklXMlkyUkhXRi1PbExqV0R1RDNWT21zZkk5WVk4OWk5ZW1MTXVRTTduMkFFOXd5WGhMY2lLNGctTlJUNlRFVGctc3laREtOQi05X05Lb3VCTlRINnkzc081RFRIUGRQSDhnNkVzbk9vMGVLNzQtakJxVUc2MjFYMEtQMzFoZVd5UTFNUWFkMFVR?oc=5\" target=\"_blank\">TSMC gains $158 billion in value in one day as Jensen Huang returns as Nvidia CEO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fortune</font>",
-          "source": "Fortune",
-          "sourceUrl": "https://fortune.com",
-          "publishedAt": "Tue, 24 Nov 2026 07:05:00 GMT",
-          "publishedMs": 1795503900000,
-          "relevance": 1
-        },
-        {
           "title": "COMMENTARY: China's 'area denial' drills send message to Taiwan and well beyond - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDRnTlVIbVBXb3R6SDV3d0pxS3YwZFJHWVRaNDFGcGJYNl9GNW11Y3Y1Rm81VlRTSlFKNFpPdkwwNy1hWFN2WHdoa2dTcFVkZzVpQTg2SkFON2ozekkycUpTR2E3cmdJaGliWlBwRTRrTUp4cWlVTTJrUWpEQ2N0RFhmU3ZXWG81czlLb2wwVkZWZElWMEc5VlRJNklWZnJpLUJV?oc=5",
           "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDRnTlVIbVBXb3R6SDV3d0pxS3YwZFJHWVRaNDFGcGJYNl9GNW11Y3Y1Rm81VlRTSlFKNFpPdkwwNy1hWFN2WHdoa2dTcFVkZzVpQTg2SkFON2ozekkycUpTR2E3cmdJaGliWlBwRTRrTUp4cWlVTTJrUWpEQ2N0RFhmU3ZXWG81czlLb2wwVkZWZElWMEc5VlRJNklWZnJpLUJV?oc=5\" target=\"_blank\">COMMENTARY: China's 'area denial' drills send message to Taiwan and well beyond</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
@@ -1374,6 +1364,16 @@
           "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
           "publishedMs": 1795420800000,
           "relevance": 3
+        },
+        {
+          "title": "\"China's Ministry of State Security Has Run a Secret Operation to Secure AI Chips for at Least Two Years\" - 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtTXV4RU5RMXE2dVBJbG9Wa2ZBalhuRnFEWGNGbWYwZTQxX2ZaN3lxbTdHYkUwQzVkdEpfNVBTWGJZOVRWU19jLWVocXF6TUdOeFB6aGRiMVI?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtTXV4RU5RMXE2dVBJbG9Wa2ZBalhuRnFEWGNGbWYwZTQxX2ZaN3lxbTdHYkUwQzVkdEpfNVBTWGJZOVRWU19jLWVocXF6TUdOeFB6aGRiMVI?oc=5\" target=\"_blank\">\"China's Ministry of State Security Has Run a Secret Operation to Secure AI Chips for at Least Two Years\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>",
+          "source": "파이낸셜뉴스",
+          "sourceUrl": "https://en.fnnews.com",
+          "publishedAt": "Sun, 22 Nov 2026 14:20:24 GMT",
+          "publishedMs": 1795357224000,
+          "relevance": 1
         }
       ],
       "trades": [
@@ -2281,7 +2281,7 @@
           "heat": 96
         },
         {
-          "t": "2026-11-28T14:47",
+          "t": "2026-11-29T14:47",
           "heat": 69
         }
       ]
@@ -2352,7 +2352,7 @@
         ]
       },
       "summary": "Updated for renewed Russian drone waves, Baltic air-policing intercepts, European air-defense urgency, and the EU's staged Russian LNG exit.",
-      "heat": 84,
+      "heat": 85,
       "ww3Tilt": 2,
       "ww3Signal": {
         "tilt": 2,
@@ -2369,23 +2369,23 @@
         },
         {
           "label": "Gas / power stress",
-          "value": 84
+          "value": 85
         },
         {
           "label": "Defense replenishment",
-          "value": 90
+          "value": 85
         },
         {
           "label": "Travel drag",
-          "value": 81
+          "value": 82
         }
       ],
       "indicators": [
         {
           "label": "NATO procurement",
-          "value": 102.4,
+          "value": 102.3,
           "unit": "%",
-          "delta": 2.4,
+          "delta": 2.3,
           "tone": "up"
         },
         {
@@ -2404,9 +2404,9 @@
         },
         {
           "label": "Defense leadership",
-          "value": 101.7,
+          "value": 101.6,
           "unit": "%",
-          "delta": 1.7,
+          "delta": 1.6,
           "tone": "up"
         }
       ],
@@ -2416,107 +2416,107 @@
         "Travel weakness often shows up through bookings and sentiment before official traffic data."
       ],
       "topPairTrade": "Long RTX / Short UAL",
-      "refreshedAt": "2026-11-28T14:47:21.480Z",
+      "refreshedAt": "2026-11-29T14:47:27.355Z",
       "headlines": [
         {
-          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5\" target=\"_blank\">Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-          "source": "The New York Times",
-          "sourceUrl": "https://www.nytimes.com",
-          "publishedAt": "Sat, 28 Nov 2026 13:25:26 GMT",
-          "publishedMs": 1795872326000,
+          "title": "As Russia stalls in Ukraine, Putin escalates against Europe - Atlantic Council",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTh6enFlMlJodHMzX2hLY0VkWVdpMHJzQ0NXcUstMjlpMEJUZkJZb2QyMWVqWTN1NE9fbHBiTG9ESXlSeWU2blZVc2gtTFlaS2JSRFVUcnJVTUkzSWQxMnJNVk4taWd4d3FJa25nbHJiRjkyMmhSQVRLZ1NVcWZWcnVxNWtqcTQ2S1B2SGFqSUZCU2t2dDlKQnYzRVpyeGJRU1Z6VjBLTHFxQUFGZlBV?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTh6enFlMlJodHMzX2hLY0VkWVdpMHJzQ0NXcUstMjlpMEJUZkJZb2QyMWVqWTN1NE9fbHBiTG9ESXlSeWU2blZVc2gtTFlaS2JSRFVUcnJVTUkzSWQxMnJNVk4taWd4d3FJa25nbHJiRjkyMmhSQVRLZ1NVcWZWcnVxNWtqcTQ2S1B2SGFqSUZCU2t2dDlKQnYzRVpyeGJRU1Z6VjBLTHFxQUFGZlBV?oc=5\" target=\"_blank\">As Russia stalls in Ukraine, Putin escalates against Europe</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Atlantic Council</font>",
+          "source": "Atlantic Council",
+          "sourceUrl": "https://www.atlanticcouncil.org",
+          "publishedAt": "Sun, 29 Nov 2026 13:28:00 GMT",
+          "publishedMs": 1795958880000,
           "relevance": 2
         },
         {
-          "title": "Ukraine Is Developing New Air Defense Systems and Combat Lasers: How Air Defense Against Russian Attacks Is Changing - 24 Канал",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbjdNRlV1QkpwT0p5U0RhdzVTdG1QZWx0eklhSVQ3NFdvVnQ2dExqTXU0eGVjRU53RVpoTGZjYVg5Q3dDSERBWVJzM3Ywclg4bkRXV2xUdG9DemJra0libnhoWGpXcFBNMi0wT3N5c0dDOVVIOElxTDRUNGI1QmdZTmF4SkhtN0xyeG5hZ2RwdFVFdWNiRi1Tdk8xNElpcjA?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQbjdNRlV1QkpwT0p5U0RhdzVTdG1QZWx0eklhSVQ3NFdvVnQ2dExqTXU0eGVjRU53RVpoTGZjYVg5Q3dDSERBWVJzM3Ywclg4bkRXV2xUdG9DemJra0libnhoWGpXcFBNMi0wT3N5c0dDOVVIOElxTDRUNGI1QmdZTmF4SkhtN0xyeG5hZ2RwdFVFdWNiRi1Tdk8xNElpcjA?oc=5\" target=\"_blank\">Ukraine Is Developing New Air Defense Systems and Combat Lasers: How Air Defense Against Russian Attacks Is Changing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">24 Канал</font>",
-          "source": "24 Канал",
-          "sourceUrl": "https://24tv.ua",
-          "publishedAt": "Sat, 28 Nov 2026 10:00:00 GMT",
-          "publishedMs": 1795860000000,
+          "title": "A key Ukrainian naval drone maker expects navies worldwide to swell with cheap, AI-powered vessels - Business Insider",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHBoNnVMUnQtb3llaWRMUjBxRkZhLV9TREl4amE1RXYxYmQ2R1Y4VEp3T2RTQzZrZ042SGoxd1Rxa09QVUdSUTBCcHotRmRnVG1BZTdvUm9tUFF4QjVHMlZzeEJMOTluN0pWQXY5T0gxTnllbDdSRFdGXzdlMXNHdnBBSGdLdzB3MUEwQzdZSVI0cXR3Z1FQMWxoMGVBQlViTzdneFlnOA?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHBoNnVMUnQtb3llaWRMUjBxRkZhLV9TREl4amE1RXYxYmQ2R1Y4VEp3T2RTQzZrZ042SGoxd1Rxa09QVUdSUTBCcHotRmRnVG1BZTdvUm9tUFF4QjVHMlZzeEJMOTluN0pWQXY5T0gxTnllbDdSRFdGXzdlMXNHdnBBSGdLdzB3MUEwQzdZSVI0cXR3Z1FQMWxoMGVBQlViTzdneFlnOA?oc=5\" target=\"_blank\">A key Ukrainian naval drone maker expects navies worldwide to swell with cheap, AI-powered vessels</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
+          "source": "Business Insider",
+          "sourceUrl": "https://www.businessinsider.com",
+          "publishedAt": "Sun, 29 Nov 2026 12:13:00 GMT",
+          "publishedMs": 1795954380000,
+          "relevance": 1
+        },
+        {
+          "title": "US ally’s 1,300-mile naval show triggers beefed-up Russian security - Interesting Engineering",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGtkdkVYc2UwbGZpc3lHSmVTS3FQeHJ3d3U3YkdlVkhBck1pck9xSXB1SlVVOUxkdnZ3ZHE3U21UN3VxZWxoNml1ZjJsTmNnSEZhWkt0WURpc3ZHd19DZHdpb0JXaFJkcVNZZXhSa3FKUmloYWpib0ZpTlFDb1NVTExwM0pzbmktbGo4OUlObVlFNTlzekE?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGtkdkVYc2UwbGZpc3lHSmVTS3FQeHJ3d3U3YkdlVkhBck1pck9xSXB1SlVVOUxkdnZ3ZHE3U21UN3VxZWxoNml1ZjJsTmNnSEZhWkt0WURpc3ZHd19DZHdpb0JXaFJkcVNZZXhSa3FKUmloYWpib0ZpTlFDb1NVTExwM0pzbmktbGo4OUlObVlFNTlzekE?oc=5\" target=\"_blank\">US ally’s 1,300-mile naval show triggers beefed-up Russian security</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Interesting Engineering</font>",
+          "source": "Interesting Engineering",
+          "sourceUrl": "https://interestingengineering.com",
+          "publishedAt": "Sun, 29 Nov 2026 10:08:00 GMT",
+          "publishedMs": 1795946880000,
           "relevance": 2
         },
         {
-          "title": "NATO E-3 ‘Flying Radar’ Supports Coordinated Ukrainian Drone Strike on Russia - Military Watch Magazine",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPek14YmhrUUMtUXItY19uWVRVVXdPbnVNU1ZaS1pwSXZqaFJqcHpqaVFEMEtURG9OWHpuZnl1TG1qakduRC10UklzeHFWX0RhSUg1QjhYVXZCVWNVV0tJR2ZiMDJ6NjNLOURGcDlRY2trMFVZbko2V2w2REhlTXdSblZaUFBxM1dXTF9ROWhR?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPek14YmhrUUMtUXItY19uWVRVVXdPbnVNU1ZaS1pwSXZqaFJqcHpqaVFEMEtURG9OWHpuZnl1TG1qakduRC10UklzeHFWX0RhSUg1QjhYVXZCVWNVV0tJR2ZiMDJ6NjNLOURGcDlRY2trMFVZbko2V2w2REhlTXdSblZaUFBxM1dXTF9ROWhR?oc=5\" target=\"_blank\">NATO E-3 ‘Flying Radar’ Supports Coordinated Ukrainian Drone Strike on Russia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Military Watch Magazine</font>",
-          "source": "Military Watch Magazine",
-          "sourceUrl": "https://militarywatchmagazine.com",
-          "publishedAt": "Sat, 28 Nov 2026 07:06:00 GMT",
-          "publishedMs": 1795849560000,
+          "title": "Retired General Warns NATO's $40 Billion Counter-Drone Push Will Fall Short Without One Missing Piece - Military.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbktianRqVXU2aTVSZTUzTWZXOVBSUG9iMDk2V1VEZ19TMFRkeGI0TlBqMWR1TGpVZ29tZ1FNMGNveUZUNEhmbUNJZHdjVWdoOVhFZDlZemZGVlNrNVlYZUxlN3ZzRjJybU9VMnJISmhCY3hFVmQwb2t5SHZBUHNVd1hlME9EalcxeFNtYUJFMzlmT3JnMVVONTUwV3NqZw?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPbktianRqVXU2aTVSZTUzTWZXOVBSUG9iMDk2V1VEZ19TMFRkeGI0TlBqMWR1TGpVZ29tZ1FNMGNveUZUNEhmbUNJZHdjVWdoOVhFZDlZemZGVlNrNVlYZUxlN3ZzRjJybU9VMnJISmhCY3hFVmQwb2t5SHZBUHNVd1hlME9EalcxeFNtYUJFMzlmT3JnMVVONTUwV3NqZw?oc=5\" target=\"_blank\">Retired General Warns NATO's $40 Billion Counter-Drone Push Will Fall Short Without One Missing Piece</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Military.com</font>",
+          "source": "Military.com",
+          "sourceUrl": "https://www.military.com",
+          "publishedAt": "Sun, 29 Nov 2026 10:00:15 GMT",
+          "publishedMs": 1795946415000,
+          "relevance": 2
+        },
+        {
+          "title": "NATO Is Moving Underground in Face of Russia Threat - Newsweek",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTEpuVkVSLUJvcko4V1lxX3ZWTHRleWx4Mi1wdm5sS1YzQjE5bjRzczFwbmZkZlhGZkI3VTBoYkxCNmVWclk0NGh2SkJqNUE1aHJ3NURRcE1jMlBkYk5VNk9KS0l0VnI3UFRqTjcwcjhyeVFHSG9rNUZZTm90T20tY2xkbHZEM0EtVmJHdHN3?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPTEpuVkVSLUJvcko4V1lxX3ZWTHRleWx4Mi1wdm5sS1YzQjE5bjRzczFwbmZkZlhGZkI3VTBoYkxCNmVWclk0NGh2SkJqNUE1aHJ3NURRcE1jMlBkYk5VNk9KS0l0VnI3UFRqTjcwcjhyeVFHSG9rNUZZTm90T20tY2xkbHZEM0EtVmJHdHN3?oc=5\" target=\"_blank\">NATO Is Moving Underground in Face of Russia Threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
+          "source": "Newsweek",
+          "sourceUrl": "https://www.newsweek.com",
+          "publishedAt": "Sun, 29 Nov 2026 10:00:00 GMT",
+          "publishedMs": 1795946400000,
           "relevance": 3
         },
         {
-          "title": "Ukraine is bowed but still unbroken as freezing weather sets in - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rV2U2NF9zQjRpNkpIc0oyU3ZvaU1wMkl0Z0ZPVl85WmdXZmYzeG5zNWZMQmNkUzF3alRVYnhWeTJpT25BY2hIaGkxRkhzdklWWHpseUZ6RGZaYUU?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rV2U2NF9zQjRpNkpIc0oyU3ZvaU1wMkl0Z0ZPVl85WmdXZmYzeG5zNWZMQmNkUzF3alRVYnhWeTJpT25BY2hIaGkxRkhzdklWWHpseUZ6RGZaYUU?oc=5\" target=\"_blank\">Ukraine is bowed but still unbroken as freezing weather sets in</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-          "source": "BBC",
-          "sourceUrl": "https://www.bbc.com",
-          "publishedAt": "Fri, 27 Nov 2026 18:42:50 GMT",
-          "publishedMs": 1795804970000,
+          "title": "Estonia Plans To Shut Three Road Crossings With Russia After Alleged Gru-Linked Arson Plot - Latin Times",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0x6NndRWUFhckNJRmJfWmE1T2JNaERfZUZZZEVsWlB0UkFIU1Z4MncwbGs2aG9LTXo1Yl9JZUs2V3RsUXVoTUV5QlRyQnVDM3BrSnQ3X3JSY1g0V0M2Y0ZKQXJTNU5qTi02TTVaX1lCaTk2aUFoRHB0ZXVHbWZEYXdIbzFJUkpi?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0x6NndRWUFhckNJRmJfWmE1T2JNaERfZUZZZEVsWlB0UkFIU1Z4MncwbGs2aG9LTXo1Yl9JZUs2V3RsUXVoTUV5QlRyQnVDM3BrSnQ3X3JSY1g0V0M2Y0ZKQXJTNU5qTi02TTVaX1lCaTk2aUFoRHB0ZXVHbWZEYXdIbzFJUkpi?oc=5\" target=\"_blank\">Estonia Plans To Shut Three Road Crossings With Russia After Alleged Gru-Linked Arson Plot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latin Times</font>",
+          "source": "Latin Times",
+          "sourceUrl": "https://www.latintimes.com",
+          "publishedAt": "Sun, 29 Nov 2026 03:33:41 GMT",
+          "publishedMs": 1795923221000,
+          "relevance": 2
+        },
+        {
+          "title": "Ukraine's long-range strikes reach more than 2,400 km beyond its borders and span five seas – NYT - Українська правда",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mazJLRy1ReG45TU9ic2QydFBEajh4VHl5cGxnY1RreFFOanltQk1iQjVDVlo2SVlrQV9Xcm9jSmtDaU15S1lxY0FSN3Z6bHIwTktyVDhOWjJjb05qeEUyMzl4VXrSAXBBVV95cUxPWlhodXhjbGVkX0xVbzRpZ25MUmFPM0paSnNtN2Rib2JraEhKZVVRZEtWNGFpTEI3OU0yVkxEVHo0UDBuR29Vb1JIZ1BhVExJNzQ5X2wwYWlSalh3RlhNbWRfZ1JtR242T29sX3Q0RnZC?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mazJLRy1ReG45TU9ic2QydFBEajh4VHl5cGxnY1RreFFOanltQk1iQjVDVlo2SVlrQV9Xcm9jSmtDaU15S1lxY0FSN3Z6bHIwTktyVDhOWjJjb05qeEUyMzl4VXrSAXBBVV95cUxPWlhodXhjbGVkX0xVbzRpZ25MUmFPM0paSnNtN2Rib2JraEhKZVVRZEtWNGFpTEI3OU0yVkxEVHo0UDBuR29Vb1JIZ1BhVExJNzQ5X2wwYWlSalh3RlhNbWRfZ1JtR242T29sX3Q0RnZC?oc=5\" target=\"_blank\">Ukraine's long-range strikes reach more than 2,400 km beyond its borders and span five seas – NYT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Українська правда</font>",
+          "source": "Українська правда",
+          "sourceUrl": "https://www.pravda.com.ua",
+          "publishedAt": "Sun, 29 Nov 2026 02:26:00 GMT",
+          "publishedMs": 1795919160000,
           "relevance": 1
         },
         {
-          "title": "Germany grants Moldova €20 million to strengthen air defense - Moldova 1",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFBma3ZKbVo1ZW50WGt3MW5Zb21Nb19fa09RSUlMZXgtYXg3cGFiNGsxZHBHYXVMX09DeTRYcERJcDRsLUZTX2NUOVhTYmR5dktXNGhpS012MVljTEtTNVR1OWZKNDh1RU9qdWRjcmRuNGYwWldkMERhakV6cjNockVHZUZFdnVVbUdiTE5uSXI?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFBma3ZKbVo1ZW50WGt3MW5Zb21Nb19fa09RSUlMZXgtYXg3cGFiNGsxZHBHYXVMX09DeTRYcERJcDRsLUZTX2NUOVhTYmR5dktXNGhpS012MVljTEtTNVR1OWZKNDh1RU9qdWRjcmRuNGYwWldkMERhakV6cjNockVHZUZFdnVVbUdiTE5uSXI?oc=5\" target=\"_blank\">Germany grants Moldova €20 million to strengthen air defense</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moldova 1</font>",
-          "source": "Moldova 1",
-          "sourceUrl": "https://moldova1.md",
-          "publishedAt": "Fri, 27 Nov 2026 17:48:59 GMT",
-          "publishedMs": 1795801739000,
-          "relevance": 1
-        },
-        {
-          "title": "Ukrainian drones hit Russian Pantsir-S1 anti-aircraft system - Gwara Media",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMy12cVo3YUpKUFR3SDNGaGtjQVJ1TXhDcmE4dElMSVNKNW5vaVp0MjRlNUJBdnFIWmxhZW9BYTZ4SmxpN2s0VUhyNlBocDNvYWFvLWV3YW53Nnh3cXJYRHNKX0xhT3ppejk2enpkRHQyelNVcjFac0RDcmZrVTltbjMxODNZRk81U29qN0U4dVk?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNMy12cVo3YUpKUFR3SDNGaGtjQVJ1TXhDcmE4dElMSVNKNW5vaVp0MjRlNUJBdnFIWmxhZW9BYTZ4SmxpN2s0VUhyNlBocDNvYWFvLWV3YW53Nnh3cXJYRHNKX0xhT3ppejk2enpkRHQyelNVcjFac0RDcmZrVTltbjMxODNZRk81U29qN0U4dVk?oc=5\" target=\"_blank\">Ukrainian drones hit Russian Pantsir-S1 anti-aircraft system</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gwara Media</font>",
-          "source": "Gwara Media",
-          "sourceUrl": "https://gwaramedia.com",
-          "publishedAt": "Fri, 27 Nov 2026 15:54:28 GMT",
-          "publishedMs": 1795794868000,
+          "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Critical Threats",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWlrSFZhTEJEUkpiem43dml3SDRaamQtd1pMTlN2Z0RMUGlLZUFwUmFORHFlR3ZFTG5sS2g2WF9icm9DUVRNak0zMG4tbjF1NmZHdk9rM1VzMlVsZ3VqRFYzc1FVV3FiOGo1Nm4wQXNZY2d3TFVQSVJxTWpWTFg2bXdQV25udXhNenotTG4zYkJMTDh5ZTlMUEswbw?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWlrSFZhTEJEUkpiem43dml3SDRaamQtd1pMTlN2Z0RMUGlLZUFwUmFORHFlR3ZFTG5sS2g2WF9icm9DUVRNak0zMG4tbjF1NmZHdk9rM1VzMlVsZ3VqRFYzc1FVV3FiOGo1Nm4wQXNZY2d3TFVQSVJxTWpWTFg2bXdQV25udXhNenotTG4zYkJMTDh5ZTlMUEswbw?oc=5\" target=\"_blank\">Russian Offensive Campaign Assessment, November 28, 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Critical Threats</font>",
+          "source": "Critical Threats",
+          "sourceUrl": "https://www.criticalthreats.org",
+          "publishedAt": "Sun, 29 Nov 2026 01:44:38 GMT",
+          "publishedMs": 1795916678000,
           "relevance": 2
         },
         {
-          "title": "Kyiv feels terror at every sound as strikes kill families in their sleep - The Times",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa3VQeWtzZlpiQ0NZRUR4aGpBcXFPRjJmQldGQ1hMZmI3elVQR3B4dTFFMGxPX3BUeDdpMzFXandiV1ZaTWo0NnNKS2RqWjdfOW9kY1I2VGk1eGU0MzFnRjVZc3BjM2llZXhPVjd1Rk5oek5zQi1PNkp0VmNOOUdQMmVLeXZyVmZCbjZYM2dkM0lBQklBQnhGTlJQU24zNWkxR29EejVsdw?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOa3VQeWtzZlpiQ0NZRUR4aGpBcXFPRjJmQldGQ1hMZmI3elVQR3B4dTFFMGxPX3BUeDdpMzFXandiV1ZaTWo0NnNKS2RqWjdfOW9kY1I2VGk1eGU0MzFnRjVZc3BjM2llZXhPVjd1Rk5oek5zQi1PNkp0VmNOOUdQMmVLeXZyVmZCbjZYM2dkM0lBQklBQnhGTlJQU24zNWkxR29EejVsdw?oc=5\" target=\"_blank\">Kyiv feels terror at every sound as strikes kill families in their sleep</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times</font>",
-          "source": "The Times",
-          "sourceUrl": "https://www.thetimes.com",
-          "publishedAt": "Fri, 27 Nov 2026 15:08:07 GMT",
-          "publishedMs": 1795792087000,
-          "relevance": 1
+          "title": "NATO Jets Scramble as Drone Breaches Latvian Airspace Near the Russian Border - Latin Times",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZTEhKVTlibVhFeEZISmVpMWY2Yk9PTXFwOG82dUZoTUJrMzBERUdNR3ZRWmE1aDFZMjNKcHlpZHlsTnRPSDllOFQyT044M1A2RmVvbW5iTUJESFluZUZLR1I0YUZCZDljdmZPVktwX2haRGptMjNFa3hsZ3FpZw?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZTEhKVTlibVhFeEZISmVpMWY2Yk9PTXFwOG82dUZoTUJrMzBERUdNR3ZRWmE1aDFZMjNKcHlpZHlsTnRPSDllOFQyT044M1A2RmVvbW5iTUJESFluZUZLR1I0YUZCZDljdmZPVktwX2haRGptMjNFa3hsZ3FpZw?oc=5\" target=\"_blank\">NATO Jets Scramble as Drone Breaches Latvian Airspace Near the Russian Border</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latin Times</font>",
+          "source": "Latin Times",
+          "sourceUrl": "https://www.latintimes.com",
+          "publishedAt": "Sat, 28 Nov 2026 22:11:43 GMT",
+          "publishedMs": 1795903903000,
+          "relevance": 3
         },
         {
-          "title": "Two NATO States Sound Drone Alert, Scramble Fighter Jets - Newsweek",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlliVndIOTlIbmlmSUJJQUdSY0Rpd1RsdGNDY21tWElZNTlQLWlyRlBfSTAzeUJTUWI1RGVUU3lVY05SSDJxNFowQWt5N0JUSVlEektFdHEzUTMya0VCMWRBVXlFeGN1bWowVGlGMFlKT09pLXRBSDNpaW14dmplU1dZbWw4c3JGSElLZERB?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlliVndIOTlIbmlmSUJJQUdSY0Rpd1RsdGNDY21tWElZNTlQLWlyRlBfSTAzeUJTUWI1RGVUU3lVY05SSDJxNFowQWt5N0JUSVlEektFdHEzUTMya0VCMWRBVXlFeGN1bWowVGlGMFlKT09pLXRBSDNpaW14dmplU1dZbWw4c3JGSElLZERB?oc=5\" target=\"_blank\">Two NATO States Sound Drone Alert, Scramble Fighter Jets</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
-          "source": "Newsweek",
-          "sourceUrl": "https://www.newsweek.com",
-          "publishedAt": "Fri, 27 Nov 2026 10:32:00 GMT",
-          "publishedMs": 1795775520000,
-          "relevance": 2
-        },
-        {
-          "title": "Latvia, Estonia issue drone warnings amid reported attacks in Russia - Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY2ZMbGJQemUxX0pUQzlLYzJDTF91WG5rNzBGVHNNbFFJRmZWX3JtU1ZHYm9tbUVId1ZKMGZMVlNNdWlfcGs4a1JLenpRbVlpUGF3WWV5aVp0WlNYemRCMGFOeTdPLUZmSnFzYm1Mcm56Sm1YZ0FhNHhObU1OTkhVT3dRdGYyV2ZDZFJ1bUlXOUp4NTdrSEUxOWhfTFBVRVlEWnp3STN3dk5FTEplVW5FMWo1RHhrTTJRRXhJ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY2ZMbGJQemUxX0pUQzlLYzJDTF91WG5rNzBGVHNNbFFJRmZWX3JtU1ZHYm9tbUVId1ZKMGZMVlNNdWlfcGs4a1JLenpRbVlpUGF3WWV5aVp0WlNYemRCMGFOeTdPLUZmSnFzYm1Mcm56Sm1YZ0FhNHhObU1OTkhVT3dRdGYyV2ZDZFJ1bUlXOUp4NTdrSEUxOWhfTFBVRVlEWnp3STN3dk5FTEplVW5FMWo1RHhrTTJRRXhJ?oc=5\" target=\"_blank\">Latvia, Estonia issue drone warnings amid reported attacks in Russia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
-          "source": "Anadolu Ajansı",
-          "sourceUrl": "https://www.aa.com.tr",
-          "publishedAt": "Fri, 27 Nov 2026 10:29:39 GMT",
-          "publishedMs": 1795775379000,
-          "relevance": 2
-        },
-        {
-          "title": "Ukraine's former top general helps Norway strengthen air defenses along Russian border - Hromadske",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVIzWkw0TFo2R2x5WW5tcnlzaDJ3U0pRRE1HVkJMN3N6cnI1aFlsQkkxWkpMTE1mSGxSTUNOUkZQa0s1dVNMeWRlTzJQbFQ5TlJjRVJONmQ1Y25TT3hjaW5CTTBmaHk5a0o0b3VFaURmQTRKOXZOcEd6aTIybldvU1dqbWhkZXE2ZjFOSjZzeTdQMVFQbW5MUjJGdlc4VHhncEtUby1ZOExFMndLaVBYOUZ0SVpRQlFteUlSOGNjSdIBxAFBVV95cUxOUVpmdF9seUJ2c2lISUtmenBMLVhZQ0c4X3ZySHAtd28xNTQ3VmR6bC1seXdXU09NbUlWcTZiVW9FMVV6S3lNOEF6WXc0M0djYXU5N0hhcEtISXcwZ3ZlT3JyUXJLY082MlIwRDBPTWNtOXhvYk95Si1wNTdfcTRYbzJ0SzJ3OWFodnZNTE5XOFBQeVFSd3d5UmpycU9EOUpyVTEtZ3BVZ1NxSGxoQzNxZlRmNXprWjhDenVlVklrZGlzMHF6?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVIzWkw0TFo2R2x5WW5tcnlzaDJ3U0pRRE1HVkJMN3N6cnI1aFlsQkkxWkpMTE1mSGxSTUNOUkZQa0s1dVNMeWRlTzJQbFQ5TlJjRVJONmQ1Y25TT3hjaW5CTTBmaHk5a0o0b3VFaURmQTRKOXZOcEd6aTIybldvU1dqbWhkZXE2ZjFOSjZzeTdQMVFQbW5MUjJGdlc4VHhncEtUby1ZOExFMndLaVBYOUZ0SVpRQlFteUlSOGNjSdIBxAFBVV95cUxOUVpmdF9seUJ2c2lISUtmenBMLVhZQ0c4X3ZySHAtd28xNTQ3VmR6bC1seXdXU09NbUlWcTZiVW9FMVV6S3lNOEF6WXc0M0djYXU5N0hhcEtISXcwZ3ZlT3JyUXJLY082MlIwRDBPTWNtOXhvYk95Si1wNTdfcTRYbzJ0SzJ3OWFodnZNTE5XOFBQeVFSd3d5UmpycU9EOUpyVTEtZ3BVZ1NxSGxoQzNxZlRmNXprWjhDenVlVklrZGlzMHF6?oc=5\" target=\"_blank\">Ukraine's former top general helps Norway strengthen air defenses along Russian border</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hromadske</font>",
-          "source": "Hromadske",
-          "sourceUrl": "https://hromadske.ua",
-          "publishedAt": "Fri, 27 Nov 2026 09:56:00 GMT",
-          "publishedMs": 1795773360000,
-          "relevance": 2
+          "title": "US ally’s 45 drones targeted Russia as NATO ‘flying radar’ orbits nearby - Interesting Engineering",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU09wcmdoc2pJbFBubXZYeTFURHh0N183dFdJWE5HY185cXBNVUxseWgwZjFvcnhVS0FjZWdvU0QydW5yalh3cGRxNEdVdldRTmJtUzJiQ1FqckhhZDZJeHV3Umd6c3h3Qk9MZ0g3RTRMS0tXSHJsSHhnYnoydzZWQVlaeGpRanFVeEE?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPU09wcmdoc2pJbFBubXZYeTFURHh0N183dFdJWE5HY185cXBNVUxseWgwZjFvcnhVS0FjZWdvU0QydW5yalh3cGRxNEdVdldRTmJtUzJiQ1FqckhhZDZJeHV3Umd6c3h3Qk9MZ0g3RTRMS0tXSHJsSHhnYnoydzZWQVlaeGpRanFVeEE?oc=5\" target=\"_blank\">US ally’s 45 drones targeted Russia as NATO ‘flying radar’ orbits nearby</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Interesting Engineering</font>",
+          "source": "Interesting Engineering",
+          "sourceUrl": "https://interestingengineering.com",
+          "publishedAt": "Sat, 28 Nov 2026 18:46:00 GMT",
+          "publishedMs": 1795891560000,
+          "relevance": 3
         }
       ],
       "trades": [
@@ -2533,9 +2533,9 @@
           "thesis": "European air-defense demand and replenishment programs remain the cleanest expression.",
           "price": 198.47999572753906,
           "annualizedVol": 0.23341506148646904,
-          "upsidePct": 0.2936645132930322,
+          "upsidePct": 0.29457360420212314,
           "downsidePct": 0.12780696250513415,
-          "targetPrice": 256.76652707126993,
+          "targetPrice": 256.94696343102225,
           "stopPrice": 173.1128703555703,
           "rewardToRisk": 2.3,
           "lastQuoteDate": "2026-11-27",
@@ -2602,11 +2602,11 @@
           "thesis": "Broad NATO procurement and missile demand support backlog expansion.",
           "price": 605.8800048828125,
           "annualizedVol": 0.32827548080732155,
-          "upsidePct": 0.2860361639205191,
+          "upsidePct": 0.28694525482961003,
           "downsidePct": 0.13048392863996727,
-          "targetPrice": 779.1835972756376,
+          "targetPrice": 779.7343972800766,
           "stopPrice": 526.8224015613006,
-          "rewardToRisk": 2.19,
+          "rewardToRisk": 2.2,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": 0.010816948819743126,
           "pctVsMa50": 0.07603765444222607,
@@ -2671,11 +2671,11 @@
           "thesis": "Command, radar, and interceptors fit higher European readiness spending.",
           "price": 561.469970703125,
           "annualizedVol": 0.27267656632607956,
-          "upsidePct": 0.27791314323200533,
+          "upsidePct": 0.27882223414109625,
           "downsidePct": 0.1238839743305498,
-          "targetPrice": 717.5098550916124,
+          "targetPrice": 718.0202823377061,
           "stopPrice": 491.9128392651645,
-          "rewardToRisk": 2.24,
+          "rewardToRisk": 2.25,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": 0.027575345734092427,
           "pctVsMa50": 0.06920552836500057,
@@ -2740,11 +2740,11 @@
           "thesis": "Ammunition, armored systems, and defense electronics benefit from rearmament.",
           "price": 363.3599853515625,
           "annualizedVol": 0.20373972593833886,
-          "upsidePct": 0.26658369579328145,
+          "upsidePct": 0.2674927867023724,
           "downsidePct": 0.11467879828658667,
-          "targetPrice": 460.2258331499746,
+          "targetPrice": 460.5561604093852,
           "stopPrice": 321.6902988860136,
-          "rewardToRisk": 2.32,
+          "rewardToRisk": 2.33,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": 0.009272127124457331,
           "pctVsMa50": 0.04260334729563922,
@@ -2809,9 +2809,9 @@
           "thesis": "Naval emphasis rises when the Atlantic and northern flank look less secure.",
           "price": 304.4800109863281,
           "annualizedVol": 0.3600829215676366,
-          "upsidePct": 0.2683746919360625,
+          "upsidePct": 0.2692837828451534,
           "downsidePct": 0.12500898265259622,
-          "targetPrice": 386.1947401354729,
+          "targetPrice": 386.4715401454604,
           "stopPrice": 266.41727457487593,
           "rewardToRisk": 2.15,
           "lastQuoteDate": "2026-11-27",
@@ -2878,9 +2878,9 @@
           "thesis": "Europe often leans harder on LNG when pipeline and security risk rises.",
           "price": 305.0400085449219,
           "annualizedVol": 0.34597719320147563,
-          "upsidePct": 0.2884753579819224,
+          "upsidePct": 0.28938444889101334,
           "downsidePct": 0.13246577381485744,
-          "targetPrice": 393.0365342087269,
+          "targetPrice": 393.3138433074041,
           "stopPrice": 264.63264776852805,
           "rewardToRisk": 2.18,
           "lastQuoteDate": "2026-11-27",
@@ -2947,11 +2947,11 @@
           "thesis": "US gas infrastructure gains if LNG feedgas demand persists.",
           "price": 32.06999969482422,
           "annualizedVol": 0.2589432239628371,
-          "upsidePct": 0.25378197909700717,
+          "upsidePct": 0.25469107000609803,
           "downsidePct": 0.11315240347086375,
-          "targetPrice": 40.20878768701712,
+          "targetPrice": 40.237942232194236,
           "stopPrice": 28.44120215004499,
-          "rewardToRisk": 2.24,
+          "rewardToRisk": 2.25,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": 0.011860531534326504,
           "pctVsMa50": 0.0008238665611002858,
@@ -3016,9 +3016,9 @@
           "thesis": "Appalachian gas names can re-rate if Europe drives another gas bid.",
           "price": 51.86000061035156,
           "annualizedVol": 0.2923251907997544,
-          "upsidePct": 0.25887100532416896,
+          "upsidePct": 0.2597800962332598,
           "downsidePct": 0.11728723728043271,
-          "targetPrice": 65.28505110446528,
+          "targetPrice": 65.3321965595656,
           "stopPrice": 45.77748441340188,
           "rewardToRisk": 2.21,
           "lastQuoteDate": "2026-11-27",
@@ -3085,9 +3085,9 @@
           "thesis": "Transatlantic travel demand and costs get hit in a Europe security shock.",
           "price": 108.08999633789062,
           "annualizedVol": 0.46157591432552625,
-          "upsidePct": 0.2810666418728378,
+          "upsidePct": 0.28197573278192867,
           "downsidePct": 0.13532119197622616,
-          "targetPrice": 77.70950404715236,
+          "targetPrice": 77.61124041411793,
           "stopPrice": 122.71686348303992,
           "rewardToRisk": 2.08,
           "lastQuoteDate": "2026-11-27",
@@ -3154,11 +3154,11 @@
           "thesis": "Travel-discretionary exposure is vulnerable to European headline risk.",
           "price": 28.149999618530273,
           "annualizedVol": 0.4509724671818548,
-          "upsidePct": 0.2798108101740977,
+          "upsidePct": 0.28071990108318856,
           "downsidePct": 0.1343008287209998,
-          "targetPrice": 20.273325418868776,
+          "targetPrice": 20.24773451012466,
           "stopPrice": 31.93056789579472,
-          "rewardToRisk": 2.08,
+          "rewardToRisk": 2.09,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": -0.03090525906356603,
           "pctVsMa50": 0.04658511099072852,
@@ -3223,11 +3223,11 @@
           "thesis": "US Henry Hub gas tightens when Europe leans harder on US LNG cargoes.",
           "price": 9.84000015258789,
           "annualizedVol": 0.4276160752544356,
-          "upsidePct": 0.2989914124391774,
+          "upsidePct": 0.2999005033482683,
           "downsidePct": 0.14101006806137706,
-          "targetPrice": 12.782075696611866,
+          "targetPrice": 12.791021151296036,
           "stopPrice": 8.452461061347512,
-          "rewardToRisk": 2.12,
+          "rewardToRisk": 2.13,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": -0.0011074098487342877,
           "pctVsMa50": -0.04089827203837634,
@@ -3292,11 +3292,11 @@
           "thesis": "European nuclear restart and Rosatom decoupling support uranium supply tightness.",
           "price": 29.170000076293945,
           "annualizedVol": 0.47275945566115296,
-          "upsidePct": 0.3043756450941632,
+          "upsidePct": 0.3052847360032541,
           "downsidePct": 0.14538475709355306,
-          "targetPrice": 38.048637666912704,
+          "targetPrice": 38.07515584880025,
           "stopPrice": 24.929126700783026,
-          "rewardToRisk": 2.09,
+          "rewardToRisk": 2.1,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": -0.07201319187772111,
           "pctVsMa50": -0.1755508631123913,
@@ -3361,9 +3361,9 @@
           "thesis": "Gold absorbs the geopolitical risk bid that doesn't make it into specific defense names.",
           "price": 334.3999938964844,
           "annualizedVol": 0.26435303132632326,
-          "upsidePct": 0.25462807340634563,
+          "upsidePct": 0.25553716431543655,
           "downsidePct": 0.11383985509720128,
-          "targetPrice": 419.54762008944,
+          "targetPrice": 419.85162008389125,
           "stopPrice": 296.3319470468036,
           "rewardToRisk": 2.24,
           "lastQuoteDate": "2026-11-27",
@@ -3430,11 +3430,11 @@
           "thesis": "Ag prices typically retighten when Black Sea grain corridor faces escalating attacks.",
           "price": 26.75,
           "annualizedVol": 0.11751441437420551,
-          "upsidePct": 0.22721223714779187,
+          "upsidePct": 0.22812132805688276,
           "downsidePct": 0.09156448813712634,
-          "targetPrice": 32.82792734370343,
+          "targetPrice": 32.85224552552162,
           "stopPrice": 24.30064994233187,
-          "rewardToRisk": 2.48,
+          "rewardToRisk": 2.49,
           "lastQuoteDate": "2026-11-27",
           "pctVsMa22": 0.011968224032210375,
           "pctVsMa50": -0.025806121535091445,
@@ -3493,8 +3493,8 @@
           "heat": 92
         },
         {
-          "t": "2026-11-28T14:47",
-          "heat": 84
+          "t": "2026-11-29T14:47",
+          "heat": 85
         }
       ]
     },
@@ -3560,7 +3560,7 @@
       "subScores": [
         {
           "label": "DPRK provocation",
-          "value": 66
+          "value": 58
         },
         {
           "label": "Semiconductor knock-on",
@@ -3572,7 +3572,7 @@
         },
         {
           "label": "Currency / capital stress",
-          "value": 54
+          "value": 60
         }
       ],
       "indicators": [
@@ -3585,9 +3585,9 @@
         },
         {
           "label": "USD/KRW stress",
-          "value": 101,
+          "value": 100.9,
           "unit": "%",
-          "delta": 1,
+          "delta": 0.9,
           "tone": "up"
         },
         {
@@ -3611,36 +3611,56 @@
         "Risk-off flows into USD and away from KRW often outlast the immediate headline cycle, lifting dollar-strength expressions even after launch news fades."
       ],
       "topPairTrade": "Long LMT / Short EWY",
-      "refreshedAt": "2026-11-28T14:47:22.069Z",
+      "refreshedAt": "2026-11-29T14:47:27.599Z",
       "headlines": [
         {
-          "title": "The Mad Dash for Memory Chips—and the Pain It’s Causing Holiday Shoppers - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV3lzWDNiMFhrQzZ2alpLdlZEMW1wM3oycmhQUFllTGgyMVlqdlNxejY0WWZvOC1DcUkyaUREQm8xZUIxbmNYMjZtZ2UtVWxEUlpQSDFBOTQ1WVdVb1lHOU1ydGhFbFFUWl9YQU0xbWVsMHhXdFI3Tnhkb1FKSEhfaGZR?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNV3lzWDNiMFhrQzZ2alpLdlZEMW1wM3oycmhQUFllTGgyMVlqdlNxejY0WWZvOC1DcUkyaUREQm8xZUIxbmNYMjZtZ2UtVWxEUlpQSDFBOTQ1WVdVb1lHOU1ydGhFbFFUWl9YQU0xbWVsMHhXdFI3Tnhkb1FKSEhfaGZR?oc=5\" target=\"_blank\">The Mad Dash for Memory Chips—and the Pain It’s Causing Holiday Shoppers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-          "source": "WSJ",
-          "sourceUrl": "https://www.wsj.com",
-          "publishedAt": "Fri, 27 Nov 2026 20:01:32 GMT",
-          "publishedMs": 1795809692000,
+          "title": "South Korea stocks tumble as Samsung and SK Hynix unwind AI-driven gains - Traders Union",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tR0VhSVB1RkFxUXRDM1UzbWRrWlp6Z3ZUVDBsNnd1NDV4N2pxQVVlT1BaT0pjeGJEb1JDQ29yR2lfeGtvSjZUY3FvU210NFc4M0x4WE11VjJFLWZMYWVmSTF1dEpveFVRdE4zWkJiT0NzaXhLb0ZoY1BmYkYzd2M?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0tR0VhSVB1RkFxUXRDM1UzbWRrWlp6Z3ZUVDBsNnd1NDV4N2pxQVVlT1BaT0pjeGJEb1JDQ29yR2lfeGtvSjZUY3FvU210NFc4M0x4WE11VjJFLWZMYWVmSTF1dEpveFVRdE4zWkJiT0NzaXhLb0ZoY1BmYkYzd2M?oc=5\" target=\"_blank\">South Korea stocks tumble as Samsung and SK Hynix unwind AI-driven gains</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Traders Union</font>",
+          "source": "Traders Union",
+          "sourceUrl": "https://tradersunion.com",
+          "publishedAt": "Sun, 29 Nov 2026 10:11:51 GMT",
+          "publishedMs": 1795947111000,
+          "relevance": 2
+        },
+        {
+          "title": "Samsung and SK face uncertain outlook for next year amid U.S. tariff pressure : Business/Industry : JKN - 재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WdktKbXM1dlBvdHJQbExUQ3RSZHdNQ0Qzbk9GMi0zUDJvUFotV05wUG9hUWh5bFBqOWpwaW9NOXVhZ0IzRDQxTGxNelFjYzJOZS1EN0xWR01WRVY0MWFxVEJ3?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WdktKbXM1dlBvdHJQbExUQ3RSZHdNQ0Qzbk9GMi0zUDJvUFotV05wUG9hUWh5bFBqOWpwaW9NOXVhZ0IzRDQxTGxNelFjYzJOZS1EN0xWR01WRVY0MWFxVEJ3?oc=5\" target=\"_blank\">Samsung and SK face uncertain outlook for next year amid U.S. tariff pressure : Business/Industry : JKN</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">재경일보</font>",
+          "source": "재경일보",
+          "sourceUrl": "https://news.jkn.co.kr",
+          "publishedAt": "Sun, 29 Nov 2026 03:20:10 GMT",
+          "publishedMs": 1795922410000,
+          "relevance": 1
+        },
+        {
+          "title": "Japan, South Korea Stocks Under Renewed Pressure as KOSPI Slumps Over 5%; Samsung, SK Hynix Plunge Nearly 9% - TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQUliTk5EaXh2OWhtWk83OGYtcEpadkdoS082REp5U3ppVExnZUhfMHY1MTBsU0VOamdJQllDNDR3dnVrWVRFVGU4RXRRTDZMU2dHR21vLU1XS2taZ1QxZEVZYlFiYURJTkNZaENrV2s3Sk9Ma3QyVTJ2WXBMd2JXVEs5dGRVdFp0VHJBMnBwbU5OWHJDdGdqSXNHcmJmbmRqTGl3Rl8yNXMxX1NveTFvRTc2Z1Rid21EQkdOTm11OGI2aTA?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQUliTk5EaXh2OWhtWk83OGYtcEpadkdoS082REp5U3ppVExnZUhfMHY1MTBsU0VOamdJQllDNDR3dnVrWVRFVGU4RXRRTDZMU2dHR21vLU1XS2taZ1QxZEVZYlFiYURJTkNZaENrV2s3Sk9Ma3QyVTJ2WXBMd2JXVEs5dGRVdFp0VHJBMnBwbU5OWHJDdGdqSXNHcmJmbmRqTGl3Rl8yNXMxX1NveTFvRTc2Z1Rid21EQkdOTm11OGI2aTA?oc=5\" target=\"_blank\">Japan, South Korea Stocks Under Renewed Pressure as KOSPI Slumps Over 5%; Samsung, SK Hynix Plunge Nearly 9%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingKey</font>",
+          "source": "TradingKey",
+          "sourceUrl": "https://www.tradingkey.com",
+          "publishedAt": "Sat, 28 Nov 2026 14:47:46 GMT",
+          "publishedMs": 1795877266000,
+          "relevance": 2
+        },
+        {
+          "title": "Analyst Says Samsung Electronics Could Drop to 40,000 Won as AI Bubble Risks Grow - bloomingbit",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ONmh4Ui1wVV9ualNDcklsU3BldUtaVzc2bnBMeWRJbW0tZjduVnBRUEp4dGloN2ZFeFoxQ29FekQzTkJheF8zWEZtZGtibElhVDJjZQ?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ONmh4Ui1wVV9ualNDcklsU3BldUtaVzc2bnBMeWRJbW0tZjduVnBRUEp4dGloN2ZFeFoxQ29FekQzTkJheF8zWEZtZGtibElhVDJjZQ?oc=5\" target=\"_blank\">Analyst Says Samsung Electronics Could Drop to 40,000 Won as AI Bubble Risks Grow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">bloomingbit</font>",
+          "source": "bloomingbit",
+          "sourceUrl": "https://en.bloomingbit.io",
+          "publishedAt": "Sat, 28 Nov 2026 00:29:11 GMT",
+          "publishedMs": 1795825751000,
           "relevance": 1
         },
         {
           "title": "Why Investors Should Consider South Korea ETFs for the Long Term - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSXpaSFR6SWZ2ZVU0ZnVPVkFvNWhhb3NoY01aX0x6VWF3S2dTT252LUF3WGw4Z1ZaaXVzeTVlaWE5TGI4NU5NakUwY2xqU0p0RHhMUVB1QlJFZ19MdVN2RXY1ZTh3R1lqOTg1blY1V2dQeW5faW4yRnlxMS1vYmpFb3pYaGh4RVJsVjhkckhRTWNJV0x3dkFGajZDUmt6bHQxVDV4S2RqNE9lNDV6akdfUDQxSkRwREhvdEVFVw?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPSXpaSFR6SWZ2ZVU0ZnVPVkFvNWhhb3NoY01aX0x6VWF3S2dTT252LUF3WGw4Z1ZaaXVzeTVlaWE5TGI4NU5NakUwY2xqU0p0RHhMUVB1QlJFZ19MdVN2RXY1ZTh3R1lqOTg1blY1V2dQeW5faW4yRnlxMS1vYmpFb3pYaGh4RVJsVjhkckhRTWNJV0x3dkFGajZDUmt6bHQxVDV4S2RqNE9lNDV6akdfUDQxSkRwREhvdEVFVw?oc=5\" target=\"_blank\">Why Investors Should Consider South Korea ETFs for the Long Term</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHNZcm9aaG8yZS03cmljUGFFNDNpUUpGZkV1UFRlN2FwYTlHTkxteWowd0M5bXhYbTNQVjNvQnhRSzBHMHk4MGJTWkVPaTNvXzFuRkpmYjZlM1BmY3o3UkFlb3l2WllWaHlvV1I3eEtGZTRnbDYyeTBJLVU5cVFReFA3WDVSZGNnR0VRWGZDZ08yOGNFTkVORjZOZUpLb0wxV1ByN0xjeUlrcnFkcmpTaV80V2xYUkpTdlZN?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHNZcm9aaG8yZS03cmljUGFFNDNpUUpGZkV1UFRlN2FwYTlHTkxteWowd0M5bXhYbTNQVjNvQnhRSzBHMHk4MGJTWkVPaTNvXzFuRkpmYjZlM1BmY3o3UkFlb3l2WllWaHlvV1I3eEtGZTRnbDYyeTBJLVU5cVFReFA3WDVSZGNnR0VRWGZDZ08yOGNFTkVORjZOZUpLb0wxV1ByN0xjeUlrcnFkcmpTaV80V2xYUkpTdlZN?oc=5\" target=\"_blank\">Why Investors Should Consider South Korea ETFs for the Long Term</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
           "source": "TradingView",
-          "sourceUrl": "https://www.tradingview.com",
+          "sourceUrl": "https://es.tradingview.com",
           "publishedAt": "Fri, 27 Nov 2026 15:39:00 GMT",
           "publishedMs": 1795793940000,
-          "relevance": 2
-        },
-        {
-          "title": "Why South Korea’s chip boom is now a US tariff trap as a US$350b pledge looms - South China Morning Post",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTS0zWGZua2M1NmlYbThiWTNkNWpESUlDS3FOWVRhZjZ0T1BMMG5nT1NtUzJqYkxGRUtVbFI5N2htOUYxX01COW5fQnY2ei1FdnhRRXZWaHU2U2ZQX0pkeVYxRGJvU00zMWwway14bkk1MnRGTDVCUkFNbmdrYzdxdDM3XzhMR1ltRFdxUEdQQmRLV19PRmhGQks4YVZaZjhRU1V5aGNDZklHZlVqeXlDbWxxdjQyTlIxVkNRNGVB0gG-AUFVX3lxTFBYTjlyMHlhNHlLMHZLTGNpbklKYkFqMm12TGpVaFJEMC00SXNkNURfTDRxSjBrQlVUcUc5WFVCXzdkMk0zalllRGp1Rk11dmt4cUU2dk10c0NENlRzMDdYU0wxbnFKZFFhQWo1RktnUmExX2hBV1VFRFVJMHNuNER1eE54dkUwSklDVEtxX2NjWHhNRlNZRXpCbzllbTZqSExsUUd0bDl4ejVaS3VRY1BscllNbzV6UkdMN2M0ZXc?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOTS0zWGZua2M1NmlYbThiWTNkNWpESUlDS3FOWVRhZjZ0T1BMMG5nT1NtUzJqYkxGRUtVbFI5N2htOUYxX01COW5fQnY2ei1FdnhRRXZWaHU2U2ZQX0pkeVYxRGJvU00zMWwway14bkk1MnRGTDVCUkFNbmdrYzdxdDM3XzhMR1ltRFdxUEdQQmRLV19PRmhGQks4YVZaZjhRU1V5aGNDZklHZlVqeXlDbWxxdjQyTlIxVkNRNGVB0gG-AUFVX3lxTFBYTjlyMHlhNHlLMHZLTGNpbklKYkFqMm12TGpVaFJEMC00SXNkNURfTDRxSjBrQlVUcUc5WFVCXzdkMk0zalllRGp1Rk11dmt4cUU2dk10c0NENlRzMDdYU0wxbnFKZFFhQWo1RktnUmExX2hBV1VFRFVJMHNuNER1eE54dkUwSklDVEtxX2NjWHhNRlNZRXpCbzllbTZqSExsUUd0bDl4ejVaS3VRY1BscllNbzV6UkdMN2M0ZXc?oc=5\" target=\"_blank\">Why South Korea’s chip boom is now a US tariff trap as a US$350b pledge looms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
-          "source": "South China Morning Post",
-          "sourceUrl": "https://www.scmp.com",
-          "publishedAt": "Fri, 27 Nov 2026 11:00:14 GMT",
-          "publishedMs": 1795777214000,
           "relevance": 2
         },
         {
@@ -3691,26 +3711,6 @@
           "sourceUrl": "https://en.sedaily.com",
           "publishedAt": "Fri, 27 Nov 2026 00:45:02 GMT",
           "publishedMs": 1795740302000,
-          "relevance": 1
-        },
-        {
-          "title": "Japan, SKorea 'comfort women' feud flares amid Pyongyang missile fears - Yeni Safak English",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNUl2Tl9CazV3T096ZHBna1hpNFF1VEF6Z0c2elpoVmtCNkZXSWVCZFR3NjJHUUpoRWk1eWcxNnNOT3VaU0s1SjNzYjBQMFhoQXcwVHB3aWNDeGd1ZC1XbkVMMXJNY2xYRm44NUZmdUw4bmpuUHhhT3V5WkMyeE1rRkdtUU01VGI1Umo4NXlqeVNOdVpmWmJxRGhNTEdtaTNMZWZ3QzRiRS1RZw?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNUl2Tl9CazV3T096ZHBna1hpNFF1VEF6Z0c2elpoVmtCNkZXSWVCZFR3NjJHUUpoRWk1eWcxNnNOT3VaU0s1SjNzYjBQMFhoQXcwVHB3aWNDeGd1ZC1XbkVMMXJNY2xYRm44NUZmdUw4bmpuUHhhT3V5WkMyeE1rRkdtUU01VGI1Umo4NXlqeVNOdVpmWmJxRGhNTEdtaTNMZWZ3QzRiRS1RZw?oc=5\" target=\"_blank\">Japan, SKorea 'comfort women' feud flares amid Pyongyang missile fears</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Safak English</font>",
-          "source": "Yeni Safak English",
-          "sourceUrl": "https://en.yenisafak.com",
-          "publishedAt": "Thu, 26 Nov 2026 23:51:44 GMT",
-          "publishedMs": 1795737104000,
-          "relevance": 3
-        },
-        {
-          "title": "Huawei to Unveil HBM Design With 2x Data Pin Density of Samsung, SK Hynix Chips - bloomingbit",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zQmRScG4wc01wV283clRNRDBMUU4wcDZSM1d2SEdCQWZKRFd1UmEtN05IaVNLMUI4b3pjeFpZM2ZSSWN0a2xIYUhuVWF5OF85ZHc0ZQ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zQmRScG4wc01wV283clRNRDBMUU4wcDZSM1d2SEdCQWZKRFd1UmEtN05IaVNLMUI4b3pjeFpZM2ZSSWN0a2xIYUhuVWF5OF85ZHc0ZQ?oc=5\" target=\"_blank\">Huawei to Unveil HBM Design With 2x Data Pin Density of Samsung, SK Hynix Chips</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">bloomingbit</font>",
-          "source": "bloomingbit",
-          "sourceUrl": "https://en.bloomingbit.io",
-          "publishedAt": "Thu, 26 Nov 2026 20:12:23 GMT",
-          "publishedMs": 1795723943000,
           "relevance": 1
         }
       ],
@@ -4546,7 +4546,7 @@
       ],
       "heatHistory": [
         {
-          "t": "2026-11-28T14:47",
+          "t": "2026-11-29T14:47",
           "heat": 58
         }
       ]
