@@ -84,12 +84,12 @@
       "maxAdverseTotal": -137.81780000000018
     },
     "conviction:5": {
-      "n": 462,
-      "wins": 40,
-      "totalPnlPct": -38.94850000000002,
-      "lastUpdated": "2026-06-18",
+      "n": 463,
+      "wins": 41,
+      "totalPnlPct": -38.948400000000014,
+      "lastUpdated": "2026-12-03",
       "exitReasons": {
-        "horizon_exceeded": 173,
+        "horizon_exceeded": 174,
         "stop_hit": 289
       },
       "failureKinds": {
@@ -99,7 +99,7 @@
         "stop_overshoot": 6,
         "stop_hit_quick": 2
       },
-      "holdingDaysTotal": 12869,
+      "holdingDaysTotal": 12897,
       "maxFavorableTotal": 20.62980000000007,
       "maxAdverseTotal": -43.85380000000001
     },
@@ -650,12 +650,12 @@
       "maxAdverseTotal": -25.338600000000007
     },
     "direction:SHORT": {
-      "n": 2064,
-      "wins": 522,
-      "totalPnlPct": -127.42250000000006,
-      "lastUpdated": "2026-05-14",
+      "n": 2065,
+      "wins": 523,
+      "totalPnlPct": -127.42240000000005,
+      "lastUpdated": "2026-12-03",
       "exitReasons": {
-        "horizon_exceeded": 1009,
+        "horizon_exceeded": 1010,
         "target_hit": 1,
         "stop_hit": 1054
       },
@@ -667,7 +667,7 @@
         "stop_overshoot": 82,
         "stop_hit_quick": 40
       },
-      "holdingDaysTotal": 42955,
+      "holdingDaysTotal": 42983,
       "maxFavorableTotal": 89.57469999999986,
       "maxAdverseTotal": -173.54200000000031
     },
@@ -1078,14 +1078,14 @@
       "maxAdverseTotal": -9.5975
     },
     "scenario:taiwan": {
-      "n": 2201,
-      "wins": 620,
-      "totalPnlPct": -35.530799999999935,
-      "lastUpdated": "2026-11-05",
+      "n": 2202,
+      "wins": 621,
+      "totalPnlPct": -35.53069999999993,
+      "lastUpdated": "2026-12-03",
       "exitReasons": {
         "stop_hit": 1364,
         "target_hit": 444,
-        "horizon_exceeded": 393
+        "horizon_exceeded": 394
       },
       "failureKinds": {
         "stop_hit_late": 1213,
@@ -1096,7 +1096,7 @@
         "stop_overshoot": 76,
         "target_hit": 88
       },
-      "holdingDaysTotal": 46172,
+      "holdingDaysTotal": 46200,
       "maxFavorableTotal": 181.36120000000042,
       "maxAdverseTotal": -199.9817000000004
     },
@@ -1518,12 +1518,12 @@
       "maxAdverseTotal": -27.78970000000001
     },
     "scenario:taiwan|direction:SHORT": {
-      "n": 864,
-      "wins": 176,
-      "totalPnlPct": -60.65010000000002,
-      "lastUpdated": "2026-05-14",
+      "n": 865,
+      "wins": 177,
+      "totalPnlPct": -60.65000000000002,
+      "lastUpdated": "2026-12-03",
       "exitReasons": {
-        "horizon_exceeded": 385,
+        "horizon_exceeded": 386,
         "stop_hit": 479
       },
       "failureKinds": {
@@ -1533,7 +1533,7 @@
         "stop_hit_quick": 33,
         "stop_overshoot": 35
       },
-      "holdingDaysTotal": 17074,
+      "holdingDaysTotal": 17102,
       "maxFavorableTotal": 28.91890000000005,
       "maxAdverseTotal": -72.57670000000002
     },
@@ -1774,12 +1774,12 @@
       "maxAdverseTotal": -22.247399999999978
     },
     "ticker:TSM": {
-      "n": 179,
-      "wins": 30,
-      "totalPnlPct": -14.982899999999994,
-      "lastUpdated": "2026-05-06",
+      "n": 180,
+      "wins": 31,
+      "totalPnlPct": -14.982799999999994,
+      "lastUpdated": "2026-12-03",
       "exitReasons": {
-        "horizon_exceeded": 82,
+        "horizon_exceeded": 83,
         "stop_hit": 97
       },
       "failureKinds": {
@@ -1788,17 +1788,17 @@
         "stop_hit_late": 94,
         "stop_overshoot": 3
       },
-      "holdingDaysTotal": 4095,
+      "holdingDaysTotal": 4123,
       "maxFavorableTotal": 8.54099999999999,
       "maxAdverseTotal": -17.77189999999999
     },
     "sector:Semiconductor manufacturing": {
-      "n": 179,
-      "wins": 30,
-      "totalPnlPct": -14.982899999999994,
-      "lastUpdated": "2026-05-06",
+      "n": 180,
+      "wins": 31,
+      "totalPnlPct": -14.982799999999994,
+      "lastUpdated": "2026-12-03",
       "exitReasons": {
-        "horizon_exceeded": 82,
+        "horizon_exceeded": 83,
         "stop_hit": 97
       },
       "failureKinds": {
@@ -1807,17 +1807,17 @@
         "stop_hit_late": 94,
         "stop_overshoot": 3
       },
-      "holdingDaysTotal": 4095,
+      "holdingDaysTotal": 4123,
       "maxFavorableTotal": 8.54099999999999,
       "maxAdverseTotal": -17.77189999999999
     },
     "sector:Semiconductor manufacturing|direction:SHORT": {
-      "n": 179,
-      "wins": 30,
-      "totalPnlPct": -14.982899999999994,
-      "lastUpdated": "2026-05-06",
+      "n": 180,
+      "wins": 31,
+      "totalPnlPct": -14.982799999999994,
+      "lastUpdated": "2026-12-03",
       "exitReasons": {
-        "horizon_exceeded": 82,
+        "horizon_exceeded": 83,
         "stop_hit": 97
       },
       "failureKinds": {
@@ -1826,17 +1826,17 @@
         "stop_hit_late": 94,
         "stop_overshoot": 3
       },
-      "holdingDaysTotal": 4095,
+      "holdingDaysTotal": 4123,
       "maxFavorableTotal": 8.54099999999999,
       "maxAdverseTotal": -17.77189999999999
     },
     "scenario:taiwan|sector:Semiconductor manufacturing": {
-      "n": 179,
-      "wins": 30,
-      "totalPnlPct": -14.982899999999994,
-      "lastUpdated": "2026-05-06",
+      "n": 180,
+      "wins": 31,
+      "totalPnlPct": -14.982799999999994,
+      "lastUpdated": "2026-12-03",
       "exitReasons": {
-        "horizon_exceeded": 82,
+        "horizon_exceeded": 83,
         "stop_hit": 97
       },
       "failureKinds": {
@@ -1845,17 +1845,17 @@
         "stop_hit_late": 94,
         "stop_overshoot": 3
       },
-      "holdingDaysTotal": 4095,
+      "holdingDaysTotal": 4123,
       "maxFavorableTotal": 8.54099999999999,
       "maxAdverseTotal": -17.77189999999999
     },
     "scenario:taiwan|sector:Semiconductor manufacturing|direction:SHORT": {
-      "n": 179,
-      "wins": 30,
-      "totalPnlPct": -14.982899999999994,
-      "lastUpdated": "2026-05-06",
+      "n": 180,
+      "wins": 31,
+      "totalPnlPct": -14.982799999999994,
+      "lastUpdated": "2026-12-03",
       "exitReasons": {
-        "horizon_exceeded": 82,
+        "horizon_exceeded": 83,
         "stop_hit": 97
       },
       "failureKinds": {
@@ -1864,7 +1864,7 @@
         "stop_hit_late": 94,
         "stop_overshoot": 3
       },
-      "holdingDaysTotal": 4095,
+      "holdingDaysTotal": 4123,
       "maxFavorableTotal": 8.54099999999999,
       "maxAdverseTotal": -17.77189999999999
     },
@@ -3504,6 +3504,6 @@
       "maxAdverseTotal": -0.4111
     }
   },
-  "lastUpdatedAt": "2026-11-27T14:47:08.128Z",
-  "tradesObserved": 8031
+  "lastUpdatedAt": "2026-12-03T14:47:47.283Z",
+  "tradesObserved": 8032
 }
