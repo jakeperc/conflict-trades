@@ -160,13 +160,14 @@ function swapIntoPlace() {
     fs.renameSync(TMP_DIR, DIST_DIR);
     rmrf(OLD_DIR);
   } catch (err) {
-    // A synced folder (OneDrive) can briefly lock a directory; fall back to copy.
-    log(`rename failed (${err.code}); copying instead`);
+    // A locked directory (antivirus, an editor, a sync client) can make the rename fail. Put the
+    // previous build back and fail loudly. Never delete dist/ to copy over it: if that copy also
+    // failed, dist/ would be left partial or empty, and the daily run would commit and publish the
+    // deletions. A failed build leaves dist/ exactly as it was; the next run tries again.
     if (!fs.existsSync(DIST_DIR) && fs.existsSync(OLD_DIR)) fs.renameSync(OLD_DIR, DIST_DIR);
-    rmrf(DIST_DIR);
-    copyDir(TMP_DIR, DIST_DIR);
     rmrf(TMP_DIR);
-    rmrf(OLD_DIR);
+    if (fs.existsSync(DIST_DIR)) rmrf(OLD_DIR);
+    throw new Error(`Could not swap the new build into dist/ (${err.code || err.message}); dist/ is unchanged.`);
   }
 }
 
