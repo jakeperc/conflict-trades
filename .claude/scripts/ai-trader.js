@@ -8,15 +8,25 @@
  */
 const path = require("path");
 const { execSync } = require("child_process");
-const trader = require(path.join(__dirname, "..", "..", "lib", "trader"));
-
 const REPO = path.join(__dirname, "..", "..");
+
+// Loaded after preflight, so a run that fast-forwards master trades with the code it just pulled.
+let trader;
+// Notes from preflight (offline, fast-forwarded), reported with the run's warnings.
+let preflightNotes = [];
 
 // The bot commits and pushes master, and every push redeploys the public site. Refuse to run on
 // another branch or with uncommitted work outside data/ and dist/ (which the bot itself rewrites),
 // so work-in-progress UI or code can never be built and published by the daily run.
+//
+// Then catch up with GitHub before committing anything. A pull request merged on github.com moves
+// origin/master ahead of this checkout; if the checkout does not follow, every later push is
+// rejected as non-fast-forward, and the site stays frozen while each run still appears to work
+// (2026-11-28 to 2026-12-10). Behind only: fast-forward. Diverged: stop and change nothing, because
+// that needs a person. Offline: carry on locally, since the commits go out with the next push.
 function preflight() {
-  const git = (args) => execSync(`git ${args}`, { cwd: REPO, encoding: "utf8" }).trim();
+  const git = (args, opts = {}) =>
+    execSync(`git ${args}`, { cwd: REPO, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], ...opts }).trim();
   const branch = git("rev-parse --abbrev-ref HEAD");
   if (branch !== "master") {
     throw new Error(`Preflight: on branch "${branch}", not master. Switch to master before the trader runs.`);
@@ -25,11 +35,41 @@ function preflight() {
   if (dirty) {
     throw new Error(`Preflight: uncommitted changes outside data/ and dist/. Commit or stash them first:\n${dirty}`);
   }
+
+  const notes = [];
+  try {
+    git("fetch --quiet origin master", { timeout: 60_000 });
+  } catch (e) {
+    const detail = (e.stderr?.toString().trim() || e.message).split("\n").slice(-1)[0];
+    notes.push(`Preflight: could not reach GitHub (${detail}). Ran on the local copy; today's commits go out with the next successful push.`);
+    return notes;
+  }
+  const [ahead, behind] = git("rev-list --left-right --count master...origin/master").split(/\s+/).map(Number);
+  if (behind > 0 && ahead > 0) {
+    throw new Error(
+      `Preflight: master has diverged from GitHub (${ahead} local commit(s) not on GitHub, ${behind} on GitHub not here). ` +
+        `Nothing was changed. A person must rebase master onto origin/master and push before the trader can run.`
+    );
+  }
+  if (behind > 0) {
+    try {
+      git("merge --ff-only --quiet origin/master");
+    } catch (e) {
+      const detail = (e.stderr?.toString().trim() || e.message).split("\n").slice(-1)[0];
+      throw new Error(`Preflight: master is ${behind} commit(s) behind GitHub and could not fast-forward (${detail}). Nothing was changed.`);
+    }
+    notes.push(`Preflight: fast-forwarded master by ${behind} commit(s) from GitHub before trading.`);
+  }
+  return notes;
 }
 
 async function main() {
   const cmd = (process.argv[2] || "run").toLowerCase();
-  if (cmd === "run" || cmd === "daily") preflight();
+  if (cmd === "run" || cmd === "daily") {
+    preflightNotes = preflight();
+    for (const note of preflightNotes) console.error(note);
+  }
+  trader = require(path.join(REPO, "lib", "trader"));
 
   if (cmd === "reset") {
     console.log(JSON.stringify(trader.resetAll(), null, 2));
@@ -66,7 +106,7 @@ async function main() {
     // already guarded by runCycle's market-day check, the quote-health gate and the live-quote-only
     // rule, and an unrefreshed heatBase is reported in `warnings` rather than passed off as current.
     // Refreshes are skipped when runCycle would skip anyway, so a weekend run changes only lastCheckedAt.
-    const warnings = [];
+    const warnings = [...preflightNotes];
     const todayET = trader.newYorkDate();
     const state = trader.loadState();
     const willTrade = trader.isUsMarketDay(todayET) && !(state.lastRunAt && state.lastRunAt.slice(0, 10) === todayET);
@@ -197,7 +237,7 @@ async function main() {
       return;
     }
 
-    const warnings = [];
+    const warnings = [...preflightNotes];
 
     // refresh-quotes
     try {
