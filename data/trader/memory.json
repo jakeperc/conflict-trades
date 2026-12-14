@@ -38,12 +38,12 @@
       "maxAdverseTotal": -27.82149999999999
     },
     "direction:LONG": {
-      "n": 5967,
+      "n": 5968,
       "wins": 1725,
-      "totalPnlPct": -98.77330000000083,
-      "lastUpdated": "2026-11-27",
+      "totalPnlPct": -98.85350000000084,
+      "lastUpdated": "2026-12-14",
       "exitReasons": {
-        "horizon_exceeded": 1130,
+        "horizon_exceeded": 1131,
         "target_hit": 995,
         "stop_hit": 3842
       },
@@ -56,17 +56,17 @@
         "stop_hit_late": 3488,
         "target_undershoot": 757
       },
-      "holdingDaysTotal": 142250,
+      "holdingDaysTotal": 142278,
       "maxFavorableTotal": 496.5434999999982,
       "maxAdverseTotal": -532.5350000000019
     },
     "scenario:iran": {
-      "n": 2082,
+      "n": 2083,
       "wins": 912,
-      "totalPnlPct": 5.586800000000051,
-      "lastUpdated": "2026-11-27",
+      "totalPnlPct": 5.506600000000051,
+      "lastUpdated": "2026-12-14",
       "exitReasons": {
-        "horizon_exceeded": 1148,
+        "horizon_exceeded": 1149,
         "target_hit": 145,
         "stop_hit": 789
       },
@@ -79,7 +79,7 @@
         "stop_hit_late": 660,
         "target_undershoot": 45
       },
-      "holdingDaysTotal": 50605,
+      "holdingDaysTotal": 50633,
       "maxFavorableTotal": 182.03760000000025,
       "maxAdverseTotal": -137.81780000000018
     },
@@ -123,12 +123,12 @@
       "maxAdverseTotal": -27.82149999999999
     },
     "scenario:iran|direction:LONG": {
-      "n": 1903,
+      "n": 1904,
       "wins": 842,
-      "totalPnlPct": 9.626500000000085,
-      "lastUpdated": "2026-11-27",
+      "totalPnlPct": 9.546300000000086,
+      "lastUpdated": "2026-12-14",
       "exitReasons": {
-        "horizon_exceeded": 1011,
+        "horizon_exceeded": 1012,
         "target_hit": 145,
         "stop_hit": 747
       },
@@ -141,7 +141,7 @@
         "stop_hit_late": 628,
         "target_undershoot": 45
       },
-      "holdingDaysTotal": 46086,
+      "holdingDaysTotal": 46114,
       "maxFavorableTotal": 169.42669999999993,
       "maxAdverseTotal": -125.14850000000013
     },
@@ -203,12 +203,12 @@
       "maxAdverseTotal": -8.211699999999999
     },
     "conviction:4": {
-      "n": 3070,
+      "n": 3071,
       "wins": 635,
-      "totalPnlPct": -186.43240000000148,
-      "lastUpdated": "2026-11-27",
+      "totalPnlPct": -186.51260000000147,
+      "lastUpdated": "2026-12-14",
       "exitReasons": {
-        "horizon_exceeded": 858,
+        "horizon_exceeded": 859,
         "target_hit": 115,
         "stop_hit": 2097
       },
@@ -221,7 +221,7 @@
         "target_undershoot": 23,
         "horizon_drift_loser": 335
       },
-      "holdingDaysTotal": 77187,
+      "holdingDaysTotal": 77215,
       "maxFavorableTotal": 156.19160000000056,
       "maxAdverseTotal": -282.8022000000015
     },
@@ -748,13 +748,13 @@
       "maxAdverseTotal": -12.669299999999984
     },
     "ticker:USO": {
-      "n": 178,
+      "n": 179,
       "wins": 156,
-      "totalPnlPct": 22.415899999999972,
-      "lastUpdated": "2026-11-16",
+      "totalPnlPct": 22.33569999999997,
+      "lastUpdated": "2026-12-14",
       "exitReasons": {
         "target_hit": 48,
-        "horizon_exceeded": 113,
+        "horizon_exceeded": 114,
         "stop_hit": 17
       },
       "failureKinds": {
@@ -765,18 +765,18 @@
         "horizon_drift_loser": 4,
         "stop_hit_late": 10
       },
-      "holdingDaysTotal": 4116,
+      "holdingDaysTotal": 4144,
       "maxFavorableTotal": 33.540499999999994,
       "maxAdverseTotal": -9.307599999999995
     },
     "sector:Oil ETF": {
-      "n": 178,
+      "n": 179,
       "wins": 156,
-      "totalPnlPct": 22.415899999999972,
-      "lastUpdated": "2026-11-16",
+      "totalPnlPct": 22.33569999999997,
+      "lastUpdated": "2026-12-14",
       "exitReasons": {
         "target_hit": 48,
-        "horizon_exceeded": 113,
+        "horizon_exceeded": 114,
         "stop_hit": 17
       },
       "failureKinds": {
@@ -787,18 +787,18 @@
         "horizon_drift_loser": 4,
         "stop_hit_late": 10
       },
-      "holdingDaysTotal": 4116,
+      "holdingDaysTotal": 4144,
       "maxFavorableTotal": 33.540499999999994,
       "maxAdverseTotal": -9.307599999999995
     },
     "sector:Oil ETF|direction:LONG": {
-      "n": 178,
+      "n": 179,
       "wins": 156,
-      "totalPnlPct": 22.415899999999972,
-      "lastUpdated": "2026-11-16",
+      "totalPnlPct": 22.33569999999997,
+      "lastUpdated": "2026-12-14",
       "exitReasons": {
         "target_hit": 48,
-        "horizon_exceeded": 113,
+        "horizon_exceeded": 114,
         "stop_hit": 17
       },
       "failureKinds": {
@@ -809,18 +809,18 @@
         "horizon_drift_loser": 4,
         "stop_hit_late": 10
       },
-      "holdingDaysTotal": 4116,
+      "holdingDaysTotal": 4144,
       "maxFavorableTotal": 33.540499999999994,
       "maxAdverseTotal": -9.307599999999995
     },
     "scenario:iran|sector:Oil ETF": {
-      "n": 178,
+      "n": 179,
       "wins": 156,
-      "totalPnlPct": 22.415899999999972,
-      "lastUpdated": "2026-11-16",
+      "totalPnlPct": 22.33569999999997,
+      "lastUpdated": "2026-12-14",
       "exitReasons": {
         "target_hit": 48,
-        "horizon_exceeded": 113,
+        "horizon_exceeded": 114,
         "stop_hit": 17
       },
       "failureKinds": {
@@ -831,18 +831,18 @@
         "horizon_drift_loser": 4,
         "stop_hit_late": 10
       },
-      "holdingDaysTotal": 4116,
+      "holdingDaysTotal": 4144,
       "maxFavorableTotal": 33.540499999999994,
       "maxAdverseTotal": -9.307599999999995
     },
     "scenario:iran|sector:Oil ETF|direction:LONG": {
-      "n": 178,
+      "n": 179,
       "wins": 156,
-      "totalPnlPct": 22.415899999999972,
-      "lastUpdated": "2026-11-16",
+      "totalPnlPct": 22.33569999999997,
+      "lastUpdated": "2026-12-14",
       "exitReasons": {
         "target_hit": 48,
-        "horizon_exceeded": 113,
+        "horizon_exceeded": 114,
         "stop_hit": 17
       },
       "failureKinds": {
@@ -853,7 +853,7 @@
         "horizon_drift_loser": 4,
         "stop_hit_late": 10
       },
-      "holdingDaysTotal": 4116,
+      "holdingDaysTotal": 4144,
       "maxFavorableTotal": 33.540499999999994,
       "maxAdverseTotal": -9.307599999999995
     },
@@ -3504,6 +3504,6 @@
       "maxAdverseTotal": -0.4111
     }
   },
-  "lastUpdatedAt": "2026-12-03T14:47:47.283Z",
-  "tradesObserved": 8032
+  "lastUpdatedAt": "2026-12-14T14:47:25.084Z",
+  "tradesObserved": 8033
 }
