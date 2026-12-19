@@ -114,9 +114,9 @@
         "stopMultAtEntry": 1.3,
         "targetMultAtEntry": 1.5,
         "calibrationBucketAtEntry": "scenario:korea|sector:Foundry alternatives|direction:LONG",
-        "currentPrice": 39.15,
-        "unrealizedPnlDollar": 181.72,
-        "unrealizedPct": 0.101,
+        "currentPrice": 40.12,
+        "unrealizedPnlDollar": 230.82,
+        "unrealizedPct": 0.1282,
         "lastKnownPrice": 39.13999938964844,
         "lastKnownDate": "2026-12-18",
         "currentPriceDate": "2026-12-18"
@@ -232,9 +232,9 @@
         "stopMultAtEntry": 1.3,
         "targetMultAtEntry": 1,
         "calibrationBucketAtEntry": "scenario:iran|sector:Brent ETF|direction:LONG",
-        "currentPrice": 59.28,
-        "unrealizedPnlDollar": -13.89,
-        "unrealizedPct": -0.0058,
+        "currentPrice": 59.1,
+        "unrealizedPnlDollar": -21.33,
+        "unrealizedPct": -0.0089,
         "lastKnownPrice": 59.28499984741211,
         "lastKnownDate": "2026-12-18",
         "currentPriceDate": "2026-12-18"
@@ -350,9 +350,9 @@
         "stopMultAtEntry": 1,
         "targetMultAtEntry": 1.5,
         "calibrationBucketAtEntry": "scenario:taiwan|sector:Semiconductor onshoring|direction:LONG",
-        "currentPrice": 56.09,
-        "unrealizedPnlDollar": -158.34,
-        "unrealizedPct": -0.088,
+        "currentPrice": 58.8,
+        "unrealizedPnlDollar": -79.02,
+        "unrealizedPct": -0.0439,
         "lastKnownPrice": 56.02000045776367,
         "lastKnownDate": "2026-12-18",
         "currentPriceDate": "2026-12-18"
@@ -468,9 +468,9 @@
         "stopMultAtEntry": 1.3,
         "targetMultAtEntry": 1,
         "calibrationBucketAtEntry": "scenario:iran|sector:Oil ETF|direction:LONG",
-        "currentPrice": 137.41,
-        "unrealizedPnlDollar": 88.37,
-        "unrealizedPct": 0.0491,
+        "currentPrice": 136.62,
+        "unrealizedPnlDollar": 77.51,
+        "unrealizedPct": 0.0431,
         "lastKnownPrice": 137.35000610351562,
         "lastKnownDate": "2026-12-18",
         "currentPriceDate": "2026-12-18"
@@ -5850,13 +5850,13 @@
         "held": false
       }
     ],
-    "lastCheckedAt": "2026-12-13T14:46:54.066Z"
+    "lastCheckedAt": "2026-12-19T14:47:22.769Z"
   },
   "live": {
-    "equity": 9575.21,
-    "openMtM": 7897.86,
-    "pctReturn": -0.0425,
-    "fetchedAt": "2026-12-18T15:33:57.263Z"
+    "equity": 9685.32,
+    "openMtM": 8007.97,
+    "pctReturn": -0.0315,
+    "fetchedAt": "2026-12-19T14:47:39.018Z"
   },
   "memory": {
     "buckets": {
