@@ -5850,13 +5850,13 @@
         "held": false
       }
     ],
-    "lastCheckedAt": "2026-12-19T14:47:22.769Z"
+    "lastCheckedAt": "2026-12-20T14:46:35.049Z"
   },
   "live": {
     "equity": 9685.32,
     "openMtM": 8007.97,
     "pctReturn": -0.0315,
-    "fetchedAt": "2026-12-19T14:47:39.018Z"
+    "fetchedAt": "2026-12-20T14:46:43.589Z"
   },
   "memory": {
     "buckets": {
