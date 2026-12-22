@@ -595,7 +595,7 @@
         "Europe defense rearmament Russia Ukraine NATO",
         "EU Russian LNG ban Europe gas"
       ],
-      "heatBase": 75,
+      "heatBase": 74,
       "summary": "Updated for renewed Russian drone waves, Baltic air-policing intercepts, European air-defense urgency, and the EU's staged Russian LNG exit.",
       "secondOrderEffects": [
         "European rearmament can outlast the immediate headline cycle and support defense multiples longer than energy spikes do.",
@@ -859,7 +859,7 @@
         "Samsung SK Hynix Korea semiconductor risk",
         "Yellow Sea NLL DPRK provocation"
       ],
-      "heatBase": 67,
+      "heatBase": 70,
       "summary": "DPRK launch cadence and Yellow Sea provocations drive Pacific defense pulls (THAAD, Patriot, Aegis BMD), Korean memory/foundry knock-ons via Samsung and SK Hynix ADR proxies, and risk-off USD bid against KRW.",
       "secondOrderEffects": [
         "DPRK launches usually tighten Korean defense procurement and US Pacific posture rather than triggering kinetic action, so defense beats consumer-tech beta.",
@@ -1046,137 +1046,137 @@
   },
   "fallbackQuotes": {
     "XOM": {
-      "price": 154.74,
-      "annualizedVol": 0.28
+      "price": 158.98,
+      "annualizedVol": 0.278
     },
     "CVX": {
-      "price": 201.89,
-      "annualizedVol": 0.262
+      "price": 208.12,
+      "annualizedVol": 0.263
     },
     "COP": {
-      "price": 131.07,
-      "annualizedVol": 0.318
+      "price": 135.71,
+      "annualizedVol": 0.321
     },
     "LNG": {
-      "price": 312.18,
-      "annualizedVol": 0.348
+      "price": 317.61,
+      "annualizedVol": 0.345
     },
     "FRO": {
-      "price": 47.99,
-      "annualizedVol": 0.528
+      "price": 49.5,
+      "annualizedVol": 0.53
     },
     "TNK": {
-      "price": 90.96,
+      "price": 91.57,
       "annualizedVol": 0.41
     },
     "LMT": {
-      "price": 609.16,
-      "annualizedVol": 0.324
+      "price": 612.2,
+      "annualizedVol": 0.325
     },
     "NOC": {
-      "price": 568.49,
-      "annualizedVol": 0.273
+      "price": 573.47,
+      "annualizedVol": 0.272
     },
     "HAL": {
-      "price": 30,
+      "price": 30.5,
       "annualizedVol": 0.349
     },
     "UAL": {
-      "price": 107.44,
+      "price": 104.39,
       "annualizedVol": 0.503
     },
     "RTX": {
-      "price": 204.01,
-      "annualizedVol": 0.233
+      "price": 206.07,
+      "annualizedVol": 0.232
     },
     "INTC": {
-      "price": 57.14,
-      "annualizedVol": 0.986
+      "price": 55.97,
+      "annualizedVol": 0.99
     },
     "GFS": {
-      "price": 39.72,
-      "annualizedVol": 0.631
+      "price": 37.59,
+      "annualizedVol": 0.637
     },
     "AVAV": {
-      "price": 144.71,
-      "annualizedVol": 0.843
+      "price": 140.56,
+      "annualizedVol": 0.842
     },
     "AAPL": {
-      "price": 340.14,
-      "annualizedVol": 0.223
+      "price": 343.76,
+      "annualizedVol": 0.224
     },
     "NVDA": {
-      "price": 142.32,
-      "annualizedVol": 0.746
+      "price": 135.6,
+      "annualizedVol": 0.748
     },
     "QCOM": {
-      "price": 165.4,
+      "price": 159.57,
       "annualizedVol": 0.603
     },
     "TSM": {
-      "price": 358.15,
-      "annualizedVol": 0.56
+      "price": 342.84,
+      "annualizedVol": 0.565
     },
     "GD": {
-      "price": 373.67,
-      "annualizedVol": 0.212
+      "price": 376.86,
+      "annualizedVol": 0.209
     },
     "HII": {
-      "price": 317.24,
+      "price": 319.02,
       "annualizedVol": 0.365
     },
     "KMI": {
-      "price": 32.59,
+      "price": 33.4,
       "annualizedVol": 0.26
     },
     "EQT": {
-      "price": 46.82,
-      "annualizedVol": 0.307
+      "price": 47.62,
+      "annualizedVol": 0.312
     },
     "CCL": {
-      "price": 31.37,
-      "annualizedVol": 0.46
+      "price": 31.1,
+      "annualizedVol": 0.455
     },
     "EWY": {
-      "price": 127.02,
-      "annualizedVol": 0.659
+      "price": 123.65,
+      "annualizedVol": 0.66
     },
     "BNO": {
-      "price": 59.47,
+      "price": 60.88,
       "annualizedVol": 0.44
     },
     "USO": {
-      "price": 137.86,
-      "annualizedVol": 0.434
+      "price": 141.74,
+      "annualizedVol": 0.433
     },
     "REMX": {
-      "price": 45.85,
+      "price": 46.38,
       "annualizedVol": 0.406
     },
     "UNG": {
-      "price": 10.16,
-      "annualizedVol": 0.482
+      "price": 10.39,
+      "annualizedVol": 0.483
     },
     "UCO": {
-      "price": 47.61,
-      "annualizedVol": 0.588
+      "price": 49.9,
+      "annualizedVol": 0.587
     },
     "DBA": {
-      "price": 25.7,
-      "annualizedVol": 0.115
+      "price": 25.81,
+      "annualizedVol": 0.113
     },
     "GLD": {
-      "price": 332.49,
+      "price": 331.5,
       "annualizedVol": 0.261
     },
     "URA": {
-      "price": 30.98,
-      "annualizedVol": 0.457
+      "price": 30.01,
+      "annualizedVol": 0.454
     },
     "COPX": {
-      "price": 60.66,
+      "price": 60.65,
       "annualizedVol": 0.461
     }
   },
-  "lastRefreshAt": "2026-12-21T14:46:57.699Z"
+  "lastRefreshAt": "2026-12-22T14:47:30.989Z"
 }
