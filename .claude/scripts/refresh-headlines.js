@@ -5,14 +5,19 @@
  * If scenarioKey is omitted, processes all scenarios.
  *
  * Pulls Google News for each scenario's queries, scores keyword hits over the
- * last 14 days, then adjusts heatBase up to +/-10 from current toward the
- * keyword-hit signal. Updates data/config.json.
+ * last 14 days, then moves heatBase halfway toward the keyword-hit signal.
+ * Updates data/config.json. A scenario with fewer than MIN_HEADLINES headlines
+ * keeps its heat, and the script exits non-zero: that is a failed news fetch,
+ * not calm.
  */
 const path = require("path");
 const fs = require("fs");
 const { fetchGoogleNews, dedupeHeadlines } = require(path.join(__dirname, "..", "..", "lib", "news"));
 const { loadConfig, updateScenarioField } = require(path.join(__dirname, "..", "..", "lib", "config"));
 const { headlineText, mentions } = require(path.join(__dirname, "..", "..", "lib", "keywords"));
+
+// These theaters always have dozens of headlines in 14 days. Fewer than this means the feed failed.
+const MIN_HEADLINES = 5;
 
 const SCENARIO_KEYWORDS = {
   iran: [
@@ -85,13 +90,34 @@ function countSeverityHits(headlines) {
   }, 0);
 }
 
-async function refreshOne(scenarioKey, scenarioConfig) {
+function saveHeat(scenarioKey, heatBase, { score, headlines }) {
+  updateScenarioField(scenarioKey, "heatBase", heatBase);
+
+  // Cache headlines for downstream commands
+  const cacheDir = path.join(__dirname, "..", "..", "data", "cache");
+  fs.mkdirSync(cacheDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(cacheDir, `headlines-${scenarioKey}.json`),
+    JSON.stringify({ scenarioKey, fetchedAt: new Date().toISOString(), score, headlines }, null, 2)
+  );
+}
+
+// fetchNews and save are replaceable so a test can never reach the network or data/config.json.
+async function refreshOne(scenarioKey, scenarioConfig, { fetchNews = fetchGoogleNews, save = saveHeat } = {}) {
   const queries = [scenarioConfig.query, ...(scenarioConfig.newsFallbackQueries || [])];
   let allHeadlines = [];
   for (const query of queries) {
     if (allHeadlines.length >= 30) break;
-    const headlines = await fetchGoogleNews(query, 14, 15).catch(() => []);
+    const headlines = await fetchNews(query, 14, 15).catch(() => []);
     allHeadlines = dedupeHeadlines([...allHeadlines, ...headlines]);
+  }
+  if (allHeadlines.length < MIN_HEADLINES) {
+    return {
+      scenarioKey,
+      heatBase: scenarioConfig.heatBase,
+      headlineCount: allHeadlines.length,
+      error: `only ${allHeadlines.length} headline(s) found, so heat was left at ${scenarioConfig.heatBase}`
+    };
   }
 
   const oldHeatBase = scenarioConfig.heatBase;
@@ -125,15 +151,7 @@ async function refreshOne(scenarioKey, scenarioConfig) {
   const newHeatBase = Math.round(oldHeatBase + (targetHeatBase - oldHeatBase) * 0.5);
   const delta = newHeatBase - oldHeatBase;
 
-  updateScenarioField(scenarioKey, "heatBase", newHeatBase);
-
-  // Cache headlines for downstream commands
-  const cacheDir = path.join(__dirname, "..", "..", "data", "cache");
-  fs.mkdirSync(cacheDir, { recursive: true });
-  fs.writeFileSync(
-    path.join(cacheDir, `headlines-${scenarioKey}.json`),
-    JSON.stringify({ scenarioKey, fetchedAt: new Date().toISOString(), score, headlines: allHeadlines }, null, 2)
-  );
+  save(scenarioKey, newHeatBase, { score, headlines: allHeadlines });
 
   return {
     scenarioKey,
@@ -152,21 +170,25 @@ async function main() {
   const requestedKey = process.argv[2];
   const { scenarios } = loadConfig();
   const keys = requestedKey ? [requestedKey] : Object.keys(scenarios);
-  const results = [];
-
-  for (const key of keys) {
-    if (!scenarios[key]) {
-      results.push({ scenarioKey: key, error: "Unknown scenario" });
-      continue;
-    }
-    try {
-      results.push(await refreshOne(key, scenarios[key]));
-    } catch (error) {
-      results.push({ scenarioKey: key, error: error.message });
-    }
-  }
+  // Together, so a feed that hangs costs one theater's wait, not four in a row. Each save reads and
+  // writes config.json in one synchronous step, so they cannot overwrite each other.
+  const results = await Promise.all(
+    keys.map(async (key) => {
+      if (!scenarios[key]) return { scenarioKey: key, error: "Unknown scenario" };
+      try {
+        return await refreshOne(key, scenarios[key]);
+      } catch (error) {
+        return { scenarioKey: key, error: error.message };
+      }
+    })
+  );
 
   console.log(JSON.stringify({ timestamp: new Date().toISOString(), results }, null, 2));
+  const failed = results.filter((r) => r.error);
+  if (failed.length) {
+    console.error(failed.map((r) => `${r.scenarioKey}: ${r.error}`).join("; "));
+    process.exitCode = 1;
+  }
 }
 
 // Run only when invoked as a script, so the scorers can be tested without
@@ -178,4 +200,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { SCENARIO_KEYWORDS, SEVERITY_TERMS, scoreHeadlines, countSeverityHits };
+module.exports = { MIN_HEADLINES, refreshOne, SCENARIO_KEYWORDS, SEVERITY_TERMS, scoreHeadlines, countSeverityHits };

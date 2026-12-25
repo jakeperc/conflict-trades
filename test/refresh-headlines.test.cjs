@@ -42,3 +42,19 @@ test("every scenario keyword is matchable", () => {
     for (const [k] of list) assert.equal(mentions(`news of ${k} today`, k), true, `${key}: ${k}`);
   }
 });
+
+test("a failed news fetch leaves heat alone and says so, instead of reading as calm", async () => {
+  const { refreshOne, MIN_HEADLINES } = require(path.join(__dirname, "..", ".claude", "scripts", "refresh-headlines.js"));
+  const scenario = { heatBase: 93, query: "x", newsFallbackQueries: ["y"] };
+  const saved = [];
+  const save = (key, heat) => saved.push([key, heat]);
+  const down = await refreshOne("iran", scenario, { save, fetchNews: async () => { throw new Error("503"); } });
+  assert.equal(down.heatBase, 93);
+  assert.match(down.error, /only 0 headline/);
+  const stories = (n) => async () => Array.from({ length: n }, (_, i) => h(`story ${i}`));
+  const thin = await refreshOne("iran", scenario, { save, fetchNews: stories(MIN_HEADLINES - 1) });
+  assert.match(thin.error, /heat was left at 93/);
+  assert.deepEqual(saved, []);
+  await refreshOne("iran", scenario, { save, fetchNews: stories(MIN_HEADLINES) });
+  assert.equal(saved.length, 1, "enough headlines still update heat");
+});

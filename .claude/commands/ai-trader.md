@@ -12,6 +12,8 @@ cd "$CLAUDE_PROJECT_DIR"
 node .claude/scripts/ai-trader.js $ARGUMENTS
 ```
 
+Give this command, and `node build.js` below, a 10-minute timeout (600000 ms). A news feed that hangs instead of failing can make a run take several minutes, and stopping it halfway is worse than waiting.
+
 Safety checks built into `run` (the script exits non-zero and changes nothing if one fails):
 
 - **Preflight:** it refuses to run unless the checkout is on `master` with no uncommitted changes outside `data/` and `dist/`. Every push redeploys the public site, so work-in-progress must never ride along. It then fetches GitHub: if `master` is behind (a pull request was merged on github.com), it fast-forwards before trading; if `master` has diverged from GitHub, it stops and changes nothing; if GitHub is unreachable, it carries on locally and says so in `warnings`. If it fails, put the message at the top of the report and stop: do not commit, stash, rebase, merge or discard anyone's work to get past it.
@@ -33,8 +35,8 @@ If running a cycle (default):
    - Cycle number, current equity, % vs $10,000 start.
    - Open positions: ticker, scenario, direction, entry → current, unrealized P&L%.
    - This cycle's entries and exits.
-   - Top 3 watchlist candidates by confidence.
-   - Memory insights: top 2 best learned buckets + top 2 worst.
+   - Top 3 watchlist candidates by confidence, each with its `blockedBy` reason (`null` means it was bought).
+   - Scorecard, from `scorecard` in the result: book vs SPY, `rulesAvgEdge` with `edgeRange` (both cover only trades under the current rules), and the verdict. Quote the verdict as written: `too_few_trades` and `no_edge_shown` are not good news to be softened. If `benchmarkAvailable` is false, say SPY could not be loaded and compare nothing.
    - WW3 monitor: "ok" or "OFFLINE (<reason>)" from `ww3Status` in `dist/api/refresh.json`. OFFLINE means every Conflict Monitor heat tilt was 0 this run.
 
 If `status`: just print state — no commit or restart needed.

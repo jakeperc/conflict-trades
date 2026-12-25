@@ -953,7 +953,7 @@ function renderActiveWeights(calibration) {
   if (bucketsSub) {
     bucketsSub.textContent = applyBucket
       ? "Active overrides applied per bucket"
-      : "Observational — disabled (using tournament global weights instead)";
+      : "Weights not used; these stops and targets are";
   }
 
   grid.innerHTML = "";
@@ -1202,7 +1202,7 @@ function renderPositionDetail(pos) {
             </tr>`;
         })
         .join("")
-    : '<tr><td colspan="5" class="muted-cell">No memory edges contributed (no patterns with n≥3 at entry time).</td></tr>';
+    : '<tr><td colspan="5" class="muted-cell">No earlier results counted toward this score.</td></tr>';
 
   const allocated = pos.allocatedCash != null ? formatCurrency(pos.allocatedCash) : "—";
   const sharesStr = pos.shares != null ? pos.shares.toFixed(4) : "—";

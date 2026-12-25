@@ -152,7 +152,7 @@ export function Methodology({ payload }: { payload: RefreshPayload }) {
         </p>
         <p className="rounded-lg border border-line bg-[rgb(255_255_255/.02)] p-3 text-[12px] text-muted">{payload.disclaimer}</p>
         <p className="num text-[10.5px] text-muted">
-          Data: Google News RSS · Stooq / Yahoo Finance daily closes · CFTC, EIA, OFAC, DoD and CENTCOM feeds · Conflict Monitor tilt. Paper trading only.
+          Data: Google News RSS · Yahoo Finance daily closes · CFTC, EIA, OFAC, DoD and CENTCOM feeds · Conflict Monitor tilt. Paper trading only.
         </p>
       </div>
     </Panel>
