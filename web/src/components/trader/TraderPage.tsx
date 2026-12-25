@@ -1,13 +1,14 @@
 import { useMemo } from "react";
 import type { TraderPayload } from "../../types";
 import { useData } from "../../lib/data";
-import { daysBetween, traderKpis } from "../../lib/derive";
+import { BOOK_STALE_DAYS, bookAge, daysBetween, entryReason, traderKpis } from "../../lib/derive";
 import { dateTime, humanize, money, pct, shortDate, signedMoney, signedPct } from "../../lib/format";
 import { navigate, useRoute } from "../../lib/router";
 import { DirBadge, NumberTicker, Panel, Skeleton, scoreColor } from "../ui/primitives";
 import { AllocationDonut, EquityChart, allocationSlices } from "./charts";
 import { EdgeKey, FactorBars, Ladder } from "./parts";
 import { PositionDrawer } from "./PositionDrawer";
+import { Scorecard } from "./Scorecard";
 import { SimulationLab } from "./SimulationLab";
 
 export function TraderPage() {
@@ -50,7 +51,9 @@ function TraderBody({ data, scenarios, live }: { data: TraderPayload; scenarios:
   const slices = useMemo(() => allocationSlices(state.openPositions, state.cash, scenarios), [state.openPositions, state.cash, scenarios]);
   const recentClosed = useMemo(() => [...state.closedTrades].reverse(), [state.closedTrades]);
   const up = k.pctVsStart >= 0;
-  const asOf = live && data.live?.fetchedAt ? `marked ${dateTime(data.live.fetchedAt)}` : state.lastRunAt ? `as of cycle ${state.cycles}, ${dateTime(state.lastRunAt)}` : "waiting for first cycle";
+  const bookAsOf = state.lastRunAt ? `trades as of cycle ${state.cycles}, ${dateTime(state.lastRunAt)}` : "waiting for first cycle";
+  const asOf = live && data.live?.fetchedAt ? `prices ${dateTime(data.live.fetchedAt)} · ${bookAsOf}` : bookAsOf;
+  const silentDays = bookAge(state);
 
   const kpis: { label: string; value: React.ReactNode; tone?: string; hint?: string }[] = [
     { label: "Since last cycle", value: k.dayChange == null ? "—" : signedMoney(k.dayChange), tone: k.dayChange == null ? undefined : k.dayChange >= 0 ? "var(--color-long)" : "var(--color-short)" },
@@ -60,7 +63,7 @@ function TraderBody({ data, scenarios, live }: { data: TraderPayload; scenarios:
     { label: "Profit factor", value: k.profitFactor == null ? "—" : k.profitFactor === Infinity ? "∞" : k.profitFactor.toFixed(2), hint: "Gross realized gains ÷ gross realized losses" },
     { label: "Cash", value: money(state.cash, true) },
     { label: "Cycles", value: String(state.cycles) },
-    { label: "Memory", value: String(memory?.summary?.bucketCount ?? 0), hint: "Learned pattern buckets" }
+    { label: "Learned", value: String(memory?.summary?.bucketCount ?? 0), hint: "Tickers with three or more real closed trades" }
   ];
 
   return (
@@ -77,6 +80,11 @@ function TraderBody({ data, scenarios, live }: { data: TraderPayload; scenarios:
               <span className="text-muted">vs {money(state.startingCash, true)} start</span>
             </div>
             <div className="num mt-1 text-[11px] text-muted">{asOf}</div>
+            {silentDays != null && silentDays >= BOOK_STALE_DAYS && (
+              <p className="mt-2 text-[12px] text-[#f5d76e]" role="status">
+                The daily run has not reported for {silentDays} days. Trades since then are missing.
+              </p>
+            )}
             <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-muted">
               <span className="inline-flex items-center gap-1.5">
                 <i className="block h-2 w-2 rounded-full bg-long" /> winning exit
@@ -102,6 +110,8 @@ function TraderBody({ data, scenarios, live }: { data: TraderPayload; scenarios:
           ))}
         </dl>
       </section>
+
+      <Scorecard card={state.scorecard} />
 
       <div className="grid grid-cols-1 gap-4 xl:grid-cols-[minmax(0,2fr)_minmax(320px,1fr)]">
         <Panel label="Marked to market" title={`Open positions · ${state.openPositions.length}`} bodyClass="pb-2" right={<span className="text-[11.5px] text-muted">Select a row for the full thesis</span>}>
@@ -177,7 +187,7 @@ function TraderBody({ data, scenarios, live }: { data: TraderPayload; scenarios:
         <Panel label="Marked value" title="Allocation">
           <AllocationDonut slices={slices} />
           <p className="mt-4 text-[11.5px] leading-relaxed text-muted">
-            Diversification is enforced at entry: each extra position in a crowded theater takes a score penalty.
+            New trades are sized so that hitting the stop costs up to 1.25% of the book, or more if the price jumps past it, and a trade that moves with one already held is refused. Sharing a theater, sector or direction with open positions costs up to 18 points.
           </p>
         </Panel>
       </div>
@@ -218,6 +228,7 @@ function TraderBody({ data, scenarios, live }: { data: TraderPayload; scenarios:
                     <span>mem ×{(c.memoryMult ?? 1).toFixed(2)}</span>
                     {(c.diversificationPenalty ?? 0) > 0 && <span className="text-short">−{c.diversificationPenalty?.toFixed(0)} div</span>}
                   </div>
+                  {c.blockedBy !== undefined && <p className="border-t border-line pt-2 text-[11.5px] text-dim">{entryReason(c.blockedBy)}</p>}
                 </li>
               );
             })}
@@ -270,7 +281,7 @@ function TraderBody({ data, scenarios, live }: { data: TraderPayload; scenarios:
           )}
         </Panel>
 
-        <Panel label="Patterns with ≥3 closed trades" title="Learned edges">
+        <Panel label="From 3 or more real closed trades" title="Learned edges">
           <div className="flex flex-col gap-4">
             <div>
               <div className="label mb-2 text-long">Lean into</div>
@@ -285,7 +296,7 @@ function TraderBody({ data, scenarios, live }: { data: TraderPayload; scenarios:
                     </div>
                   </li>
                 ))}
-                {!(memory?.summary?.top ?? []).length && <li className="text-[12px] text-muted">Needs ≥3 closed trades per pattern.</li>}
+                {!(memory?.summary?.top ?? []).length && <li className="text-[12px] text-muted">No ticker has a winning record over 3 or more trades yet.</li>}
               </ul>
             </div>
             <div>

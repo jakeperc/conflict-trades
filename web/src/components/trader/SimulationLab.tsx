@@ -44,6 +44,7 @@ export function SimulationLab({ sim, calibration }: { sim: Simulation | null | u
             <p className="num mt-0.5 text-[11.5px] text-muted">
               {sim.closedCount.toLocaleString()} simulated trades since {since} · {sim.tradingDays} trading days
             </p>
+            <p className="mt-0.5 text-[11.5px] text-muted">These still set how wide stops and targets are, but no longer affect a trade's score.</p>
           </div>
         </div>
         <dl className="num flex flex-wrap gap-2">
@@ -116,7 +117,7 @@ export function SimulationLab({ sim, calibration }: { sim: Simulation | null | u
           <section>
             <h3 className="label mb-2">
               Live scoring weights
-              {calibration?.tournamentMeta ? ` · tournament +${(calibration.tournamentMeta.improvement * 100).toFixed(2)}pp over ${calibration.tournamentMeta.candidateCount} candidates` : ""}
+              {calibration?.tournamentMeta ? ` · best of ${calibration.tournamentMeta.candidateCount} on past data (+${(calibration.tournamentMeta.improvement * 100).toFixed(2)}pp there, not proven since)` : ""}
             </h3>
             <ul className="flex flex-col gap-1.5">
               {COMPONENTS.map((c) => {
@@ -142,7 +143,7 @@ export function SimulationLab({ sim, calibration }: { sim: Simulation | null | u
 
         <section>
           <h3 className="label mb-2">
-            Recalibrated buckets · {calibration?.applyBucketWeights ? "overrides active" : "observational only"}
+            Recalibrated buckets · {calibration?.applyBucketWeights ? "weights, stops and targets in use" : "stops and targets in use, weights not"}
           </h3>
           {buckets.length === 0 ? (
             <p className="text-[12px] text-muted">No buckets had enough samples to recalibrate.</p>

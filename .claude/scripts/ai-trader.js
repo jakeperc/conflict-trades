@@ -2,8 +2,8 @@
 /**
  * AI Trader CLI.
  * Usage: node ai-trader.js [run|status|reset]
- * - run: evaluate exits, open new positions to fill slots, update memory.
- * - status: print current state + memory summary without changing anything.
+ * - run: evaluate exits, open new positions to fill slots, update the scorecard.
+ * - status: print current state, learned edges and scorecard without changing anything.
  * - reset: wipe state + memory and start over.
  */
 const path = require("path");
@@ -78,7 +78,6 @@ async function main() {
 
   if (cmd === "status") {
     const state = trader.loadState();
-    const memory = trader.loadMemory();
     const last = state.equityCurve[state.equityCurve.length - 1];
     console.log(
       JSON.stringify(
@@ -91,7 +90,9 @@ async function main() {
           pctVsStart: last?.pctVsStart ?? 0,
           openCount: state.openPositions.length,
           closedCount: state.closedTrades.length,
-          memory: trader.summarizeMemory(memory)
+          strategyVersion: state.strategyVersion ?? 1,
+          learned: trader.summarizeLearned(state.closedTrades),
+          scorecard: state.scorecard ?? null
         },
         null,
         2
@@ -108,8 +109,10 @@ async function main() {
     // Refreshes are skipped when runCycle would skip anyway, so a weekend run changes only lastCheckedAt.
     const warnings = [...preflightNotes];
     const todayET = trader.newYorkDate();
+    const holidayWarning = trader.holidayTableWarning(todayET);
+    if (holidayWarning) warnings.push(holidayWarning);
     const state = trader.loadState();
-    const willTrade = trader.isUsMarketDay(todayET) && !(state.lastRunAt && state.lastRunAt.slice(0, 10) === todayET);
+    const willTrade = trader.isUsMarketDay(todayET) && !(state.lastRunAt && trader.newYorkDate(new Date(state.lastRunAt)) === todayET);
     if (willTrade) {
       for (const script of ["refresh-quotes.js", "refresh-headlines.js"]) {
         try {
@@ -121,6 +124,7 @@ async function main() {
       }
     }
     const result = await trader.runCycle({ note: process.argv[3] || null });
+    warnings.push(...(result.warnings || []));
     console.log(JSON.stringify(warnings.length ? { ...result, warnings } : result, null, 2));
     return;
   }
@@ -232,12 +236,14 @@ async function main() {
 
     // Already-ran check (belt-and-suspenders — runCycle also checks)
     const state = trader.loadState();
-    if (state.lastRunAt && state.lastRunAt.slice(0, 10) === todayET) {
+    if (state.lastRunAt && trader.newYorkDate(new Date(state.lastRunAt)) === todayET) {
       console.log(JSON.stringify({ skipped: true, reason: "already-ran-today", date: todayET }, null, 2));
       return;
     }
 
     const warnings = [...preflightNotes];
+    const holidayWarning = trader.holidayTableWarning(todayET);
+    if (holidayWarning) warnings.push(holidayWarning);
 
     // refresh-quotes
     try {
@@ -269,6 +275,7 @@ async function main() {
 
     // Run trader cycle
     const result = await trader.runCycle({ note: "daily-routine" });
+    warnings.push(...(result.warnings || []));
     if (result.skipped) {
       console.log(JSON.stringify({ ...result, warnings }, null, 2));
       return;

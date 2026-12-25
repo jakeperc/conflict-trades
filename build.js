@@ -106,7 +106,6 @@ async function snapshotRefresh() {
 
 async function snapshotTrader() {
   const state = trader.loadState();
-  const memory = trader.loadMemory();
   const simulation = trader.loadSimulation ? trader.loadSimulation() : null;
   const calibration = trader.loadCalibration ? trader.loadCalibration() : null;
 
@@ -140,7 +139,8 @@ async function snapshotTrader() {
       pctReturn: Number(livePctReturn.toFixed(4)),
       fetchedAt: liveFetchedAt
     },
-    memory: { ...memory, summary: trader.summarizeMemory(memory) },
+    // Real closed trades only. The simulated buckets stay in data/trader/memory.json, unpublished.
+    memory: { summary: trader.summarizeLearned(state.closedTrades) },
     simulation,
     calibration: calibration ? {
       generatedAt: calibration.generatedAt,

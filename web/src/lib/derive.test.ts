@@ -4,6 +4,8 @@ import {
   alignedMomentum,
   alsoIn,
   driverBars,
+  bookAge,
+  entryReason,
   findPosition,
   heldIndex,
   heldKey,
@@ -256,4 +258,29 @@ describe("router", () => {
     expect(parseHash("#pageTrader")).toEqual({ page: "trader" });
     expect(parseHash("#pageDashboard")).toEqual({ page: "dashboard" });
   });
+});
+
+describe("entryReason", () => {
+  it("names the holding a refused trade overlaps with", () => {
+    expect(entryReason({ code: "overlap", ticker: "USO", correlation: 0.93 })).toBe("Not bought: moves with USO (correlation 0.93).");
+  });
+  it("says when the last cycle did buy it", () => {
+    expect(entryReason(null)).toBe("Bought in the last cycle.");
+  });
+  it("has a sentence for every code the trader writes", () => {
+    for (const code of ["held", "duplicate", "below_floor", "overlap", "overlap_unknown", "book_full", "no_cash"] as const) {
+      expect(entryReason({ code, ticker: "X", correlation: null })).toMatch(/^Not bought: .+\.$/);
+    }
+  });
+});
+
+describe("bookAge", () => {
+  const now = Date.parse("2026-12-25T07:00:00Z");
+  it("counts from the latest check-in, so a quiet weekend is not a stopped run", () => {
+    expect(bookAge({ lastRunAt: "2026-12-18T14:47:00Z", lastCheckedAt: "2026-12-24T14:47:00Z" }, now)).toBe(0);
+  });
+  it("shows how long a stopped run has been silent", () => {
+    expect(bookAge({ lastRunAt: "2026-12-13T14:47:00Z", lastCheckedAt: "2026-11-01T14:47:00Z" }, now)).toBe(11);
+  });
+  it("is null for a book that never ran", () => expect(bookAge({}, now)).toBeNull());
 });

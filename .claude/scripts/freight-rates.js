@@ -10,7 +10,7 @@
  */
 const path = require("path");
 const fs = require("fs");
-const { fetchYahooHistory, fetchStooqHistory, priorChange } = require(path.join(__dirname, "..", "..", "lib", "quotes"));
+const { fetchQuoteHistory, priorChange } = require(path.join(__dirname, "..", "..", "lib", "quotes"));
 
 const PROXIES = [
   { ticker: "FRO", category: "VLCC/Suezmax tankers" },
@@ -24,19 +24,11 @@ const PROXIES = [
   { ticker: "FDX", category: "Air freight (FedEx proxy)" }
 ];
 
-async function tryHistory(ticker) {
-  try {
-    return await fetchStooqHistory(ticker);
-  } catch {
-    return await fetchYahooHistory(ticker, "3mo");
-  }
-}
-
 async function main() {
   const readings = {};
   for (const proxy of PROXIES) {
     try {
-      const history = await tryHistory(proxy.ticker);
+      const history = await fetchQuoteHistory(proxy.ticker);
       const latest = history[history.length - 1];
       readings[proxy.ticker] = {
         category: proxy.category,
