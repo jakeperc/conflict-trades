@@ -127,6 +127,12 @@ function DrawerBody({ found }: { found: NonNullable<ReturnType<typeof findPositi
         </div>
       </section>
 
+      {closed?.triggerDate && closed.triggerPrice != null && closed.triggerDate !== closed.exitDate && (
+        <p className="text-[12.5px] leading-relaxed text-dim">
+          Triggered by the {shortDate(closed.triggerDate)} close of {money(closed.triggerPrice)}, and filled at {money(closed.exitPrice)}, the price when the trader next ran.
+        </p>
+      )}
+
       <dl className="num grid grid-cols-2 gap-x-6 gap-y-2 rounded-xl border border-line bg-raise p-4 text-[12.5px] sm:grid-cols-4">
         {stats.map(([k, v]) => (
           <div key={k}>
@@ -182,7 +188,7 @@ function DrawerBody({ found }: { found: NonNullable<ReturnType<typeof findPositi
       <section>
         <div className="label mb-2">Memory edges at entry</div>
         {mem.length === 0 ? (
-          <p className="text-[12.5px] text-muted">No memory edges contributed (no patterns with n≥3 at entry).</p>
+          <p className="text-[12.5px] text-muted">No earlier results counted toward this score.</p>
         ) : (
           <table className="data-table">
             <thead>

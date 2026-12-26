@@ -1,4 +1,4 @@
-import type { ClosedTrade, EquityPoint, Position, RefreshPayload, Scenario, Trade, TraderState } from "../types";
+import type { BlockedBy, ClosedTrade, EquityPoint, Position, RefreshPayload, Scenario, Trade, TraderState } from "../types";
 
 const finite = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 const mean = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
@@ -251,4 +251,37 @@ export function traderSince(state: TraderState, base: TraderSnapshot | null) {
     entered: state.openPositions.filter((p) => !seenOpen.has(p.id) && !seenClosed.has(p.id)),
     exited: state.closedTrades.filter((p) => !seenClosed.has(p.id))
   };
+}
+
+/**
+ * Days since the daily run last reported, traded or not. Prices on the page can be fresh while the
+ * positions behind them are weeks old, so the two ages are shown apart.
+ */
+export function bookAge(state: Pick<TraderState, "lastRunAt" | "lastCheckedAt">, now = Date.now()): number | null {
+  const beats = [state.lastRunAt, state.lastCheckedAt].map((x) => (x ? Date.parse(x) : NaN)).filter(finite);
+  return beats.length ? Math.max(0, Math.floor((now - Math.max(...beats)) / 86_400_000)) : null;
+}
+
+/** The run reports every day, weekends included, so three silent days means it stopped. */
+export const BOOK_STALE_DAYS = 3;
+
+/** Plain-language reason the last cycle bought or passed on a watchlist candidate. */
+export function entryReason(b: BlockedBy | null): string {
+  if (b === null) return "Bought in the last cycle.";
+  switch (b.code) {
+    case "held":
+      return "Not bought: already held.";
+    case "duplicate":
+      return "Not bought: same ticker already chosen from another theater.";
+    case "below_floor":
+      return `Not bought: score fell below ${b.floor ?? 55} after the overlap penalty.`;
+    case "overlap":
+      return `Not bought: moves with ${b.ticker} (correlation ${(b.correlation ?? 0).toFixed(2)}).`;
+    case "overlap_unknown":
+      return `Not bought: could not be compared with ${b.ticker}, because price history was missing.`;
+    case "book_full":
+      return "Not bought: all position slots are in use.";
+    case "no_cash":
+      return "Not bought: not enough cash above the 10% reserve.";
+  }
 }

@@ -1,0 +1,79 @@
+{
+  "runAt": "2026-12-25T08:21:23.283Z",
+  "pricesTo": "2026-12-24",
+  "starts": 25,
+  "sessionsBetweenStarts": 2,
+  "windows": {
+    "sinceLaunch": {
+      "label": "Since launch",
+      "from": "2026-05-18",
+      "to": "2026-12-24",
+      "benchmarkReturn": -0.0066,
+      "oldRules": {
+        "avgReturn": -0.0485,
+        "minReturn": -0.1872,
+        "maxReturn": 0.2028,
+        "avgMaxDrawdown": -0.2176,
+        "worstMaxDrawdown": -0.2881,
+        "avgExposure": 0.8117,
+        "avgClosed": 24
+      },
+      "oldRulesWithoutSimulatedMemory": {
+        "avgReturn": 0.0167,
+        "minReturn": -0.0918,
+        "maxReturn": 0.1497,
+        "avgMaxDrawdown": -0.1072,
+        "worstMaxDrawdown": -0.1767,
+        "avgExposure": 0.8185,
+        "avgClosed": 17
+      },
+      "newRules": {
+        "avgReturn": 0.001,
+        "minReturn": -0.0833,
+        "maxReturn": 0.0577,
+        "avgMaxDrawdown": -0.0748,
+        "worstMaxDrawdown": -0.1192,
+        "avgExposure": 0.7307,
+        "avgClosed": 34
+      },
+      "startsWithSmallerDrawdown": 25,
+      "startsWithHigherReturn": 17
+    },
+    "beforeLaunch": {
+      "label": "Before launch (list chosen later)",
+      "from": "2025-05-01",
+      "to": "2026-02-27",
+      "benchmarkReturn": 0.155,
+      "oldRules": {
+        "avgReturn": 0.3385,
+        "minReturn": 0.1968,
+        "maxReturn": 0.4532,
+        "avgMaxDrawdown": -0.1179,
+        "worstMaxDrawdown": -0.1568,
+        "avgExposure": 0.8234,
+        "avgClosed": 26
+      },
+      "oldRulesWithoutSimulatedMemory": {
+        "avgReturn": 0.2182,
+        "minReturn": 0.0375,
+        "maxReturn": 0.4011,
+        "avgMaxDrawdown": -0.084,
+        "worstMaxDrawdown": -0.1572,
+        "avgExposure": 0.8282,
+        "avgClosed": 26
+      },
+      "newRules": {
+        "avgReturn": 0.2807,
+        "minReturn": 0.1815,
+        "maxReturn": 0.3851,
+        "avgMaxDrawdown": -0.0548,
+        "worstMaxDrawdown": -0.0862,
+        "avgExposure": 0.7295,
+        "avgClosed": 43
+      },
+      "startsWithSmallerDrawdown": 25,
+      "startsWithHigherReturn": 5
+    }
+  },
+  "costPerSide": 0.0005
+}

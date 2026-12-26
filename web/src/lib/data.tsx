@@ -51,6 +51,8 @@ async function markLive(data: TraderPayload, signal?: AbortSignal): Promise<Trad
   if (!QUOTES_URL || !open.length) return null;
   try {
     const q = await getQuotes([...new Set(open.map((p) => p.ticker))], signal);
+    // An answer without a single usable price re-prices nothing, so the page must not call it fresh.
+    if (!open.some((p) => Number.isFinite(q.quotes[p.ticker]?.price))) return null;
     const m = markToMarket(data.state, q.quotes, q.fetchedAt);
     return { ...data, state: m.state, live: m.live };
   } catch {

@@ -142,9 +142,13 @@ export interface Position {
   unrealizedPnlDollar?: number;
   unrealizedPct?: number;
   lastKnownDate?: string;
+  strategyVersion?: number;
 }
 
 export interface ClosedTrade extends Position {
+  /** The close that crossed the stop or target; the fill is the price available when the trader next ran. */
+  triggerDate?: string;
+  triggerPrice?: number;
   exitDate: string;
   exitPrice: number;
   exitReason: string;
@@ -173,6 +177,50 @@ export interface WatchItem {
   diversificationPenalty?: number;
   memoryMult?: number;
   held?: boolean;
+  /** Why the last cycle did not buy it; null when it did. Absent on cycles before entry rules v2. */
+  blockedBy?: BlockedBy | null;
+}
+
+export interface BlockedBy {
+  code: "held" | "duplicate" | "below_floor" | "overlap" | "overlap_unknown" | "book_full" | "no_cash";
+  ticker?: string;
+  correlation?: number | null;
+  floor?: number;
+}
+
+export interface TradeStats {
+  n: number;
+  winRate: number | null;
+  avgReturn: number | null;
+  avgWin: number | null;
+  avgLoss: number | null;
+  pnl: number;
+  avgEdge: number | null;
+  edgeTrades: number;
+}
+
+export interface Scorecard {
+  benchmark: string;
+  benchmarkAvailable: boolean;
+  from: string | null;
+  to: string | null;
+  bookReturn: number | null;
+  benchmarkReturn: number | null;
+  excessReturn: number | null;
+  maxDrawdown: number | null;
+  benchmarkMaxDrawdown: number | null;
+  trades: TradeStats;
+  /** Rule set being judged, and how many closed holdings it has (sold and rebought the same day is one). */
+  rules: number;
+  rulesHoldings: number;
+  /** Average over the same holdings as edgeRange. */
+  rulesAvgEdge: number | null;
+  edgeRange: [number, number] | null;
+  verdict: "too_few_trades" | "edge" | "negative_edge" | "no_edge_shown" | "no_benchmark";
+  holdingsForVerdict: number;
+  scoreVsEdge: { n: number; rankCorrelation: number | null };
+  byTheater: (TradeStats & { key: string })[];
+  byRules: (TradeStats & { key: string })[];
 }
 
 export interface EquityPoint {
@@ -234,6 +282,10 @@ export interface TraderState {
   lastRunAt?: string;
   cycles: number;
   lastWatchlist?: WatchItem[];
+  /** Set on days the run checked in but did not trade (weekends, holidays). */
+  lastCheckedAt?: string;
+  strategyVersion?: number;
+  scorecard?: Scorecard;
 }
 
 export interface TraderPayload {

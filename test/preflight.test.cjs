@@ -20,6 +20,7 @@ const STUB = `module.exports = {
   newYorkDate: () => "2026-01-03",
   loadState: () => ({}),
   isUsMarketDay: () => false,
+  holidayTableWarning: () => null,
   runCycle: async () => ({ skipped: true, reason: "stub" }),
 };
 `;

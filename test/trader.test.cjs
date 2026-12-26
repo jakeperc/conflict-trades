@@ -272,3 +272,19 @@ test("the trading date is New York's, not UTC's", () => {
   assert.equal(trader.newYorkDate(new Date("2026-11-21T02:00:00Z")), "2026-11-20");
   assert.equal(trader.newYorkDate(new Date("2026-11-21T14:47:00Z")), "2026-11-21");
 });
+
+test("a quote whose last bar is more than four days old is not live", () => {
+  const today = trader.newYorkDate();
+  const daysAgo = (n) => new Date(Date.parse(today) - n * 86400000).toISOString().slice(0, 10);
+  const quote = (n) => ({ ticker: "A", price: 10, priceSource: "Live quote", lastQuoteDate: daysAgo(n) });
+  assert.equal(trader.hasLiveQuote(quote(4)), true);
+  assert.equal(trader.hasLiveQuote(quote(5)), false);
+  assert.throws(() => assertQuoteHealth({ scenarios: { a: { trades: [quote(5), quote(5)] } } }), /Quote-health gate/);
+});
+
+test("the daily run warns from 1 October of the holiday table's last year", () => {
+  assert.equal(trader.holidayTableWarning("2026-12-28"), null);
+  assert.equal(trader.holidayTableWarning("2028-09-30"), null);
+  assert.match(trader.holidayTableWarning("2028-10-01"), /ends in 2028/);
+  assert.match(trader.holidayTableWarning("2029-01-01"), /ends in 2028/);
+});

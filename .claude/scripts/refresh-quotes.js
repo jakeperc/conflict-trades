@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Refresh fallback quotes for every ticker in data/config.json.
- * Pulls Stooq first, falls back to Yahoo. Updates data/config.json in place.
+ * Pulls Yahoo daily closes. Updates data/config.json in place.
  * Output: JSON summary of updates to stdout.
  */
 const path = require("path");
