@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:47:17.890Z",
+  "generatedAt": "2026-12-26T14:47:34.530Z",
   "appVersion": "2026-05-current-automated",
   "disclaimer": "Scenario dashboard only. Not personalized investment advice. Use as a research workflow and validate every trade independently.",
   "methodology": "Upside and downside are scenario-based risk bands derived from conviction score, live headline heat, and sqrt-compressed trailing realized volatility from recent Stooq or Yahoo Finance price history. Vol is sqrt-scaled so high-vol tickers do not saturate the ceiling.",
@@ -79,7 +79,7 @@
         ]
       },
       "summary": "Updated for the May 2026 Hormuz blockage: crude sensitivity, trapped-vessel release attempts, tanker insurance stress, and defense restocking if Gulf transit risk stays elevated.",
-      "heat": 93,
+      "heat": 94,
       "ww3Tilt": 3,
       "ww3Signal": {
         "tilt": 3,
@@ -93,7 +93,7 @@
       "subScores": [
         {
           "label": "Military escalation",
-          "value": 97
+          "value": 98
         },
         {
           "label": "Shipping disruption",
@@ -105,7 +105,7 @@
         },
         {
           "label": "Defense demand",
-          "value": 87
+          "value": 88
         }
       ],
       "indicators": [
@@ -118,16 +118,16 @@
         },
         {
           "label": "Tanker rates",
-          "value": 160.4,
+          "value": 160.5,
           "unit": "%",
-          "delta": 5.4,
+          "delta": 5.5,
           "tone": "up"
         },
         {
           "label": "Marine insurance",
-          "value": 252,
+          "value": 252.1,
           "unit": "bps",
-          "delta": 7,
+          "delta": 7.1,
           "tone": "up"
         },
         {
@@ -144,8 +144,78 @@
         "Airline and consumer discretionary names can lag after oil peaks if fuel hedges reset higher."
       ],
       "topPairTrade": "Long XOM / Short UAL",
-      "refreshedAt": "2026-12-25T14:47:17.884Z",
+      "refreshedAt": "2026-12-26T14:47:34.437Z",
       "headlines": [
+        {
+          "title": "US-Iran War Live Updates: 4 tankers catch fire after hitting mines near Strait of Hormuz, says Iran - The Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5\" target=\"_blank\">US-Iran War Live Updates: 4 tankers catch fire after hitting mines near Strait of Hormuz, says Iran</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Indian Express</font>",
+          "source": "The Indian Express",
+          "sourceUrl": "https://indianexpress.com",
+          "publishedAt": "Sat, 26 Dec 2026 14:05:21 GMT",
+          "publishedMs": 1798293921000,
+          "relevance": 4
+        },
+        {
+          "title": "Live - Iran says no serious ceasefire talks underway with US as war passes 300 days - Iran International",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5\" target=\"_blank\">Live - Iran says no serious ceasefire talks underway with US as war passes 300 days</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Iran International</font>",
+          "source": "Iran International",
+          "sourceUrl": "https://www.iranintl.com",
+          "publishedAt": "Sat, 26 Dec 2026 12:06:11 GMT",
+          "publishedMs": 1798286771000,
+          "relevance": 1
+        },
+        {
+          "title": "How the Iran war reshaped Gulf economies in 2026 - Al-Monitor",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON2xwejRiRjl3eHo5dVhjb1dnZDNZU2FaSnRaaUlBZ2dVbVRPVXNaZDlyXzljUERGbk9XZFRNcTFMaEN0NzJCaXFYMnVieE9ya3hYOER6QmE3MzY1N0h2UHFweXpORWJ2TEtuTlY4Y2FtOWVJRnFwd2dDbFlFY0l4X1NnT1lkbVd6djJELTlxMA?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxON2xwejRiRjl3eHo5dVhjb1dnZDNZU2FaSnRaaUlBZ2dVbVRPVXNaZDlyXzljUERGbk9XZFRNcTFMaEN0NzJCaXFYMnVieE9ya3hYOER6QmE3MzY1N0h2UHFweXpORWJ2TEtuTlY4Y2FtOWVJRnFwd2dDbFlFY0l4X1NnT1lkbVd6djJELTlxMA?oc=5\" target=\"_blank\">How the Iran war reshaped Gulf economies in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al-Monitor</font>",
+          "source": "Al-Monitor",
+          "sourceUrl": "https://www.al-monitor.com",
+          "publishedAt": "Sat, 26 Dec 2026 07:19:37 GMT",
+          "publishedMs": 1798269577000,
+          "relevance": 1
+        },
+        {
+          "title": "Iran says two more tankers hit mines near Hormuz as strike rocks Yemen’s Ras Isa - Il Politico Web",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50Wjk5bDVXVjBONkxZMEYyQ04zeE5xaEhPbU1IeUtuMlE0MXRVUk1VOGZqaFk3MGxyMEM0eVBSS09IelhWS2l3N2d6TURWTDRTUWR5dkJyU3lKWVdlMzE0Q3FMazlEM2JtdGpJUUM3RWxrd0w1?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE50Wjk5bDVXVjBONkxZMEYyQ04zeE5xaEhPbU1IeUtuMlE0MXRVUk1VOGZqaFk3MGxyMEM0eVBSS09IelhWS2l3N2d6TURWTDRTUWR5dkJyU3lKWVdlMzE0Q3FMazlEM2JtdGpJUUM3RWxrd0w1?oc=5\" target=\"_blank\">Iran says two more tankers hit mines near Hormuz as strike rocks Yemen’s Ras Isa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Il Politico Web</font>",
+          "source": "Il Politico Web",
+          "sourceUrl": "https://www.ilpoliticoweb.it",
+          "publishedAt": "Sat, 26 Dec 2026 07:15:06 GMT",
+          "publishedMs": 1798269306000,
+          "relevance": 4
+        },
+        {
+          "title": "How is Iran exporting oil despite the US naval blockade? - Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkdBOTA4UldqeUxpQUJYWDNpeFFld1pySlFIeTVTcUVhdF9HZWpVc0UwNTFxcThGZFFfc3hoMHp1YkFjeV9nODhTY3NRLV8tN3BTQUJpZE9NSkJwS0RPWjVYaGFOeXhQbkJ1UDNmcEZnR0Z5VDdDanVMdEdzTkpVSXlGNl91Rm9aVmFKTFp4MThRc2NmS3ZVdlk1ejZqd9IBowFBVV95cUxOVHBoOWdLNU11ODlQNW1Oc3lfZjFKOEd0c2dfQnBBdlVpbTY2aUFUai15Y0NEUkE4S3RBQ1U5Y3FrTXdpUC1KSW84VXpRLUtiUnBwbHBCTVM3V2hpanNUcVdjYllqUkkyblIzZ1NOUjRFd0tzYThpdGZpU0xVbEFJS2xfc0U1XzB4cU5Kc2Z4cDBhSV82dTlJVnVXTmpudmEzSlFN?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPSkdBOTA4UldqeUxpQUJYWDNpeFFld1pySlFIeTVTcUVhdF9HZWpVc0UwNTFxcThGZFFfc3hoMHp1YkFjeV9nODhTY3NRLV8tN3BTQUJpZE9NSkJwS0RPWjVYaGFOeXhQbkJ1UDNmcEZnR0Z5VDdDanVMdEdzTkpVSXlGNl91Rm9aVmFKTFp4MThRc2NmS3ZVdlk1ejZqd9IBowFBVV95cUxOVHBoOWdLNU11ODlQNW1Oc3lfZjFKOEd0c2dfQnBBdlVpbTY2aUFUai15Y0NEUkE4S3RBQ1U5Y3FrTXdpUC1KSW84VXpRLUtiUnBwbHBCTVM3V2hpanNUcVdjYllqUkkyblIzZ1NOUjRFd0tzYThpdGZpU0xVbEFJS2xfc0U1XzB4cU5Kc2Z4cDBhSV82dTlJVnVXTmpudmEzSlFN?oc=5\" target=\"_blank\">How is Iran exporting oil despite the US naval blockade?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
+          "source": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com",
+          "publishedAt": "Fri, 25 Dec 2026 18:24:49 GMT",
+          "publishedMs": 1798223089000,
+          "relevance": 1
+        },
+        {
+          "title": "Strait of Hormuz blockade hands oil traders record payday - Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2FrZWtKb2tKbjRmaUxxV1k1dVF5a2VWazdPVktKMWNBX2R1MlQyZFF5VlV3VWtmWDZyLWZrOWFScFJGTVhXamJIMFU2ekNDdV9ad2JGMFBUNnVTejRFTmtQbzJnVUdZRjdtN1p3S3ZWNV95MDZQclNzbkJLdUJfNm1RSW1vYzI5QXlvclBqWXFfeHZYWFlMMGRlczdYbEQwaWptM2RyVmhyUXdwRWtRbXBkNXdQTlZjNlFQdTh0RjVWUVlBekI2eVM0OA?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2FrZWtKb2tKbjRmaUxxV1k1dVF5a2VWazdPVktKMWNBX2R1MlQyZFF5VlV3VWtmWDZyLWZrOWFScFJGTVhXamJIMFU2ekNDdV9ad2JGMFBUNnVTejRFTmtQbzJnVUdZRjdtN1p3S3ZWNV95MDZQclNzbkJLdUJfNm1RSW1vYzI5QXlvclBqWXFfeHZYWFlMMGRlczdYbEQwaWptM2RyVmhyUXdwRWtRbXBkNXdQTlZjNlFQdTh0RjVWUVlBekI2eVM0OA?oc=5\" target=\"_blank\">Strait of Hormuz blockade hands oil traders record payday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Le Monde.fr</font>",
+          "source": "Le Monde.fr",
+          "sourceUrl": "https://www.lemonde.fr",
+          "publishedAt": "Fri, 25 Dec 2026 13:00:07 GMT",
+          "publishedMs": 1798203607000,
+          "relevance": 4
+        },
+        {
+          "title": "Iran says facilitated Chinese ships’ passage through Hormuz - Arab News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNODB1RVJ1aVZSb2hELWdSczBjOWdSX2ZvLXRZdE50NEJhREhMa19oVVZmYzRzMi1yS1BobllBZnlFc1RaeWJFRlpXRmU0NmZIaVphVUpCMUMtaHdZSDdITDRVTloyZjhnM21IY3ZCY0RjYVYyZ1lVZVNPNFJmMzlyMUFJZGF0Y0w3T1MzNk9ZMHhhQ0FUVi03NVBPd0Q5T0VfdlRTRGNB?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNODB1RVJ1aVZSb2hELWdSczBjOWdSX2ZvLXRZdE50NEJhREhMa19oVVZmYzRzMi1yS1BobllBZnlFc1RaeWJFRlpXRmU0NmZIaVphVUpCMUMtaHdZSDdITDRVTloyZjhnM21IY3ZCY0RjYVYyZ1lVZVNPNFJmMzlyMUFJZGF0Y0w3T1MzNk9ZMHhhQ0FUVi03NVBPd0Q5T0VfdlRTRGNB?oc=5\" target=\"_blank\">Iran says facilitated Chinese ships’ passage through Hormuz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
+          "source": "Arab News",
+          "sourceUrl": "https://www.arabnews.com",
+          "publishedAt": "Fri, 25 Dec 2026 11:56:29 GMT",
+          "publishedMs": 1798199789000,
+          "relevance": 3
+        },
         {
           "title": "Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil - Gulf News",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTVBwUndOYmxvRk1ZRE5QR2dtVDNYTGpiTTBOVk52MG5Zd2hlenJfYXVUbUwxd2VDNUZRMFhkOXp6bDZJckF3ZmZRejdCQXg3Nlkza3hWVjZCVDBHME93bXlhNmdmR3QxT1pQa1JVbFM1QVF6SXZ2dEdQQ2FJQ3hoM1BHRGp5NE5wTjJFbE0zUFFYRXV0cl9IZFFyNFd3bEhpUVp5UFVLMlhUM0lMYXNJQlNLWTRmWDN0VG1oQVlTbV9qZTNwNlR3RFNqaEp0VEMxYTVpZENBUzRlRW5iemJ5YmE0bEh0Z9IB-AFBVV95cUxNYjlEVEFzTTFJeGRxaGpIMnNyeTNkQ29sSXg0VlF6emp1bU15Mk4yeHN1Vjh5bHhHc01iQXJ0TWVENGUzVGIxZzlWWWFkZlgyTEtwcWNZNS03SE55b0wzM3psaGVCYWRyQTdKOXhYN0dKNWg1OUJyVW1qMWxrb19BbTRXanVBOUZvcnRmdXNNODM1R0tnX3U5ZTZaVDJQNXJGWGRWNEswdkoySllCWV9HTUZkRlgwa3A2U2JjaEUxV1JJQjBaUnE0VWZaSEpYVTVCVGI5bFVaYXkySGhPenJicnpoTGJMcTBvRHg0RE91aTRLcHNhcDVnUA?oc=5",
@@ -167,84 +237,14 @@
           "relevance": 3
         },
         {
-          "title": "Iran Is in Deep Trouble Now: The Oil It Shipped Before the Blockade Will Soon Be Sold, Leaving It Almost No Official Income - National Security Journal",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNN1R1S3laMWlzNzhMQTZVMDdVY3RDd2p1bzFlR19WMzJSeHEySTYtV043ZWVqTm9TWGozbzBPV0tTMWt2NzZEa3FTWHQtZEFxV1VsdEhHS1dxZUhVQTcxNVpPc3B6RTNPNGFnQ3VTZFYtcnY5Zk5oSC14LWNVQ2JFelNOWlZxZVc0RjVzcG43Rm53aV9kNzhlOE9JQ3YwV09sdms2V0s5YVd0b3pmcDVLLU9yeTZHWDduT3cwTFpQT256QnhWTldYcXVaREhFM2VjeDZrYUllUGplN3hiUmlxNmo4dDZ4Wll4eW9CcS1tZw?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNN1R1S3laMWlzNzhMQTZVMDdVY3RDd2p1bzFlR19WMzJSeHEySTYtV043ZWVqTm9TWGozbzBPV0tTMWt2NzZEa3FTWHQtZEFxV1VsdEhHS1dxZUhVQTcxNVpPc3B6RTNPNGFnQ3VTZFYtcnY5Zk5oSC14LWNVQ2JFelNOWlZxZVc0RjVzcG43Rm53aV9kNzhlOE9JQ3YwV09sdms2V0s5YVd0b3pmcDVLLU9yeTZHWDduT3cwTFpQT256QnhWTldYcXVaREhFM2VjeDZrYUllUGplN3hiUmlxNmo4dDZ4Wll4eW9CcS1tZw?oc=5\" target=\"_blank\">Iran Is in Deep Trouble Now: The Oil It Shipped Before the Blockade Will Soon Be Sold, Leaving It Almost No Official Income</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Security Journal</font>",
-          "source": "National Security Journal",
-          "sourceUrl": "https://nationalsecurityjournal.org",
-          "publishedAt": "Thu, 24 Dec 2026 20:40:45 GMT",
-          "publishedMs": 1798144845000,
+          "title": "Iran’s war is raising the cost of keeping the lights on across the Middle East - Ynetnews",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rMUc2eGMtZWgxaGFhMmtTSm9Ld1NNZ2dQVkNoRTEyQVNrNzNZd2trQkRGbXhyZkVPOHRVQ1hvbmJEM1FQNHVxeWFhdEhuamkzOU1IbzVzanZQQmozaFBHY2pSM0dWVnhsZVl2VnIwaW0?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1rMUc2eGMtZWgxaGFhMmtTSm9Ld1NNZ2dQVkNoRTEyQVNrNzNZd2trQkRGbXhyZkVPOHRVQ1hvbmJEM1FQNHVxeWFhdEhuamkzOU1IbzVzanZQQmozaFBHY2pSM0dWVnhsZVl2VnIwaW0?oc=5\" target=\"_blank\">Iran’s war is raising the cost of keeping the lights on across the Middle East</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ynetnews</font>",
+          "source": "Ynetnews",
+          "sourceUrl": "https://www.ynetnews.com",
+          "publishedAt": "Thu, 24 Dec 2026 21:30:11 GMT",
+          "publishedMs": 1798147811000,
           "relevance": 1
-        },
-        {
-          "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman - The Jerusalem Post",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qY0h6ZUp0UWRJSGE2VW1nU1FmVy1HRXFvNzNIYmpWd3FKTDNrbWZMbXBhaHFpZFdOQ1IwdUpObjVtcGtDaWhwLU9Yc0RlS0tzXzVLWlJ5eS0tbTlW?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qY0h6ZUp0UWRJSGE2VW1nU1FmVy1HRXFvNzNIYmpWd3FKTDNrbWZMbXBhaHFpZFdOQ1IwdUpObjVtcGtDaWhwLU9Yc0RlS0tzXzVLWlJ5eS0tbTlW?oc=5\" target=\"_blank\">Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-          "source": "The Jerusalem Post",
-          "sourceUrl": "https://www.jpost.com",
-          "publishedAt": "Thu, 24 Dec 2026 20:40:16 GMT",
-          "publishedMs": 1798144816000,
-          "relevance": 1
-        },
-        {
-          "title": "The US Blockade of Iran Has Sprung a Leak: 13 Iranian Fuel Tankers Got Through and Unloaded in China, a Ship Tracker Says - National Security Journal",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTmVreHM3bUxYX2ZxMWNQQ20wZlNNVVZQSDByLUs3UHBnUGZObU1mSGhLamFmN0pYck5aa3NYQm5HaDI4Q2phdVl1TENsaEtfMEhXNlJMLUxCNWZwaEJfNGdjdVd5eHRXWmlUODkwYjhfeVQydjJ6YUVpazZta0MxOGEyX3U0T05NWWpRMXF1anV3cUNvVHVzRndEdzRhMDJNNzhfS011VEdtR1d6X3p5VjkyZUVuMDJQSGxMQ2d6dFN3NWp2LWdqcE5SZFdfRUE0Qm1CMk9NYlhwV1JQdk5DbzRZamtsV2lEeFdfRQ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTmVreHM3bUxYX2ZxMWNQQ20wZlNNVVZQSDByLUs3UHBnUGZObU1mSGhLamFmN0pYck5aa3NYQm5HaDI4Q2phdVl1TENsaEtfMEhXNlJMLUxCNWZwaEJfNGdjdVd5eHRXWmlUODkwYjhfeVQydjJ6YUVpazZta0MxOGEyX3U0T05NWWpRMXF1anV3cUNvVHVzRndEdzRhMDJNNzhfS011VEdtR1d6X3p5VjkyZUVuMDJQSGxMQ2d6dFN3NWp2LWdqcE5SZFdfRUE0Qm1CMk9NYlhwV1JQdk5DbzRZamtsV2lEeFdfRQ?oc=5\" target=\"_blank\">The US Blockade of Iran Has Sprung a Leak: 13 Iranian Fuel Tankers Got Through and Unloaded in China, a Ship Tracker Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Security Journal</font>",
-          "source": "National Security Journal",
-          "sourceUrl": "https://nationalsecurityjournal.org",
-          "publishedAt": "Thu, 24 Dec 2026 19:54:17 GMT",
-          "publishedMs": 1798142057000,
-          "relevance": 1
-        },
-        {
-          "title": "Seafarers Missing and Injured as Iranian Attacks Continue Unabated - The Maritime Executive",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWFkZUYzem9DVXA4cVVRRkRMSGJ2YS1oM1R2VmtLNVJERlpkN2JTUUpGbWZqVmhjelZqaG9GS0QtamFpdERSY0dlNDhtemdiWkZiRXN0cmJ0ZG1JaVM2MW9rdHlUT18xYVVtNnRjOWdmcm5VXzcyclBqenFfYWRJWm0tZ2FuTzI4UmhOTGl4cGNyQWxXUlBkTnVFSEIyb1pPdWpOMEVtOFc?oc=5",
-          "description": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWFkZUYzem9DVXA4cVVRRkRMSGJ2YS1oM1R2VmtLNVJERlpkN2JTUUpGbWZqVmhjelZqaG9GS0QtamFpdERSY0dlNDhtemdiWkZiRXN0cmJ0ZG1JaVM2MW9rdHlUT18xYVVtNnRjOWdmcm5VXzcyclBqenFfYWRJWm0tZ2FuTzI4UmhOTGl4cGNyQWxXUlBkTnVFSEIyb1pPdWpOMEVtOFc?oc=5\" target=\"_blank\">Seafarers Missing and Injured as Iranian Attacks Continue Unabated</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Maritime Executive</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE14Y2FBOFBVZm96akJMc1k5U2NwaW9kNVZfTjhtdEZ4cUZWc3hZQ1hVTTJFbkowNUhhazNhczY3NWtFSUotMkZ5UHVtenhCOE9XSkE?oc=5\" target=\"_blank\">Iran’s tanker war threatens its neighbors’ energy lifelines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Iran International</font></li><li><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUtNOGhzV29LZzRSdzRFR2lOb2F5UzBqRHh6aWJhU0l4Y0g2Q3RzVlNub01vNVhWUFBWRlYtR3VvQ1VoSVZsQWljU09pbUZYalRUUHdxbVJLTmxpN2JVblZwN2Y3cFdOYXJ6NkYtaHhLZW81RWR3R2w2ZTJMTno1dzA1VzlWNmUwcEdBbUwyMmFaVVM2UmUwS3IyOHpJUk0?oc=5\" target=\"_blank\">IRGC says three tankers exploded after hitting mines in Hormuz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font></li></ol>",
-          "source": "The Maritime Executive",
-          "sourceUrl": "https://maritime-executive.com",
-          "publishedAt": "Thu, 24 Dec 2026 17:31:49 GMT",
-          "publishedMs": 1798133509000,
-          "relevance": 1
-        },
-        {
-          "title": "Iran FM to Euronews: \"No sanction, no pressure can make us surrender\" - Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQTl5Sml0U3B3eE8xdFJoSXgtbnlJWDQ4NGQtZzEtOGFRblF2QWdBcGhSYU9wWHFBc1VTR3dLR1haTEh3N016RXc1TEdiX015QlZGTlU3RVdaTk5QVzVKQkdFbHprR2JEdkxBUURmMVBkeE8tbEVfNFhJRXVRMENFNzZhcEt0eXA2VjNuVlZyQVR1YWtUWDI5TDNJMkg2a3FjclhKNEMyd1hWQzdhUmNseEo2QnNUaThwQ0FfNVVR?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPQTl5Sml0U3B3eE8xdFJoSXgtbnlJWDQ4NGQtZzEtOGFRblF2QWdBcGhSYU9wWHFBc1VTR3dLR1haTEh3N016RXc1TEdiX015QlZGTlU3RVdaTk5QVzVKQkdFbHprR2JEdkxBUURmMVBkeE8tbEVfNFhJRXVRMENFNzZhcEt0eXA2VjNuVlZyQVR1YWtUWDI5TDNJMkg2a3FjclhKNEMyd1hWQzdhUmNseEo2QnNUaThwQ0FfNVVR?oc=5\" target=\"_blank\">Iran FM to Euronews: \"No sanction, no pressure can make us surrender\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
-          "source": "Euronews.com",
-          "sourceUrl": "https://www.euronews.com",
-          "publishedAt": "Thu, 24 Dec 2026 12:27:07 GMT",
-          "publishedMs": 1798115227000,
-          "relevance": 1
-        },
-        {
-          "title": "The US maritime blockade is tightening restrictions on Iran's oil exports. - Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzB4ZGJIend6dE80ZkE3U1I4LW5OemwyREZSMDhiNDN3SElaLWd5ZU5sSkNqWUtnYkNHUUdCSUdvZURZN3JTNDNkZ1lhQW5XQ1Zyal9TbFpBYjE4Q0xqM25PdDV2NnU4TVhQZ3UxV1BUQzVuekt1OTctMkl6Ump5bENUb2U1S0h4SElNNkJrZWQ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzB4ZGJIend6dE80ZkE3U1I4LW5OemwyREZSMDhiNDN3SElaLWd5ZU5sSkNqWUtnYkNHUUdCSUdvZURZN3JTNDNkZ1lhQW5XQ1Zyal9TbFpBYjE4Q0xqM25PdDV2NnU4TVhQZ3UxV1BUQzVuekt1OTctMkl6Ump5bENUb2U1S0h4SElNNkJrZWQ?oc=5\" target=\"_blank\">The US maritime blockade is tightening restrictions on Iran's oil exports.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
-          "source": "Vietnam.vn",
-          "sourceUrl": "https://www.vietnam.vn",
-          "publishedAt": "Thu, 24 Dec 2026 09:26:56 GMT",
-          "publishedMs": 1798104416000,
-          "relevance": 1
-        },
-        {
-          "title": "US blockade slashes Iran's crude exports to almost zero - Israel Hayom",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnZNNUROZ3BfSklwQ2wxd2VfVUlaUXFUMHZMQUZfZFhpbTNRY0Z6TkNmVk9ERy01cWhScVZsMGwwSXZuT1Q4X2hmM21kU1RNZHFyZENlcXBWcGY2dGlaUUxjUVpwLTJOcVpXVFo0ZkJyS0d4TXl6YmVtRlRjSEx3M1ZyQl8?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnZNNUROZ3BfSklwQ2wxd2VfVUlaUXFUMHZMQUZfZFhpbTNRY0Z6TkNmVk9ERy01cWhScVZsMGwwSXZuT1Q4X2hmM21kU1RNZHFyZENlcXBWcGY2dGlaUUxjUVpwLTJOcVpXVFo0ZkJyS0d4TXl6YmVtRlRjSEx3M1ZyQl8?oc=5\" target=\"_blank\">US blockade slashes Iran's crude exports to almost zero</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Israel Hayom</font>",
-          "source": "Israel Hayom",
-          "sourceUrl": "https://www.israelhayom.com",
-          "publishedAt": "Thu, 24 Dec 2026 05:39:00 GMT",
-          "publishedMs": 1798090740000,
-          "relevance": 1
-        },
-        {
-          "title": "Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13N3UtVTltWG5SM09yOFk3MllxNEVocnBZeWM5UDZpRVNUMk1Cc25YdHFQcGp4STZKd1dzZjQybjAxSXRsY0hpSEJKZTJTNFVidEZHNHh0YXR0Sy04UHkwYV81bjBJekhGODBraGhfWkpFVEhIY3JfR1dvVWs?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE13N3UtVTltWG5SM09yOFk3MllxNEVocnBZeWM5UDZpRVNUMk1Cc25YdHFQcGp4STZKd1dzZjQybjAxSXRsY0hpSEJKZTJTNFVidEZHNHh0YXR0Sy04UHkwYV81bjBJekhGODBraGhfWkpFVEhIY3JfR1dvVWs?oc=5\" target=\"_blank\">Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">International Business Times Australia</font>",
-          "source": "International Business Times Australia",
-          "sourceUrl": "https://www.ibtimes.com.au",
-          "publishedAt": "Thu, 24 Dec 2026 04:41:47 GMT",
-          "publishedMs": 1798087307000,
-          "relevance": 4
         }
       ],
       "trades": [
@@ -261,9 +261,9 @@
           "thesis": "Integrated major with direct upside to higher crude and LNG pricing.",
           "price": 160.16000366210938,
           "annualizedVol": 0.27510009949944053,
-          "upsidePct": 0.30846543159017065,
+          "upsidePct": 0.30937452249926156,
           "downsidePct": 0.13318498134883183,
-          "targetPrice": 209.56382831522527,
+          "targetPrice": 209.70942831855447,
           "stopPrice": 138.8290965615425,
           "rewardToRisk": 2.32,
           "lastQuoteDate": "2026-12-24",
@@ -330,11 +330,11 @@
           "thesis": "Large upstream torque and strong cash returns in an oil squeeze.",
           "price": 209.72999572753906,
           "annualizedVol": 0.2601772143792977,
-          "upsidePct": 0.2841575657061764,
+          "upsidePct": 0.2850666566152673,
           "downsidePct": 0.1223098403180865,
-          "targetPrice": 269.32636076904333,
+          "targetPrice": 269.5170244015229,
           "stopPrice": 184.0779534401908,
-          "rewardToRisk": 2.32,
+          "rewardToRisk": 2.33,
           "lastQuoteDate": "2026-12-24",
           "pctVsMa22": 0.013486602943979806,
           "pctVsMa50": -0.021543512735461262,
@@ -399,9 +399,9 @@
           "thesis": "Upstream-heavy exposure gives cleaner oil beta than integrated peers.",
           "price": 136.24000549316406,
           "annualizedVol": 0.31675417608010403,
-          "upsidePct": 0.29259492377015717,
+          "upsidePct": 0.2935040146792481,
           "downsidePct": 0.12916519374507088,
-          "targetPrice": 176.10313951488217,
+          "targetPrice": 176.22699406533053,
           "stopPrice": 118.64253878781001,
           "rewardToRisk": 2.27,
           "lastQuoteDate": "2026-12-24",
@@ -468,11 +468,11 @@
           "thesis": "LNG export leverage rises if shipping routes and gas balances tighten.",
           "price": 314.6000061035156,
           "annualizedVol": 0.3468373448915141,
-          "upsidePct": 0.29677409153667267,
+          "upsidePct": 0.2976831824457636,
           "downsidePct": 0.13256076755536472,
-          "targetPrice": 407.96513711231813,
+          "targetPrice": 408.2511371178668,
           "stopPrice": 272.89638782151115,
-          "rewardToRisk": 2.24,
+          "rewardToRisk": 2.25,
           "lastQuoteDate": "2026-12-24",
           "pctVsMa22": 0.004432100835938647,
           "pctVsMa50": 0.03423292623324906,
@@ -537,9 +537,9 @@
           "thesis": "Tanker day rates can spike when voyages reroute around risk zones.",
           "price": 51.31999969482422,
           "annualizedVol": 0.5319296376405096,
-          "upsidePct": 0.31923906501148236,
+          "upsidePct": 0.32014815592057333,
           "downsidePct": 0.15081355850364764,
-          "targetPrice": 67.70334841378947,
+          "targetPrice": 67.75000295896659,
           "stopPrice": 43.580247918441664,
           "rewardToRisk": 2.12,
           "lastQuoteDate": "2026-12-24",
@@ -606,11 +606,11 @@
           "thesis": "Product tanker pricing improves with insurance and routing friction.",
           "price": 94.41000366210938,
           "annualizedVol": 0.41022958258188097,
-          "upsidePct": 0.2830241221504549,
+          "upsidePct": 0.28393321305954583,
           "downsidePct": 0.1302639174290628,
-          "targetPrice": 121.1303120707991,
+          "targetPrice": 121.21613934685557,
           "stopPrice": 82.11178674059084,
-          "rewardToRisk": 2.17,
+          "rewardToRisk": 2.18,
           "lastQuoteDate": "2026-12-24",
           "pctVsMa22": 0.053068712013073255,
           "pctVsMa50": 0.03683223543613578,
@@ -675,11 +675,11 @@
           "thesis": "Missile and air-defense replenishment benefits from a sustained Gulf scare.",
           "price": 624.7899780273438,
           "annualizedVol": 0.3167188646870112,
-          "upsidePct": 0.27058990432436925,
+          "upsidePct": 0.2714989952334601,
           "downsidePct": 0.12016111544536817,
-          "targetPrice": 793.8518384045875,
+          "targetPrice": 794.4198292937032,
           "stopPrice": 549.7145173484911,
-          "rewardToRisk": 2.25,
+          "rewardToRisk": 2.26,
           "lastQuoteDate": "2026-12-24",
           "pctVsMa22": 0.02761663344833042,
           "pctVsMa50": 0.042831863555196435,
@@ -744,11 +744,11 @@
           "thesis": "Naval, space, and missile defense exposure fits prolonged regional escalation.",
           "price": 582.239990234375,
           "annualizedVol": 0.2704815118984209,
-          "upsidePct": 0.2637579938925961,
+          "upsidePct": 0.264667084801687,
           "downsidePct": 0.11461018821955249,
-          "targetPrice": 735.8104420226384,
+          "targetPrice": 736.3397511046697,
           "stopPrice": 515.5093553646628,
-          "rewardToRisk": 2.3,
+          "rewardToRisk": 2.31,
           "lastQuoteDate": "2026-12-24",
           "pctVsMa22": 0.026966386836054495,
           "pctVsMa50": 0.05289158799452019,
@@ -813,11 +813,11 @@
           "thesis": "Oilfield services typically follow through if crude stays bid long enough.",
           "price": 31.010000228881836,
           "annualizedVol": 0.3472014852338184,
-          "upsidePct": 0.27482354331472136,
+          "upsidePct": 0.2757326342238122,
           "downsidePct": 0.12360094712502927,
-          "targetPrice": 39.53227836997346,
+          "targetPrice": 39.560469279272446,
           "stopPrice": 27.17713483024467,
-          "rewardToRisk": 2.22,
+          "rewardToRisk": 2.23,
           "lastQuoteDate": "2026-12-24",
           "pctVsMa22": 0.018923171831320345,
           "pctVsMa50": -0.03147622574541705,
@@ -882,9 +882,9 @@
           "thesis": "Jet fuel inflation and route disruptions pressure airline margins.",
           "price": 108.29000091552734,
           "annualizedVol": 0.49656697179769205,
-          "upsidePct": 0.2932934677342506,
+          "upsidePct": 0.29420255864334144,
           "downsidePct": 0.13860776071589676,
-          "targetPrice": 76.52925102606716,
+          "targetPrice": 76.43080557068942,
           "stopPrice": 123.29983545035101,
           "rewardToRisk": 2.12,
           "lastQuoteDate": "2026-12-24",
@@ -951,9 +951,9 @@
           "thesis": "Cleanest direct-oil expression of Hormuz disruption without single-stock idiosyncratic risk.",
           "price": 136.02000427246094,
           "annualizedVol": 0.42955704711673653,
-          "upsidePct": 0.30741041726508006,
+          "upsidePct": 0.308319508174171,
           "downsidePct": 0.14120278220969573,
-          "targetPrice": 177.8339705422561,
+          "targetPrice": 177.95762509159474,
           "stopPrice": 116.81360123301475,
           "rewardToRisk": 2.18,
           "lastQuoteDate": "2026-12-24",
@@ -1020,11 +1020,11 @@
           "thesis": "Two-times geared WTI exposure for short-duration views with crisp invalidation.",
           "price": 46.2400016784668,
           "annualizedVol": 0.58399645188738,
-          "upsidePct": 0.30281691142855927,
+          "upsidePct": 0.3037260023376501,
           "downsidePct": 0.14634555871752256,
-          "targetPrice": 60.24225617119151,
+          "targetPrice": 60.28429253635375,
           "stopPrice": 39.47298279773239,
-          "rewardToRisk": 2.07,
+          "rewardToRisk": 2.08,
           "lastQuoteDate": "2026-12-24",
           "pctVsMa22": -0.027819416060726784,
           "pctVsMa50": -0.12851070816725266,
@@ -1089,11 +1089,11 @@
           "thesis": "Brent benchmark moves before WTI on shipping/insurance stress in the Gulf.",
           "price": 58.810001373291016,
           "annualizedVol": 0.43651089890871064,
-          "upsidePct": 0.30825580887303683,
+          "upsidePct": 0.3091648997821277,
           "downsidePct": 0.14188966289116062,
-          "targetPrice": 76.93852591643925,
+          "targetPrice": 76.99198955405133,
           "stopPrice": 50.46547010380606,
-          "rewardToRisk": 2.17,
+          "rewardToRisk": 2.18,
           "lastQuoteDate": "2026-12-24",
           "pctVsMa22": -0.000926597753403058,
           "pctVsMa50": -0.04700016055870766,
@@ -1152,8 +1152,8 @@
           "heat": 96
         },
         {
-          "t": "2026-12-25T14:47",
-          "heat": 93
+          "t": "2026-12-26T14:47",
+          "heat": 94
         }
       ]
     },
@@ -1230,7 +1230,7 @@
         },
         {
           "label": "Shipping disruption",
-          "value": 80
+          "value": 71
         },
         {
           "label": "Onshoring tailwind",
@@ -1240,30 +1240,30 @@
       "indicators": [
         {
           "label": "Semiconductor stress",
-          "value": 102.3,
+          "value": 102.1,
           "unit": "%",
-          "delta": 2.3,
+          "delta": 2.1,
           "tone": "up"
         },
         {
           "label": "Defense bid",
-          "value": 101.2,
+          "value": 101.1,
           "unit": "%",
-          "delta": 1.2,
+          "delta": 1.1,
           "tone": "up"
         },
         {
           "label": "Asia shipping risk",
-          "value": 40,
+          "value": 39.8,
           "unit": "pts",
-          "delta": 2,
+          "delta": 1.8,
           "tone": "up"
         },
         {
           "label": "Consumer hardware drawdown",
-          "value": 10.2,
+          "value": 10.1,
           "unit": "%",
-          "delta": 1.2,
+          "delta": 1.1,
           "tone": "up"
         }
       ],
@@ -1273,17 +1273,97 @@
         "Alternative foundry, packaging, and U.S.-based fab capacity can rerate on resilience demand before orders shift."
       ],
       "topPairTrade": "Long LMT / Short AAPL",
-      "refreshedAt": "2026-12-25T14:47:15.205Z",
+      "refreshedAt": "2026-12-26T14:47:34.268Z",
       "headlines": [
+        {
+          "title": "Chinese Coast Guard Announces New Exercises in Waters East of Taiwan - New Bloom Magazine",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZYzNsRnlEek1kc1RKOWk1cXNXN0NCQXI4R084RUJ3SHpCQlpDSzlTQTNTYU5YMWVvYnB1bDNuVTRYcS1hbEt0c0dVS09oeWFNa0FqTmFwTVlLaTJ4NUJ0S3Voa1RRazVIWnd0eThR?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZYzNsRnlEek1kc1RKOWk1cXNXN0NCQXI4R084RUJ3SHpCQlpDSzlTQTNTYU5YMWVvYnB1bDNuVTRYcS1hbEt0c0dVS09oeWFNa0FqTmFwTVlLaTJ4NUJ0S3Voa1RRazVIWnd0eThR?oc=5\" target=\"_blank\">Chinese Coast Guard Announces New Exercises in Waters East of Taiwan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New Bloom Magazine</font>",
+          "source": "New Bloom Magazine",
+          "sourceUrl": "https://newbloommag.net",
+          "publishedAt": "Sat, 26 Dec 2026 04:43:17 GMT",
+          "publishedMs": 1798260197000,
+          "relevance": 3
+        },
+        {
+          "title": "Keen Sword 27: China shadows biggest Japan–US military drills near Taiwan - DD News",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWxWOTV1N3FjWTl5bmpMcmpTM2huRXpBUURsbF80dnhIaGk1RWVncWpvWnJFT3YwM21iWEpxTnNaRFo3Y3U5T2NsOFRVcEM5RllFaEt1aG1EUzVRNmpsbk5fY3RTY0NILUc0NVViYnVxd3N3bHB6OXR0Y0t1a0RfaWc5YXNWendaaXo0TzVBY3kwa0Q3ZnZTdF8ydGVIdWc?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWxWOTV1N3FjWTl5bmpMcmpTM2huRXpBUURsbF80dnhIaGk1RWVncWpvWnJFT3YwM21iWEpxTnNaRFo3Y3U5T2NsOFRVcEM5RllFaEt1aG1EUzVRNmpsbk5fY3RTY0NILUc0NVViYnVxd3N3bHB6OXR0Y0t1a0RfaWc5YXNWendaaXo0TzVBY3kwa0Q3ZnZTdF8ydGVIdWc?oc=5\" target=\"_blank\">Keen Sword 27: China shadows biggest Japan–US military drills near Taiwan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DD News</font>",
+          "source": "DD News",
+          "sourceUrl": "https://ddnews.gov.in",
+          "publishedAt": "Sat, 26 Dec 2026 03:27:30 GMT",
+          "publishedMs": 1798255650000,
+          "relevance": 3
+        },
+        {
+          "title": "Taiwan detects 37 Chinese aircraft near island - New Age BD",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pVDRHd0hvZGU0RmNwQm4xUXBlS1M1THlZRkpuaUw0bDlQY2ViRHFkWVRpNzNxaVBFeUZncFJ3eEVDdG9XV2QwcHdOS3pBTlV6Q3JmT1RTRkp1NWtyMkhodjJYMmVVZExiTmEyN0ln?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5pVDRHd0hvZGU0RmNwQm4xUXBlS1M1THlZRkpuaUw0bDlQY2ViRHFkWVRpNzNxaVBFeUZncFJ3eEVDdG9XV2QwcHdOS3pBTlV6Q3JmT1RTRkp1NWtyMkhodjJYMmVVZExiTmEyN0ln?oc=5\" target=\"_blank\">Taiwan detects 37 Chinese aircraft near island</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New Age BD</font>",
+          "source": "New Age BD",
+          "sourceUrl": "https://www.newagebd.net",
+          "publishedAt": "Sat, 26 Dec 2026 01:20:46 GMT",
+          "publishedMs": 1798248046000,
+          "relevance": 3
+        },
+        {
+          "title": "Taiwan Tells Ships to Defy China's Maritime Control Orders - ClashReport",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGUxS2xwc0E2TXMyckVRV2xsVTg5RkpLSXhHQWZwdURDN0Q4b2lFMGRLR2hHWTZpMWFoWGFvYVFVNHhkbHMwcnZBLUt4ai1pTXNkRHRHSXZWdFNLeFhtM0NBbmxvWWhMVkdUUU5oQ24tOGJGSlF4WWFWYlY4VGlNMkNyczVNdkt1c2xHMS15YW1ad2MyMl8ydHc2aHNaWWRSY2ExVEE3c3JmXzVp?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGUxS2xwc0E2TXMyckVRV2xsVTg5RkpLSXhHQWZwdURDN0Q4b2lFMGRLR2hHWTZpMWFoWGFvYVFVNHhkbHMwcnZBLUt4ai1pTXNkRHRHSXZWdFNLeFhtM0NBbmxvWWhMVkdUUU5oQ24tOGJGSlF4WWFWYlY4VGlNMkNyczVNdkt1c2xHMS15YW1ad2MyMl8ydHc2aHNaWWRSY2ExVEE3c3JmXzVp?oc=5\" target=\"_blank\">Taiwan Tells Ships to Defy China's Maritime Control Orders</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ClashReport</font>",
+          "source": "ClashReport",
+          "sourceUrl": "https://clashreport.com",
+          "publishedAt": "Sat, 26 Dec 2026 01:08:00 GMT",
+          "publishedMs": 1798247280000,
+          "relevance": 3
+        },
+        {
+          "title": "Taiwan urges ships to disregard Beijing’s traffic control orders amid enforcement drills east of island - 联合早报",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHk2S3N5cjZORzV2TGZWUVNHZlhQUlZwLU1uQ05EVUkxSmQwakRyODYweGEwZGo5ZFphRU9ZNnpuNkFZQWl0X1F3N0FVT1RNOEM0WUdUek5BeEFKSEtINjJicnZkVmQ1dnJpTEJGdUFUaWxmQVJiVjl2THNzWlJCdzZFcUZTWEFSV1RLcnA4SDJ4SkZBNWZnNDVWcmNza0k2QWN2dVpiN2ItaWhnZWJiLS1fWjYtUzNrbkI2NDBWR2poa29BOWdVWmVzOU9vTkRQeUE?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHk2S3N5cjZORzV2TGZWUVNHZlhQUlZwLU1uQ05EVUkxSmQwakRyODYweGEwZGo5ZFphRU9ZNnpuNkFZQWl0X1F3N0FVT1RNOEM0WUdUek5BeEFKSEtINjJicnZkVmQ1dnJpTEJGdUFUaWxmQVJiVjl2THNzWlJCdzZFcUZTWEFSV1RLcnA4SDJ4SkZBNWZnNDVWcmNza0k2QWN2dVpiN2ItaWhnZWJiLS1fWjYtUzNrbkI2NDBWR2poa29BOWdVWmVzOU9vTkRQeUE?oc=5\" target=\"_blank\">Taiwan urges ships to disregard Beijing’s traffic control orders amid enforcement drills east of island</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+          "source": "联合早报",
+          "sourceUrl": "https://www.zaobao.com.sg",
+          "publishedAt": "Sat, 26 Dec 2026 00:30:31 GMT",
+          "publishedMs": 1798245031000,
+          "relevance": 3
+        },
+        {
+          "title": "Daily Chinese Government Ship Incursions Near Taiwan Surge 7-Fold; Defense Institute Analyzes Shift to Normalized Patrol Pressure - VOCO News",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ydjNxUXY3ZVBRdzVJUTdxSEIwRzNQN2FRMEhEaFY2aFZkTUZBU3VXZEwwWUw2RUt2U1BGY05tcGI3WXpON1JZeXNiYXJLYXpRR2RDU0VYUUZIWk9fNG1CX05NMlJkZ09fb05hVkNKdVBNX0c0NTJiUVJJYw?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1ydjNxUXY3ZVBRdzVJUTdxSEIwRzNQN2FRMEhEaFY2aFZkTUZBU3VXZEwwWUw2RUt2U1BGY05tcGI3WXpON1JZeXNiYXJLYXpRR2RDU0VYUUZIWk9fNG1CX05NMlJkZ09fb05hVkNKdVBNX0c0NTJiUVJJYw?oc=5\" target=\"_blank\">Daily Chinese Government Ship Incursions Near Taiwan Surge 7-Fold; Defense Institute Analyzes Shift to Normalized Patrol Pressure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VOCO News</font>",
+          "source": "VOCO News",
+          "sourceUrl": "https://news.vocofm.com",
+          "publishedAt": "Sat, 26 Dec 2026 00:18:59 GMT",
+          "publishedMs": 1798244339000,
+          "relevance": 3
+        },
         {
           "title": "Republic of China Army Deploys New U.S.-Supplied Abrams Tanks For First High Complexity Combined Arms Operations - Military Watch Magazine",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1dJaXBNUlplTXA2OVFXanA1dWlTX3lKRnNUeV9RNWppM250Nkl1OFRtZ1BrSGVPVXZJTm8zN1BuejBlazZtWm02X0FLbzIyUklNbkh3MVNfcjBpX1poVFVXb29iMjB4bmxkWm5ZYlVrT0k0UUtnQ3RaRkhTbjlNeTZ2eW1fWG1LTHBzUFdMYTNEQQ?oc=5",
           "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1dJaXBNUlplTXA2OVFXanA1dWlTX3lKRnNUeV9RNWppM250Nkl1OFRtZ1BrSGVPVXZJTm8zN1BuejBlazZtWm02X0FLbzIyUklNbkh3MVNfcjBpX1poVFVXb29iMjB4bmxkWm5ZYlVrT0k0UUtnQ3RaRkhTbjlNeTZ2eW1fWG1LTHBzUFdMYTNEQQ?oc=5\" target=\"_blank\">Republic of China Army Deploys New U.S.-Supplied Abrams Tanks For First High Complexity Combined Arms Operations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Military Watch Magazine</font>",
           "source": "Military Watch Magazine",
           "sourceUrl": "https://militarywatchmagazine.com",
-          "publishedAt": "Fri, 25 Dec 2026 10:42:00 GMT",
-          "publishedMs": 1798195320000,
+          "publishedAt": "Fri, 25 Dec 2026 21:21:00 GMT",
+          "publishedMs": 1798233660000,
           "relevance": 1
+        },
+        {
+          "title": "Taiwan’s president vows to defend sovereignty after China drills - New Age BD",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHc3ZyT2Q3UjJjOWFBNUk0REd4RjVhcW9CWUdyZ1Y4SmdDclJQNTNYWXdTNFp5WTUxOV9HdVAxdjg3bDRreXNPUUZnQjQ5S3RialY4S0pQV0VJZTg2UW5LTXlEMXlSLXZUNlhyQXViRGpyb1JYWGlhSlFR?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBHc3ZyT2Q3UjJjOWFBNUk0REd4RjVhcW9CWUdyZ1Y4SmdDclJQNTNYWXdTNFp5WTUxOV9HdVAxdjg3bDRreXNPUUZnQjQ5S3RialY4S0pQV0VJZTg2UW5LTXlEMXlSLXZUNlhyQXViRGpyb1JYWGlhSlFR?oc=5\" target=\"_blank\">Taiwan’s president vows to defend sovereignty after China drills</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New Age BD</font>",
+          "source": "New Age BD",
+          "sourceUrl": "https://www.newagebd.net",
+          "publishedAt": "Fri, 25 Dec 2026 12:57:12 GMT",
+          "publishedMs": 1798203432000,
+          "relevance": 3
+        },
+        {
+          "title": "US Taiwan policy will be watched closely during Trump's China visit - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdDhSS1hDWERtcmJTeHZKNXY2MGpZUUdjeWZ6Y05wb0hISXFjM2J2dzR3Ykt4b2tTVVFwczN2MzF6dk5pLTlnVkZZVjB0NFdvM1BBM3E1U0c1eUFCZmg2YU9VczR2TE1FbDNQZlJaX0U4ckx4QzMybjZRU2lQTGRNdTFMRmVlbThRVmtucExfLUJMZEkyVm5XbzA1MHNCSFAz0gGmAUFVX3lxTE9RdXNzT01UczhmQV9Ua0NJUTVqaXQ2V2RHUDN4bmQ3S1B1cDduV2J1NkV0ZFlJSzhTRWlHM1RMaUEyWTdRUnh2clBIekY2bFFnRjB4YUhKek10MS1BaGtPd0dleW1qZzBTTkJwRHNnTncyR2wxNHJyWVJxM3dwVnNQMEFQWEhka0xXVGVUbnFyd0VxdFJYRF9MdDc1MlViYjZqaHM5eXc?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOdDhSS1hDWERtcmJTeHZKNXY2MGpZUUdjeWZ6Y05wb0hISXFjM2J2dzR3Ykt4b2tTVVFwczN2MzF6dk5pLTlnVkZZVjB0NFdvM1BBM3E1U0c1eUFCZmg2YU9VczR2TE1FbDNQZlJaX0U4ckx4QzMybjZRU2lQTGRNdTFMRmVlbThRVmtucExfLUJMZEkyVm5XbzA1MHNCSFAz0gGmAUFVX3lxTE9RdXNzT01UczhmQV9Ua0NJUTVqaXQ2V2RHUDN4bmQ3S1B1cDduV2J1NkV0ZFlJSzhTRWlHM1RMaUEyWTdRUnh2clBIekY2bFFnRjB4YUhKek10MS1BaGtPd0dleW1qZzBTTkJwRHNnTncyR2wxNHJyWVJxM3dwVnNQMEFQWEhka0xXVGVUbnFyd0VxdFJYRF9MdDc1MlViYjZqaHM5eXc?oc=5\" target=\"_blank\">US Taiwan policy will be watched closely during Trump's China visit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "sourceUrl": "https://abcnews.com",
+          "publishedAt": "Fri, 25 Dec 2026 09:27:31 GMT",
+          "publishedMs": 1798190851000,
+          "relevance": 3
         },
         {
           "title": "Taiwan tells ships to defy Chinese traffic control orders as Beijing launches enforcement operation east of island - Goa Chronicle",
@@ -1293,86 +1373,6 @@
           "sourceUrl": "https://goachronicle.com",
           "publishedAt": "Fri, 25 Dec 2026 04:32:41 GMT",
           "publishedMs": 1798173161000,
-          "relevance": 3
-        },
-        {
-          "title": "Taiwan condemns China maritime drills, urges ships to disregard orders - The Straits Times",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONmtxWUxHYVczWXBVelRCSGhidTNjTnhYR1Q0VTNHS0g3RGU3TlF3eTN3RnU0V1VaalRwNTlDcFNYQ1NUd2Q4UHdROUNxVkpXaG5ZQTBWRzJYY0sxZlRoWGJ1Ny1FUDk4aTRLME9aTHhCenAzd0QyWE5iU1lWeUhFMWI1N3g5OFZ4NENKTDZRaVZ0aTRqaThqN05ndmVUNGVjSGlYS0ZLM3ZCazJQaHZxWFR6TQ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxONmtxWUxHYVczWXBVelRCSGhidTNjTnhYR1Q0VTNHS0g3RGU3TlF3eTN3RnU0V1VaalRwNTlDcFNYQ1NUd2Q4UHdROUNxVkpXaG5ZQTBWRzJYY0sxZlRoWGJ1Ny1FUDk4aTRLME9aTHhCenAzd0QyWE5iU1lWeUhFMWI1N3g5OFZ4NENKTDZRaVZ0aTRqaThqN05ndmVUNGVjSGlYS0ZLM3ZCazJQaHZxWFR6TQ?oc=5\" target=\"_blank\">Taiwan condemns China maritime drills, urges ships to disregard orders</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Straits Times</font>",
-          "source": "The Straits Times",
-          "sourceUrl": "https://www.straitstimes.com",
-          "publishedAt": "Fri, 25 Dec 2026 02:19:00 GMT",
-          "publishedMs": 1798165140000,
-          "relevance": 4
-        },
-        {
-          "title": "Taiwan detects 7 PLA aircraft sorties, 8 Chinese naval vessels around its territory - ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWXRxQWFoMzFfNG9SdDNxdkNzSkVmdGF2OFR6MG5DVmxPeDQzWWVsQmpjcjFVY0pCUHU5ZFh5NDNINDRQYXY3SGJhdGtJRHhiakxXQUJQZ0paNWR5bEtRckpYYUVsckNqSnRqV3MwajJVUzBxNUdMX1ZuTEdLRjJZX0NhY2RpSUx2ajhOdjZybVhFc0dqME1Ra0lDYVYzZmhoeHVFZTVnTGgzZ3hlM19aWWlEOTd2bzRFcGFVaS10YWJ3MEh1UnpuTm5FSS1YdVkycUE?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWXRxQWFoMzFfNG9SdDNxdkNzSkVmdGF2OFR6MG5DVmxPeDQzWWVsQmpjcjFVY0pCUHU5ZFh5NDNINDRQYXY3SGJhdGtJRHhiakxXQUJQZ0paNWR5bEtRckpYYUVsckNqSnRqV3MwajJVUzBxNUdMX1ZuTEdLRjJZX0NhY2RpSUx2ajhOdjZybVhFc0dqME1Ra0lDYVYzZmhoeHVFZTVnTGgzZ3hlM19aWWlEOTd2bzRFcGFVaS10YWJ3MEh1UnpuTm5FSS1YdVkycUE?oc=5\" target=\"_blank\">Taiwan detects 7 PLA aircraft sorties, 8 Chinese naval vessels around its territory</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ANI News</font>",
-          "source": "ANI News",
-          "sourceUrl": "https://www.aninews.in",
-          "publishedAt": "Fri, 25 Dec 2026 01:26:00 GMT",
-          "publishedMs": 1798161960000,
-          "relevance": 3
-        },
-        {
-          "title": "China Launches Maritime Operations East of Taiwan Amid Japan-Philippines Boundary Talks - اسلام تايمز",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVRHeEZnbkI5akU1VEtNajZWaXNWM0tFOU51UFJ1Zm5xVnFTU2pWUXVJZ1pMRlFlbnR3clZHRV9tQ24zZ052cHpyMkJnOUh0ZjBSeFlTZ1pKbkZaSmFuN2VyT2lSUnNCRTgtYjcxZ3dmYjFaeFFzMVdLT0s2M200Nk5TYzMwcjE4dW1pYWFyeG1qN09CZ0t2dkZDQ2ctbll5SG9iczQ1OTQ4T1c5LTV1VFBrRk91NnVlTG9WeWk5b05qOXZrZTY4MURB?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVRHeEZnbkI5akU1VEtNajZWaXNWM0tFOU51UFJ1Zm5xVnFTU2pWUXVJZ1pMRlFlbnR3clZHRV9tQ24zZ052cHpyMkJnOUh0ZjBSeFlTZ1pKbkZaSmFuN2VyT2lSUnNCRTgtYjcxZ3dmYjFaeFFzMVdLT0s2M200Nk5TYzMwcjE4dW1pYWFyeG1qN09CZ0t2dkZDQ2ctbll5SG9iczQ1OTQ4T1c5LTV1VFBrRk91NnVlTG9WeWk5b05qOXZrZTY4MURB?oc=5\" target=\"_blank\">China Launches Maritime Operations East of Taiwan Amid Japan-Philippines Boundary Talks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اسلام تايمز</font>",
-          "source": "اسلام تايمز",
-          "sourceUrl": "https://www.islamtimes.com",
-          "publishedAt": "Thu, 24 Dec 2026 23:21:11 GMT",
-          "publishedMs": 1798154471000,
-          "relevance": 3
-        },
-        {
-          "title": "Keen Sword 27: China shadows biggest Japan–US military drills near Taiwan - DD News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWxWOTV1N3FjWTl5bmpMcmpTM2huRXpBUURsbF80dnhIaGk1RWVncWpvWnJFT3YwM21iWEpxTnNaRFo3Y3U5T2NsOFRVcEM5RllFaEt1aG1EUzVRNmpsbk5fY3RTY0NILUc0NVViYnVxd3N3bHB6OXR0Y0t1a0RfaWc5YXNWendaaXo0TzVBY3kwa0Q3ZnZTdF8ydGVIdWc?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWxWOTV1N3FjWTl5bmpMcmpTM2huRXpBUURsbF80dnhIaGk1RWVncWpvWnJFT3YwM21iWEpxTnNaRFo3Y3U5T2NsOFRVcEM5RllFaEt1aG1EUzVRNmpsbk5fY3RTY0NILUc0NVViYnVxd3N3bHB6OXR0Y0t1a0RfaWc5YXNWendaaXo0TzVBY3kwa0Q3ZnZTdF8ydGVIdWc?oc=5\" target=\"_blank\">Keen Sword 27: China shadows biggest Japan–US military drills near Taiwan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DD News</font>",
-          "source": "DD News",
-          "sourceUrl": "https://ddnews.gov.in",
-          "publishedAt": "Thu, 24 Dec 2026 19:07:34 GMT",
-          "publishedMs": 1798139254000,
-          "relevance": 3
-        },
-        {
-          "title": "China has no rights over waters east of Taiwan: CGA - Taipei Times",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yYWFKLUJPSm1sU05wMXBPUzlrNmdtVFZLRVVHVHcxeUhBRktPZWIxSUN1NUE1Sy1iZXhNTDFNS3Q0ajdJbkRZSndHczhfRGlXZWM0ckR1XzlWTmcwcGI0Mjl4Vi1FR1BrVEVxbGhfMVpqZmdxMVhsQg?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9yYWFKLUJPSm1sU05wMXBPUzlrNmdtVFZLRVVHVHcxeUhBRktPZWIxSUN1NUE1Sy1iZXhNTDFNS3Q0ajdJbkRZSndHczhfRGlXZWM0ckR1XzlWTmcwcGI0Mjl4Vi1FR1BrVEVxbGhfMVpqZmdxMVhsQg?oc=5\" target=\"_blank\">China has no rights over waters east of Taiwan: CGA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Taipei Times</font>",
-          "source": "Taipei Times",
-          "sourceUrl": "https://www.taipeitimes.com",
-          "publishedAt": "Thu, 24 Dec 2026 16:00:00 GMT",
-          "publishedMs": 1798128000000,
-          "relevance": 3
-        },
-        {
-          "title": "Lai calls for ‘peace through strength’ - Taipei Times",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTSTNfSWVwYkhuTjgyWUpUU1JmVnFEMmVKS3Jycmg3dFFPd19QeDVrZWJnaXBjb3pVZkpYNjROV2hBZ1k3ekhIVzNsR0VzemFjWFlfemRGTzhLVXdOOUR5WHpvb3JacGQ4UUxEUjZuQUJWUUlsYWVHSQ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBTSTNfSWVwYkhuTjgyWUpUU1JmVnFEMmVKS3Jycmg3dFFPd19QeDVrZWJnaXBjb3pVZkpYNjROV2hBZ1k3ekhIVzNsR0VzemFjWFlfemRGTzhLVXdOOUR5WHpvb3JacGQ4UUxEUjZuQUJWUUlsYWVHSQ?oc=5\" target=\"_blank\">Lai calls for ‘peace through strength’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Taipei Times</font>",
-          "source": "Taipei Times",
-          "sourceUrl": "https://www.taipeitimes.com",
-          "publishedAt": "Thu, 24 Dec 2026 16:00:00 GMT",
-          "publishedMs": 1798128000000,
-          "relevance": 1
-        },
-        {
-          "title": "China’s second maritime operation east of Taiwan island adds a rescue drill; expert sees potential for regular patrols - Global Times",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wUWhFTnpWT1JxUFV4ZDN3aUo1YzlQampVNGF6SzRvTG5fT3YtaWs3cFNWZHkzOGp6cTJiZFhaeG9SSnBObUxHSFQxNUxFOHRMYm5KWFBjODZiSEJocHpYN2R3?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wUWhFTnpWT1JxUFV4ZDN3aUo1YzlQampVNGF6SzRvTG5fT3YtaWs3cFNWZHkzOGp6cTJiZFhaeG9SSnBObUxHSFQxNUxFOHRMYm5KWFBjODZiSEJocHpYN2R3?oc=5\" target=\"_blank\">China’s second maritime operation east of Taiwan island adds a rescue drill; expert sees potential for regular patrols</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global Times</font>",
-          "source": "Global Times",
-          "sourceUrl": "https://www.globaltimes.cn",
-          "publishedAt": "Thu, 24 Dec 2026 14:18:00 GMT",
-          "publishedMs": 1798121880000,
-          "relevance": 3
-        },
-        {
-          "title": "China has an anaconda strategy for unifying with Taiwan - The Economist",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZG9XZUhlWjVielJWaDk0YVlBNzFRTFF5bzNKbzVTR3BRX3hJMDloTmlEVUxMUngzUFRjMEpQVkxFdGtpc2txUkkyeEtmbjdvRG1qd2toNlJsMkhfQVhILTlza3p3Ulh2Qk5IX0hrWWJkdHozMi1ydzNBTng4cVRXMUJUY3ExUXZJM3N0YkZuaXJ5aFdjckpmOElfc1BZS0U?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQZG9XZUhlWjVielJWaDk0YVlBNzFRTFF5bzNKbzVTR3BRX3hJMDloTmlEVUxMUngzUFRjMEpQVkxFdGtpc2txUkkyeEtmbjdvRG1qd2toNlJsMkhfQVhILTlza3p3Ulh2Qk5IX0hrWWJkdHozMi1ydzNBTng4cVRXMUJUY3ExUXZJM3N0YkZuaXJ5aFdjckpmOElfc1BZS0U?oc=5\" target=\"_blank\">China has an anaconda strategy for unifying with Taiwan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Economist</font>",
-          "source": "The Economist",
-          "sourceUrl": "https://www.economist.com",
-          "publishedAt": "Thu, 24 Dec 2026 13:10:53 GMT",
-          "publishedMs": 1798117853000,
           "relevance": 3
         }
       ],
@@ -2281,7 +2281,7 @@
           "heat": 96
         },
         {
-          "t": "2026-12-25T14:47",
+          "t": "2026-12-26T14:47",
           "heat": 71
         }
       ]
@@ -2416,107 +2416,107 @@
         "Travel weakness often shows up through bookings and sentiment before official traffic data."
       ],
       "topPairTrade": "Long RTX / Short UAL",
-      "refreshedAt": "2026-12-25T14:47:17.706Z",
+      "refreshedAt": "2026-12-26T14:47:34.274Z",
       "headlines": [
-        {
-          "title": "Nato vows to strengthen defences after ‘Russian missile’ shot down in Finland - The Times",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa09QejhvenlGbjhYVFc0bXVQYTF3dUstanBsek9MWUFONFE4c1piT1lYRE9DUVpPdjJiOHFiNHJtZ2RSU2ZpcGpXNlpHUDhaYUwwNks0bVlTSlh1aGt2VVlzOUI4dnZvQ3dfTGZRWDVDckdkTlY0QlFOc2JzWjlmTmRQVUJoTktFQnE0TlBBcw?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPa09QejhvenlGbjhYVFc0bXVQYTF3dUstanBsek9MWUFONFE4c1piT1lYRE9DUVpPdjJiOHFiNHJtZ2RSU2ZpcGpXNlpHUDhaYUwwNks0bVlTSlh1aGt2VVlzOUI4dnZvQ3dfTGZRWDVDckdkTlY0QlFOc2JzWjlmTmRQVUJoTktFQnE0TlBBcw?oc=5\" target=\"_blank\">Nato vows to strengthen defences after ‘Russian missile’ shot down in Finland</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times</font>",
-          "source": "The Times",
-          "sourceUrl": "https://www.thetimes.com",
-          "publishedAt": "Fri, 25 Dec 2026 14:35:00 GMT",
-          "publishedMs": 1798209300000,
-          "relevance": 4
-        },
-        {
-          "title": "Finland says downed unmanned object likely Russian missile - Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWRod2NOakRQUHFMLV9SV2Fub1pFTWROSDZwbDhDeE1JWjIxdXI5UExIR09ZNVJuSGlqNUZETUFxSFlhS3Y4Q0JORmh2bWJzbGhBQjY0c2x1bC1rMUxSeXFUZjVSUnFUT3ZERDY1TkI2TXNQUE1qVmhpekNlSTJzbHlyZ2pZWDV1NndfbHZCS1lkWnU0S25BajJ3?oc=5",
-          "description": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWRod2NOakRQUHFMLV9SV2Fub1pFTWROSDZwbDhDeE1JWjIxdXI5UExIR09ZNVJuSGlqNUZETUFxSFlhS3Y4Q0JORmh2bWJzbGhBQjY0c2x1bC1rMUxSeXFUZjVSUnFUT3ZERDY1TkI2TXNQUE1qVmhpekNlSTJzbHlyZ2pZWDV1NndfbHZCS1lkWnU0S25BajJ3?oc=5\" target=\"_blank\">Finland says downed unmanned object likely Russian missile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font></li><li><a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3dIZk5VZHI5d3lTZE55a1M5N2dtaF9VM2h5SXBHN2xyRk0tS1Mzb0Fqb0RPc0lqNldXaGRxTlNBOFBIV19KbFpOelZrOTRZMTR5RlRjcWNGc1VFVUljWGpieVB2RmE3OGRHUk16bzZrSWtna09CM09VWHdmZjRGeXE1VnBuU3I4dDJIbmN1RU96NC15RnY2NTgtQWpfSGZlNFJ4TjRwV3dGUy0yS2YxbzJGYnE1WFE?oc=5\" target=\"_blank\">Finnish fighter jets shoot down suspected drone or missile in country’s airspace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtMHJoZVM5NFhORzdGdnNqUWtkbFJvSEpEclhWN1B3dXJhMlhENmx1WVVtSkpZbFNDVlZtcVMzZ3lGTUVBSG1BOUNhREhXQVFGd1M4OXln?oc=5\" target=\"_blank\">Finland shoots down suspected Russian cruise missile in rare NATO incident</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ynetnews</font></li></ol>",
-          "source": "Euronews.com",
-          "sourceUrl": "https://www.euronews.com",
-          "publishedAt": "Fri, 25 Dec 2026 14:31:05 GMT",
-          "publishedMs": 1798209065000,
-          "relevance": 3
-        },
-        {
-          "title": "EU and NATO rally behind Finland after it shot down Russian missile in its airspace - Politico",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSE53djZaZlJjMUNyNno3M2ZISFdKUndIZGtYZHhWZjRLMURwWW5qaVlDQTFDbXVrdWx6TDZiYzc4bW5nNDhIVFZFU2RsYmEtaTNoNU5yOWQ5ZDhFVHFESGNvTzlFdi1MbndFR0FnbVYxZUJJVlZmcnNPQ2Z6ZlZaUy1iOTAxcjFqUEstbko2YzRMSTFHSE9HMUZKZEVXMEFVLW95YTdKWjFMNTlrMHlJM2tlZ1VzblNlR3JtOEFaREwzVjN0TFJYZTVn?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOSE53djZaZlJjMUNyNno3M2ZISFdKUndIZGtYZHhWZjRLMURwWW5qaVlDQTFDbXVrdWx6TDZiYzc4bW5nNDhIVFZFU2RsYmEtaTNoNU5yOWQ5ZDhFVHFESGNvTzlFdi1MbndFR0FnbVYxZUJJVlZmcnNPQ2Z6ZlZaUy1iOTAxcjFqUEstbko2YzRMSTFHSE9HMUZKZEVXMEFVLW95YTdKWjFMNTlrMHlJM2tlZ1VzblNlR3JtOEFaREwzVjN0TFJYZTVn?oc=5\" target=\"_blank\">EU and NATO rally behind Finland after it shot down Russian missile in its airspace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font>",
-          "source": "Politico",
-          "sourceUrl": "https://www.politico.com",
-          "publishedAt": "Fri, 25 Dec 2026 14:31:00 GMT",
-          "publishedMs": 1798209060000,
-          "relevance": 4
-        },
-        {
-          "title": "Ukraine is ready to help Finland strengthen its air defenses after the incident involving a Russian missile – Sybiha - Українські Національні Новини (УНН)",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRXc1T3NFZWlFUzRwckNxTjNxSlZobDYtT2lLV1J2UHdLcW45c0RXWjl6M0ZzaWNnZURGZVh2ZnNFX2JkTHdHeThCOXZScURvclJwT1d5RmE5NThWa3oxb2RPdk5HeWlCcHBXMFhlZld2c1Z1NC1YM2hKRG54TWxvOXNDOVNTNW5KRm1qdC1mSWNPcU9BeVRXQUE2ZEZqNWNTREU2dWcyU3NCWlpXYS14VHU4RnN2NlVJbHFVTVVBaWUzREpGdWtjeFQzN0Joc24zV0FN0gHSAUFVX3lxTE1BYS1EaXEwdjRISlJ2eWhqMGhfNi10UDFNakFoaGdfak9RRnhCU3VDQXhDVjJ5VDFTa0FVN3o5TXdPTmlXSHpVZ0hZb0pETVNSNTlzSEZ3QnNTSHRnNjhTYUpWVktmelF2ZWxtTi1SdVctOHM2bGt6bEF1ZVN3TTA2bzAwNks1ZXAtTnkwd2NLXzMxQkZoamFKMS0ta0ttelZLdVhOTGM2cll0dXA1dUNwWmxzbG1PQTBkVzdPRnVGZTlfTmVDQXE4TW1VbXBNaGJ6UQ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRXc1T3NFZWlFUzRwckNxTjNxSlZobDYtT2lLV1J2UHdLcW45c0RXWjl6M0ZzaWNnZURGZVh2ZnNFX2JkTHdHeThCOXZScURvclJwT1d5RmE5NThWa3oxb2RPdk5HeWlCcHBXMFhlZld2c1Z1NC1YM2hKRG54TWxvOXNDOVNTNW5KRm1qdC1mSWNPcU9BeVRXQUE2ZEZqNWNTREU2dWcyU3NCWlpXYS14VHU4RnN2NlVJbHFVTVVBaWUzREpGdWtjeFQzN0Joc24zV0FN0gHSAUFVX3lxTE1BYS1EaXEwdjRISlJ2eWhqMGhfNi10UDFNakFoaGdfak9RRnhCU3VDQXhDVjJ5VDFTa0FVN3o5TXdPTmlXSHpVZ0hZb0pETVNSNTlzSEZ3QnNTSHRnNjhTYUpWVktmelF2ZWxtTi1SdVctOHM2bGt6bEF1ZVN3TTA2bzAwNks1ZXAtTnkwd2NLXzMxQkZoamFKMS0ta0ttelZLdVhOTGM2cll0dXA1dUNwWmxzbG1PQTBkVzdPRnVGZTlfTmVDQXE4TW1VbXBNaGJ6UQ?oc=5\" target=\"_blank\">Ukraine is ready to help Finland strengthen its air defenses after the incident involving a Russian missile – Sybiha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Українські Національні Новини (УНН)</font>",
-          "source": "Українські Національні Новини (УНН)",
-          "sourceUrl": "https://unn.ua",
-          "publishedAt": "Fri, 25 Dec 2026 14:15:55 GMT",
-          "publishedMs": 1798208155000,
-          "relevance": 3
-        },
         {
           "title": "Finland air force halts first Russian attack in 82 years - EU Perspectives",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
           "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5\" target=\"_blank\">Finland air force halts first Russian attack in 82 years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EU Perspectives</font>",
           "source": "EU Perspectives",
           "sourceUrl": "https://euperspectives.eu",
-          "publishedAt": "Fri, 25 Dec 2026 14:09:58 GMT",
-          "publishedMs": 1798207798000,
+          "publishedAt": "Sat, 26 Dec 2026 14:30:47 GMT",
+          "publishedMs": 1798295447000,
           "relevance": 2
         },
         {
-          "title": "Finland says object it shot down was likely to have been a Russian cruise missile - Reuters",
+          "title": "Can Ukraine and EU endure another year of Russia's war? - DW.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUEzZjBMTnFHeGZ4Sk5JMlh0VnAtdzFiUTBFMFY3d1JaSU1EV21RZTVIRmVQVFZZa1p4UkZtZTFPRW9PS3c2WXdtUVlYekZjWmJpZTlvbXdyZXBxY09qQVgyOXdBU2dhdVRlVzlIOTk1N0ZodFUxWjBPX3phWE5oSW9INlZGazBVcXltRzE0NWQ2U3hU?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUEzZjBMTnFHeGZ4Sk5JMlh0VnAtdzFiUTBFMFY3d1JaSU1EV21RZTVIRmVQVFZZa1p4UkZtZTFPRW9PS3c2WXdtUVlYekZjWmJpZTlvbXdyZXBxY09qQVgyOXdBU2dhdVRlVzlIOTk1N0ZodFUxWjBPX3phWE5oSW9INlZGazBVcXltRzE0NWQ2U3hU?oc=5\" target=\"_blank\">Can Ukraine and EU endure another year of Russia's war?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DW.com</font>",
+          "source": "DW.com",
+          "sourceUrl": "https://www.dw.com",
+          "publishedAt": "Sat, 26 Dec 2026 14:21:04 GMT",
+          "publishedMs": 1798294864000,
+          "relevance": 2
+        },
+        {
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5\" target=\"_blank\">Finland says object it shot down was likely to have been a Russian cruise missile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5\" target=\"_blank\">Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "source": "Reuters",
           "sourceUrl": "https://www.reuters.com",
-          "publishedAt": "Fri, 25 Dec 2026 13:56:40 GMT",
-          "publishedMs": 1798207000000,
+          "publishedAt": "Sat, 26 Dec 2026 13:31:27 GMT",
+          "publishedMs": 1798291887000,
           "relevance": 3
         },
         {
-          "title": "In Finland, on December 23, a Russian Kh-101 was shot down – Stubb - LIGA.net",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDh0eTBLcHdWVE9IUGJnUHdUZ0lxZEdOX0pRQXA5U3IzaXFTeTdNeFJ2ZUNJNHZmOE5uSC1wbzNuUXJueEJNcjlhMnVVNEpIRmdvRHpuSFNaYlJwUzNTX1VoZUEwLV96TjJSYVc0Y0FHQTQ3Vm1HNEkwRHNHY1ZkTnNuZW14WDA4a1VhQm5HM3RFdlNxejdpVW92SldYNUlYRk4w0gGoAUFVX3lxTE9BQTQyZHYwZlJwT2NuUm4xUUhGSi1GRWd2bjVwZl9uVVh4UjU1dkw3YzZoLWczbHJhZkxIY1RmRHE4NDVnenpBX21zUmZDZE1wclZqS2djQXBJUXlkRDJyU2pXaWlubW9iNElVTHpVVi1LTTlyazJOOEs2aV9PSk83eHZzZzhEY2lEbWdKalpHTmk0M1ljVXRpS2NyTHdzWWxHbWlkSmhlNw?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDh0eTBLcHdWVE9IUGJnUHdUZ0lxZEdOX0pRQXA5U3IzaXFTeTdNeFJ2ZUNJNHZmOE5uSC1wbzNuUXJueEJNcjlhMnVVNEpIRmdvRHpuSFNaYlJwUzNTX1VoZUEwLV96TjJSYVc0Y0FHQTQ3Vm1HNEkwRHNHY1ZkTnNuZW14WDA4a1VhQm5HM3RFdlNxejdpVW92SldYNUlYRk4w0gGoAUFVX3lxTE9BQTQyZHYwZlJwT2NuUm4xUUhGSi1GRWd2bjVwZl9uVVh4UjU1dkw3YzZoLWczbHJhZkxIY1RmRHE4NDVnenpBX21zUmZDZE1wclZqS2djQXBJUXlkRDJyU2pXaWlubW9iNElVTHpVVi1LTTlyazJOOEs2aV9PSk83eHZzZzhEY2lEbWdKalpHTmk0M1ljVXRpS2NyTHdzWWxHbWlkSmhlNw?oc=5\" target=\"_blank\">In Finland, on December 23, a Russian Kh-101 was shot down – Stubb</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIGA.net</font>",
-          "source": "LIGA.net",
-          "sourceUrl": "https://news.liga.net",
-          "publishedAt": "Fri, 25 Dec 2026 12:56:00 GMT",
-          "publishedMs": 1798203360000,
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5\" target=\"_blank\">Finland accuses Russia of new airspace violation, days after shooting down suspected missile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+          "source": "BBC",
+          "sourceUrl": "https://www.bbc.com",
+          "publishedAt": "Sat, 26 Dec 2026 13:21:31 GMT",
+          "publishedMs": 1798291291000,
+          "relevance": 3
+        },
+        {
+          "title": "US pledges to help Ukraine obtain more Patriot air defense missiles - VOV5.VN",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFhxNzFTRmdBZTVOYlA5QWl0dkZ1NWxRNXRySW5YX192TXl4X0JZZFJfa0V4ckZtM0I1YTJxQWdoVWJHYzFnYW1TR1NTU0V5R3UzTkRQN01PcEdOYmdlVEtuUmNXdjNwaWpidG9SY0xMdlRhQzYzUFYxMm5JRUNlc0FyLThfV2lnUkVCRnVZazJJdTJJakNCM1h4ZlVSTU5tdjJVMWhhZDg?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFhxNzFTRmdBZTVOYlA5QWl0dkZ1NWxRNXRySW5YX192TXl4X0JZZFJfa0V4ckZtM0I1YTJxQWdoVWJHYzFnYW1TR1NTU0V5R3UzTkRQN01PcEdOYmdlVEtuUmNXdjNwaWpidG9SY0xMdlRhQzYzUFYxMm5JRUNlc0FyLThfV2lnUkVCRnVZazJJdTJJakNCM1h4ZlVSTU5tdjJVMWhhZDg?oc=5\" target=\"_blank\">US pledges to help Ukraine obtain more Patriot air defense missiles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VOV5.VN</font>",
+          "source": "VOV5.VN",
+          "sourceUrl": "https://vovworld.vn",
+          "publishedAt": "Sat, 26 Dec 2026 09:16:00 GMT",
+          "publishedMs": 1798276560000,
           "relevance": 2
         },
         {
-          "title": "Finland says it shot down a Russian cruise missile that violated its airspace - CNN",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI?oc=5\" target=\"_blank\">Finland says it shot down a Russian cruise missile that violated its airspace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
-          "source": "CNN",
-          "sourceUrl": "https://www.cnn.com",
-          "publishedAt": "Fri, 25 Dec 2026 12:53:34 GMT",
-          "publishedMs": 1798203214000,
+          "title": "Ukraine war: latest news. The drone shot down in Finland was Russian. The truce between Moscow and Kyiv has ended - Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWUpwYm1MdlgwOHpLQkVLWVVEYkRUNHlXWnZCOWkzNEFYQWFBWTR1WFpyT0l0QnVqVGJERTd4dFhiUVcxMVFUMmJYU19HUjdneHo4d3lQRk5SSEdja05TWnF2ZmhsVGV3NHVhVk1xWm13NnFpTjdFQWxNZDJrc3VqZEJjRDRydWExdEJqUFNWbEtsSlhySmZHQXJETVVFUGFKZWE5cFNZVk5SaVI4dE11U3p5Rk8zZFNCS2FEOGN4b1pPSUlUb2tpdkJocnJ1X09kYVQzUHVib3FFZjcyeXZLTGx5bExpYUszTnM5VzdOMFhnbE00Mnc?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWUpwYm1MdlgwOHpLQkVLWVVEYkRUNHlXWnZCOWkzNEFYQWFBWTR1WFpyT0l0QnVqVGJERTd4dFhiUVcxMVFUMmJYU19HUjdneHo4d3lQRk5SSEdja05TWnF2ZmhsVGV3NHVhVk1xWm13NnFpTjdFQWxNZDJrc3VqZEJjRDRydWExdEJqUFNWbEtsSlhySmZHQXJETVVFUGFKZWE5cFNZVk5SaVI4dE11U3p5Rk8zZFNCS2FEOGN4b1pPSUlUb2tpdkJocnJ1X09kYVQzUHVib3FFZjcyeXZLTGx5bExpYUszTnM5VzdOMFhnbE00Mnc?oc=5\" target=\"_blank\">Ukraine war: latest news. The drone shot down in Finland was Russian. The truce between Moscow and Kyiv has ended</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Il Sole 24 ORE</font>",
+          "source": "Il Sole 24 ORE",
+          "sourceUrl": "https://en.ilsole24ore.com",
+          "publishedAt": "Sat, 26 Dec 2026 05:46:26 GMT",
+          "publishedMs": 1798263986000,
+          "relevance": 2
+        },
+        {
+          "title": "NATO Vows Eastern Flank Boost After Russian Missile Over Finland - ClashReport",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOWtIMVlNZk80dVM4NTl3OUhLbVVZeG9JQ0lwZWdRNjB5YUFLbUU5VjZGdUhhNktmWnR5SXgxQUVteVJMZFNQVkIzT01uTW44MXR0SnBmTGswYVJuX1dIbklpa1lGeER6VU4wRUo1Sl9jMlJGbzl6WkIyWmRDNjE0UjlETmp2dl84LWpOTS1zNkNRbUlHQU42blJtZlh5S0JzVDJMY3A3cVpNYU9PRzdvTnBpbGpPUnhYWG9BenNtRzdBbjQ?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOWtIMVlNZk80dVM4NTl3OUhLbVVZeG9JQ0lwZWdRNjB5YUFLbUU5VjZGdUhhNktmWnR5SXgxQUVteVJMZFNQVkIzT01uTW44MXR0SnBmTGswYVJuX1dIbklpa1lGeER6VU4wRUo1Sl9jMlJGbzl6WkIyWmRDNjE0UjlETmp2dl84LWpOTS1zNkNRbUlHQU42blJtZlh5S0JzVDJMY3A3cVpNYU9PRzdvTnBpbGpPUnhYWG9BenNtRzdBbjQ?oc=5\" target=\"_blank\">NATO Vows Eastern Flank Boost After Russian Missile Over Finland</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ClashReport</font>",
+          "source": "ClashReport",
+          "sourceUrl": "https://clashreport.com",
+          "publishedAt": "Sat, 26 Dec 2026 04:51:00 GMT",
+          "publishedMs": 1798260660000,
+          "relevance": 4
+        },
+        {
+          "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace - CBC",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYYjlYSG56TWluY3VNdXp1UGthNWhYS2pGcHctdHc3bm80VzJHekFXQ3pMdzFGVnRCNlJWM05VT1ViZkRmRGlhUkswQVZPREpvZVpza3QxSy1aRjUxRWRyaHFVNWFvVC1zTU9qUks5eVVKWFJRV0swdA?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBYYjlYSG56TWluY3VNdXp1UGthNWhYS2pGcHctdHc3bm80VzJHekFXQ3pMdzFGVnRCNlJWM05VT1ViZkRmRGlhUkswQVZPREpvZVpza3QxSy1aRjUxRWRyaHFVNWFvVC1zTU9qUks5eVVKWFJRV0swdA?oc=5\" target=\"_blank\">Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC</font>",
+          "source": "CBC",
+          "sourceUrl": "https://www.cbc.ca",
+          "publishedAt": "Fri, 25 Dec 2026 23:45:15 GMT",
+          "publishedMs": 1798242315000,
           "relevance": 3
         },
         {
-          "title": "Finnish president says downed object was likely a Russian cruise missile - The Herald Journal",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaVloNGM4MndMQnBQMl9MOXhQdkQ2dTZvbEI3dFg2X2o4V3poLTVNaGZremR2VTExNmZad0FUajJhUVJNZm5NTlQ3UXBUTThtcDIweU85dXFCdlVlMTBJNW1GN3dBSTJtTHlBT2x5OUx2UFZFMDVKaWpPN1R3M0lYaW4xQ1dIRW9xb19KZFBpZWE4aGhlclpOcEMwV1JoMUZYc0RMWnF1ckxvbzNWTFM4STNweU5pWEg3ZENRTk40dFNYZk1QQXZoeVo1a21EMEZLSS1QY1dubTRWdGtiOEFrTnNMMjRiTExBQ1UwZU1ONDY?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaVloNGM4MndMQnBQMl9MOXhQdkQ2dTZvbEI3dFg2X2o4V3poLTVNaGZremR2VTExNmZad0FUajJhUVJNZm5NTlQ3UXBUTThtcDIweU85dXFCdlVlMTBJNW1GN3dBSTJtTHlBT2x5OUx2UFZFMDVKaWpPN1R3M0lYaW4xQ1dIRW9xb19KZFBpZWE4aGhlclpOcEMwV1JoMUZYc0RMWnF1ckxvbzNWTFM4STNweU5pWEg3ZENRTk40dFNYZk1QQXZoeVo1a21EMEZLSS1QY1dubTRWdGtiOEFrTnNMMjRiTExBQ1UwZU1ONDY?oc=5\" target=\"_blank\">Finnish president says downed object was likely a Russian cruise missile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Herald Journal</font>",
-          "source": "The Herald Journal",
-          "sourceUrl": "https://www.hjnews.com",
-          "publishedAt": "Fri, 25 Dec 2026 12:19:03 GMT",
-          "publishedMs": 1798201143000,
-          "relevance": 3
+          "title": "Russian Strikes Kill 1 In Kyiv, Injure Others Across Ukraine After Christmas Cease-Fire Ends - Radio Free Europe/Radio Liberty",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1hZYklscFZ6TVlZeVltcldHYWlHVDlvbFBzRmc3U0FJYkRQNkU4YUJJVEF0ZE5ORjRUWjJXVEhLSTZtQnZpd2gtMzVHTXh3WDdHWHZUbnZfLWdtSmcxbl8tTksxWmZPSkNORUlOMURiaW5DTlN3TDhCLWVhaXQzR01ua2EwTUVvSjlJV1lRWWJyR0lXelFSOXhB0gGcAUFVX3lxTE9DMkk4UnZvLVBZRWE2Z0ZGY3ZGdU9NaEtza3ZSRFJjX3R3MDJNZUdVMEl4UmQ2dl9xSFc5T0Y0WjYzcy15Q2hpTFNhYWdTR3ozMlltNjVzclZhR2t2S1BIdHZycHpLcmxrTDY2MzV5NlRBWGdSVVIxRC00a0tNWkRfMDRnTHhzbGw5N0V5eVhUZkNyQmhkR2xzRnA0Zg?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1hZYklscFZ6TVlZeVltcldHYWlHVDlvbFBzRmc3U0FJYkRQNkU4YUJJVEF0ZE5ORjRUWjJXVEhLSTZtQnZpd2gtMzVHTXh3WDdHWHZUbnZfLWdtSmcxbl8tTksxWmZPSkNORUlOMURiaW5DTlN3TDhCLWVhaXQzR01ua2EwTUVvSjlJV1lRWWJyR0lXelFSOXhB0gGcAUFVX3lxTE9DMkk4UnZvLVBZRWE2Z0ZGY3ZGdU9NaEtza3ZSRFJjX3R3MDJNZUdVMEl4UmQ2dl9xSFc5T0Y0WjYzcy15Q2hpTFNhYWdTR3ozMlltNjVzclZhR2t2S1BIdHZycHpLcmxrTDY2MzV5NlRBWGdSVVIxRC00a0tNWkRfMDRnTHhzbGw5N0V5eVhUZkNyQmhkR2xzRnA0Zg?oc=5\" target=\"_blank\">Russian Strikes Kill 1 In Kyiv, Injure Others Across Ukraine After Christmas Cease-Fire Ends</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radio Free Europe/Radio Liberty</font>",
+          "source": "Radio Free Europe/Radio Liberty",
+          "sourceUrl": "https://www.rferl.org",
+          "publishedAt": "Fri, 25 Dec 2026 23:07:13 GMT",
+          "publishedMs": 1798240033000,
+          "relevance": 2
         },
         {
-          "title": "Finnish president says downed object was likely a Russian cruise missile - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5\" target=\"_blank\">Finnish president says downed object was likely a Russian cruise missile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
-          "source": "AP News",
-          "sourceUrl": "https://apnews.com",
-          "publishedAt": "Fri, 25 Dec 2026 12:19:00 GMT",
-          "publishedMs": 1798201140000,
-          "relevance": 3
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTUzRzNXYjJ3ajVRRkVwZ0o3SEo4Yi0xOWxKVEFUbUllUGt4dDY2VkV0c21RcFpZclAxOHFxNElKTGVsRUdGRlhDVDEyRmtOVl9adlFJRVZXa3R6QlNhcF9rZDBjLUpyTVlXTkNDd2M1MU1lR1F2ZVg5Si1GRF9DVkxveTNCZmZXUEJDWGNFT3FoUkxyaW5VTVRyU1RtWDBaV0I4d3RSZ01qdHpCMlpFeVZMTWFiY28?oc=5",
+          "description": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTUzRzNXYjJ3ajVRRkVwZ0o3SEo4Yi0xOWxKVEFUbUllUGt4dDY2VkV0c21RcFpZclAxOHFxNElKTGVsRUdGRlhDVDEyRmtOVl9adlFJRVZXa3R6QlNhcF9rZDBjLUpyTVlXTkNDd2M1MU1lR1F2ZVg5Si1GRF9DVkxveTNCZmZXUEJDWGNFT3FoUkxyaW5VTVRyU1RtWDBaV0I4d3RSZ01qdHpCMlpFeVZMTWFiY28?oc=5\" target=\"_blank\">Nato to bolster defences after suspected Russian missile shot down over Finland</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font></li><li><a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWRod2NOakRQUHFMLV9SV2Fub1pFTWROSDZwbDhDeE1JWjIxdXI5UExIR09ZNVJuSGlqNUZETUFxSFlhS3Y4Q0JORmh2bWJzbGhBQjY0c2x1bC1rMUxSeXFUZjVSUnFUT3ZERDY1TkI2TXNQUE1qVmhpekNlSTJzbHlyZ2pZWDV1NndfbHZCS1lkWnU0S25BajJ3?oc=5\" target=\"_blank\">Allies condemn Russia over 'violation' of Finland's airspace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font></li><li><a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3dIZk5VZHI5d3lTZE55a1M5N2dtaF9VM2h5SXBHN2xyRk0tS1Mzb0Fqb0RPc0lqNldXaGRxTlNBOFBIV19KbFpOelZrOTRZMTR5RlRjcWNGc1VFVUljWGpieVB2RmE3OGRHUk16bzZrSWtna09CM09VWHdmZjRGeXE1VnBuU3I4dDJIbmN1RU96NC15RnY2NTgtQWpfSGZlNFJ4TjRwV3dGUy0yS2YxbzJGYnE1WFE?oc=5\" target=\"_blank\">Finnish fighter jets shoot down suspected drone or missile in country’s airspace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font></li></ol>",
+          "source": "The Guardian",
+          "sourceUrl": "https://www.theguardian.com",
+          "publishedAt": "Fri, 25 Dec 2026 22:54:00 GMT",
+          "publishedMs": 1798239240000,
+          "relevance": 4
         }
       ],
       "trades": [
@@ -3493,7 +3493,7 @@
           "heat": 92
         },
         {
-          "t": "2026-12-25T14:47",
+          "t": "2026-12-26T14:47",
           "heat": 78
         }
       ]
@@ -3611,8 +3611,28 @@
         "Risk-off flows into USD and away from KRW often outlast the immediate headline cycle, lifting dollar-strength expressions even after launch news fades."
       ],
       "topPairTrade": "Long LMT / Short EWY",
-      "refreshedAt": "2026-12-25T14:47:16.431Z",
+      "refreshedAt": "2026-12-26T14:47:34.527Z",
       "headlines": [
+        {
+          "title": "North Korea's Kim opens ski resort as daughter hits slopes - ABS-CBN",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHBxMHdOTE1GNTZ4ajhYN3dMMTV6enJDMkw5TV9tcl9qNG5nYjB4OTc0UUxQSW0zS3dFTkdZcS1hVEdUTHNYZVdVWkdzNklQc09WNE9McjhJaElrLXZPcFpqcVA3S1loZUkzcmhOQzVVQnhuVzZabm5WanVYMnpHSE4yX0NtT3lQNGE5ZEZpTW5BVkx3czF4Y21oalFxalE5THVvTk1uRTBvUUR1NXc?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHBxMHdOTE1GNTZ4ajhYN3dMMTV6enJDMkw5TV9tcl9qNG5nYjB4OTc0UUxQSW0zS3dFTkdZcS1hVEdUTHNYZVdVWkdzNklQc09WNE9McjhJaElrLXZPcFpqcVA3S1loZUkzcmhOQzVVQnhuVzZabm5WanVYMnpHSE4yX0NtT3lQNGE5ZEZpTW5BVkx3czF4Y21oalFxalE5THVvTk1uRTBvUUR1NXc?oc=5\" target=\"_blank\">North Korea's Kim opens ski resort as daughter hits slopes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABS-CBN</font>",
+          "source": "ABS-CBN",
+          "sourceUrl": "https://www.abs-cbn.com",
+          "publishedAt": "Sat, 26 Dec 2026 14:06:59 GMT",
+          "publishedMs": 1798294019000,
+          "relevance": 2
+        },
+        {
+          "title": "North Korea again launches ballistic missile toward the sea - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZkOGoxSExpS2VwUm5fSmdrbjF5emVnWjNlSE4zcWVzYllKREpVX3FVOGFEeUpSdDJZeGYzOWpUUmZrTWFVT2xsbTNtY2oyeGhqSDQ2WmFoTUdOcVpubkRYTlFWazNheko2UlpXYVR2OVJtdGpubG9jdHVhNlVONURJU2UzVWVGTm9OZjFZUU13bkZGTEkxc3gtdGtHMXQ3NDFiT2JSOWFfS19RRkNmLTFKWTXSAboBQVVfeXFMT2Qtby15dkVZdktUQnFzMElzNGt6R3FUbjhUTzBLMVJEVmxGTTBjaTRTV1ROa2VENTdHUnNCdjhSbFQyUG1DOWxEaWdJZkliMnl0Q0t4Qk1ac0JfNnc1LXA2QWtGVGM4SUlhME5LbklhZmYwRW9ETVJPdWMzWm51YjRDMkthaDdYUnNjUTZhdnU3VW4tdEo2M0FSTEwtU21hd0h1ZmxlOGtYYy1GUDB6al9PV2ZzWElpZkVB?oc=5",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZkOGoxSExpS2VwUm5fSmdrbjF5emVnWjNlSE4zcWVzYllKREpVX3FVOGFEeUpSdDJZeGYzOWpUUmZrTWFVT2xsbTNtY2oyeGhqSDQ2WmFoTUdOcVpubkRYTlFWazNheko2UlpXYVR2OVJtdGpubG9jdHVhNlVONURJU2UzVWVGTm9OZjFZUU13bkZGTEkxc3gtdGtHMXQ3NDFiT2JSOWFfS19RRkNmLTFKWTXSAboBQVVfeXFMT2Qtby15dkVZdktUQnFzMElzNGt6R3FUbjhUTzBLMVJEVmxGTTBjaTRTV1ROa2VENTdHUnNCdjhSbFQyUG1DOWxEaWdJZkliMnl0Q0t4Qk1ac0JfNnc1LXA2QWtGVGM4SUlhME5LbklhZmYwRW9ETVJPdWMzWm51YjRDMkthaDdYUnNjUTZhdnU3VW4tdEo2M0FSTEwtU21hd0h1ZmxlOGtYYy1GUDB6al9PV2ZzWElpZkVB?oc=5\" target=\"_blank\">North Korea again launches ballistic missile toward the sea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "sourceUrl": "https://abcnews.com",
+          "publishedAt": "Fri, 25 Dec 2026 08:18:28 GMT",
+          "publishedMs": 1798186708000,
+          "relevance": 2
+        },
         {
           "title": "Seven Years After Trump's 'Vase' Remark, Christmas on the Korean Peninsula Has Changed - 뉴스1",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5weTVWTDJTdExrUk9fWWtJNExCMUtqRFV2VFFNQTFEZUNJS0pSSW5RYTgyUl93NVBhMDd3anlSd082U3o0MlJwTzNKdVJYdDU4VHpBMEJR?oc=5",
@@ -3684,16 +3704,6 @@
           "relevance": 2
         },
         {
-          "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea - inkl",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenhEbnVXQTliSndDQ1VPT1c5NGFWQ0p5Rmc4R1pjaWlVdmoyTTUyVWkxcmduWTl1aDV6TTlaZlV5Mnl2TGlaTjN6bXZyY3BhMXNuU0FxSGE2M01aVHh6T3dROGpxajg1Q01iYURfb014RnF1UFJuVm9BaGZ3WDV1Vm9ZYms2SWVUQ2NFeEx5eFJFRFMwcnVrZWN2a2ZzZ21BeVZ1RDJ3R3ZhQW9WNFpwYUVEb1RMQ2gxSm1xLWlPVWw?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenhEbnVXQTliSndDQ1VPT1c5NGFWQ0p5Rmc4R1pjaWlVdmoyTTUyVWkxcmduWTl1aDV6TTlaZlV5Mnl2TGlaTjN6bXZyY3BhMXNuU0FxSGE2M01aVHh6T3dROGpxajg1Q01iYURfb014RnF1UFJuVm9BaGZ3WDV1Vm9ZYms2SWVUQ2NFeEx5eFJFRFMwcnVrZWN2a2ZzZ21BeVZ1RDJ3R3ZhQW9WNFpwYUVEb1RMQ2gxSm1xLWlPVWw?oc=5\" target=\"_blank\">Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">inkl</font>",
-          "source": "inkl",
-          "sourceUrl": "https://www.inkl.com",
-          "publishedAt": "Sat, 19 Dec 2026 03:18:29 GMT",
-          "publishedMs": 1797650309000,
-          "relevance": 2
-        },
-        {
           "title": "North Korea Missile Launches in 2026: Year in Data After 21st Test - ClashReport",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUdmRWdUSFVpOE5iWnVQcmVXNGEyTmgwaVlGT2U4LVFuNDlBWDU5OWF6TTJwQkJCQWpfeDFpZW1HdjIyanFkY293eHctWUhEWkVCNWQ5ODhmSk0zV1NDN29xemZHaWltdVBUc01NVWdQcExqd0hKWVkxLUZnVmJ2Rng0OVpsQTAxdVEzZHcyU2ZJV2t5dFE?oc=5",
           "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUdmRWdUSFVpOE5iWnVQcmVXNGEyTmgwaVlGT2U4LVFuNDlBWDU5OWF6TTJwQkJCQWpfeDFpZW1HdjIyanFkY293eHctWUhEWkVCNWQ5ODhmSk0zV1NDN29xemZHaWltdVBUc01NVWdQcExqd0hKWVkxLUZnVmJ2Rng0OVpsQTAxdVEzZHcyU2ZJV2t5dFE?oc=5\" target=\"_blank\">North Korea Missile Launches in 2026: Year in Data After 21st Test</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ClashReport</font>",
@@ -3701,16 +3711,6 @@
           "sourceUrl": "https://clashreport.com",
           "publishedAt": "Wed, 16 Dec 2026 08:00:00 GMT",
           "publishedMs": 1797408000000,
-          "relevance": 2
-        },
-        {
-          "title": "North Korean nuclear weapons program | History, Nuclear Tests, & Ballistic Missiles - Britannica",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2TF9teV9TWXdIQ3UxYWxpZEx1S2RtWEtKSVdidmxyWW1CQ2lVYjF5UDVfZ1ZmMVdLWjlWZjlUVEtNTkVHc1RBd1pHUzFYSDVLN0NOSTlfeTFhUlR4aTFFVlNMZnlCSjZwOFUtbVdWYmNzakx3OFVKdQ?oc=5",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFB2TF9teV9TWXdIQ3UxYWxpZEx1S2RtWEtKSVdidmxyWW1CQ2lVYjF5UDVfZ1ZmMVdLWjlWZjlUVEtNTkVHc1RBd1pHUzFYSDVLN0NOSTlfeTFhUlR4aTFFVlNMZnlCSjZwOFUtbVdWYmNzakx3OFVKdQ?oc=5\" target=\"_blank\">North Korean nuclear weapons program | History, Nuclear Tests, & Ballistic Missiles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>",
-          "source": "Britannica",
-          "sourceUrl": "https://www.britannica.com",
-          "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT",
-          "publishedMs": 1797321600000,
           "relevance": 2
         }
       ],
@@ -4546,7 +4546,7 @@
       ],
       "heatHistory": [
         {
-          "t": "2026-12-25T14:47",
+          "t": "2026-12-26T14:47",
           "heat": 69
         }
       ]
