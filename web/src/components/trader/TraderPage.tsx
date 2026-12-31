@@ -287,7 +287,7 @@ function TraderBody({ data, scenarios, live }: { data: TraderPayload; scenarios:
               <div className="label mb-2 text-long">Lean into</div>
               <ul className="flex flex-col gap-1.5">
                 {(memory?.summary?.top ?? []).slice(0, 5).map((b) => (
-                  <li key={b.key} className="rounded-lg border border-line bg-raise px-2.5 py-2" style={{ boxShadow: "inset 2px 0 0 var(--color-long)" }}>
+                  <li key={b.key} className="rounded-lg bg-long-soft px-2.5 py-2">
                     <EdgeKey k={b.key} />
                     <div className="num mt-1.5 flex gap-3 text-[11px]">
                       <span className="text-long">{pct(b.winRate, 0)} win</span>
@@ -306,7 +306,7 @@ function TraderBody({ data, scenarios, live }: { data: TraderPayload; scenarios:
                   .filter((b) => b.score < 0)
                   .slice(0, 5)
                   .map((b) => (
-                    <li key={b.key} className="rounded-lg border border-line bg-raise px-2.5 py-2" style={{ boxShadow: "inset 2px 0 0 var(--color-short)" }}>
+                    <li key={b.key} className="rounded-lg bg-short-soft px-2.5 py-2">
                       <EdgeKey k={b.key} />
                       <div className="num mt-1.5 flex gap-3 text-[11px]">
                         <span className="text-short">{pct(b.winRate, 0)} win</span>

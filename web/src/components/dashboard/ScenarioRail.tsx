@@ -40,10 +40,10 @@ export function ScenarioRail({
         className="group relative flex min-w-[200px] flex-1 snap-start flex-col gap-2 overflow-hidden rounded-xl border px-3.5 py-3 text-left transition-[background-color,border-color,transform] duration-200 hover:-translate-y-0.5"
         style={{
           borderColor: active ? `${band.color}66` : hoverScenario === s.key ? "rgb(148 163 184 / .28)" : "var(--color-line)",
-          background: active ? `linear-gradient(180deg, ${band.color}14, rgb(12 16 26 / .7))` : "rgb(12 16 26 / .55)"
+          // The theater colour fills the whole card; no coloured edge.
+          background: `color-mix(in oklab, ${s.color} ${active ? 20 : hoverScenario === s.key ? 14 : 9}%, rgb(12 16 26 / .7))`
         }}
       >
-        <span className="absolute inset-y-0 left-0 w-[3px]" style={{ background: s.color }} aria-hidden="true" />
         <span className="flex items-center justify-between gap-2">
           <span className="flex items-center gap-2">
             <kbd className="num hidden h-4 min-w-4 place-items-center rounded border border-line-2 px-1 text-[9.5px] text-muted sm:grid">{i + 1}</kbd>
