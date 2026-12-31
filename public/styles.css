@@ -683,9 +683,8 @@ a:hover { text-decoration: underline; }
 
 .effect-item {
   padding: 8px 10px;
-  background: var(--surface-hi);
+  background: color-mix(in srgb, var(--heat-high) 10%, var(--surface-hi));
   border: 1px solid var(--line);
-  border-left: 2px solid var(--heat-high);
   border-radius: var(--radius-sm);
   color: var(--text-dim);
   font-size: var(--fs-sm);
@@ -995,11 +994,7 @@ a:hover { text-decoration: underline; }
 
 .position-row { cursor: pointer; }
 .position-row:hover { background: var(--surface-hi); }
-.position-row.expanded {
-  background: var(--surface-elev);
-  border-left: 2px solid var(--accent);
-}
-.position-row.expanded td:first-child { padding-left: 8px; }
+.position-row.expanded { background: color-mix(in srgb, var(--accent) 9%, var(--surface-elev)); }
 
 .row-chevron {
   display: inline-block;
@@ -1766,8 +1761,8 @@ a:hover { text-decoration: underline; }
   font-size: 11px;
 }
 
-.memory-row.positive { border-left: 2px solid var(--long); }
-.memory-row.negative { border-left: 2px solid var(--short); }
+.memory-row.positive { background: color-mix(in srgb, var(--long) 10%, var(--surface-hi)); }
+.memory-row.negative { background: color-mix(in srgb, var(--short) 10%, var(--surface-hi)); }
 
 .memory-key {
   font-family: var(--font-mono);

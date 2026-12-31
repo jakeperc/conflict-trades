@@ -208,7 +208,7 @@ export function TradesTable({ scenario, payload, trader }: { scenario: Scenario;
                     tabIndex={0}
                     aria-expanded={isOpen}
                     className="cursor-pointer outline-none focus-visible:bg-raise"
-                    style={lit ? { background: "rgb(139 147 255 / .09)", boxShadow: "inset 3px 0 0 var(--color-accent)" } : undefined}
+                    style={lit ? { background: "rgb(139 147 255 / .15)" } : undefined}
                     onClick={() => toggle(id)}
                     onKeyDown={(e) => {
                       if (e.key === "Enter" || e.key === " ") {

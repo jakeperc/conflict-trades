@@ -31,7 +31,7 @@ export function TheaterCard({
     <article
       className="panel flex min-h-0 flex-col overflow-hidden"
       aria-labelledby="theater-title"
-      style={{ boxShadow: `inset 3px 0 0 ${scenario.color}, inset 0 1px 0 rgb(255 255 255 / .04), 0 20px 40px -24px rgb(0 0 0 / .6)` }}
+      style={{ background: `color-mix(in oklab, ${scenario.color} 10%, var(--color-panel))` }}
     >
       <m.div
         key={scenario.key}
