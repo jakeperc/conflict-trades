@@ -6015,7 +6015,7 @@
         }
       }
     ],
-    "lastCheckedAt": "2027-01-01T14:46:52.119Z",
+    "lastCheckedAt": "2027-01-02T14:46:58.975Z",
     "strategyVersion": 2,
     "benchmarkStart": {
       "date": "2026-05-18",
@@ -6105,7 +6105,7 @@
     "equity": 9499.13,
     "openMtM": 8550.83,
     "pctReturn": -0.0501,
-    "fetchedAt": "2027-01-01T14:47:04.678Z"
+    "fetchedAt": "2027-01-02T14:47:11.347Z"
   },
   "memory": {
     "summary": {
